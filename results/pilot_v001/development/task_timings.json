@@ -1,0 +1,222 @@
+[
+  {
+    "task_id": "polynomial-development-00",
+    "descriptor_seconds": 0.002171600004658103,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.007543143001385033,
+    "training_seconds": 3.2260324800008675,
+    "evaluation_seconds": 0.026735293999081478,
+    "reference_seconds": 0.00020205399778205901,
+    "total_seconds": 3.274309381013154,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "polynomial-development-01",
+    "descriptor_seconds": 0.0009763260022737086,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.007160547000239603,
+    "training_seconds": 3.245847967991722,
+    "evaluation_seconds": 0.024261651007691398,
+    "reference_seconds": 4.0171988075599074e-05,
+    "total_seconds": 3.280115207991912,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "polynomial-development-02",
+    "descriptor_seconds": 0.0007596310024382547,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.008368966999114491,
+    "training_seconds": 3.386662916993373,
+    "evaluation_seconds": 0.026231636002194136,
+    "reference_seconds": 3.903498873114586e-05,
+    "total_seconds": 3.423467576998519,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "polynomial-development-03",
+    "descriptor_seconds": 0.000822556990897283,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.007571693990030326,
+    "training_seconds": 2.8670193400030257,
+    "evaluation_seconds": 0.014922343005309813,
+    "reference_seconds": 2.4733992177061737e-05,
+    "total_seconds": 2.892084730992792,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "oscillatory-development-00",
+    "descriptor_seconds": 0.0003579460026230663,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004075158998603001,
+    "training_seconds": 2.1837678309966577,
+    "evaluation_seconds": 0.014428890994167887,
+    "reference_seconds": 2.4477005354128778e-05,
+    "total_seconds": 2.2036019249935634,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "oscillatory-development-01",
+    "descriptor_seconds": 0.0003447839990258217,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004142696998314932,
+    "training_seconds": 2.486890168991522,
+    "evaluation_seconds": 0.024708451994229108,
+    "reference_seconds": 3.2365991501137614e-05,
+    "total_seconds": 2.5170058259973302,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "oscillatory-development-02",
+    "descriptor_seconds": 0.0005989159981254488,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.007688880999921821,
+    "training_seconds": 2.5974773280031513,
+    "evaluation_seconds": 0.014831545006018132,
+    "reference_seconds": 2.341798972338438e-05,
+    "total_seconds": 2.621887676010374,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "oscillatory-development-03",
+    "descriptor_seconds": 0.00024997499713208526,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.003992500991444103,
+    "training_seconds": 2.60978939900815,
+    "evaluation_seconds": 0.016005630008294247,
+    "reference_seconds": 0.000124988000607118,
+    "total_seconds": 2.6309795190027216,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "localized-development-00",
+    "descriptor_seconds": 0.0003656269982457161,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004497208996326663,
+    "training_seconds": 2.427876722998917,
+    "evaluation_seconds": 0.014976605991250835,
+    "reference_seconds": 2.2366002667695284e-05,
+    "total_seconds": 2.4486179359955713,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "localized-development-01",
+    "descriptor_seconds": 0.00031504599610343575,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004620309991878457,
+    "training_seconds": 2.3092236569937086,
+    "evaluation_seconds": 0.014237829993362539,
+    "reference_seconds": 7.059000199660659e-05,
+    "total_seconds": 2.32944825598679,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "localized-development-02",
+    "descriptor_seconds": 0.0002996949915541336,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.003978073000325821,
+    "training_seconds": 2.022528051995323,
+    "evaluation_seconds": 0.014361460009240545,
+    "reference_seconds": 2.2917010937817395e-05,
+    "total_seconds": 2.0419925290043466,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "localized-development-03",
+    "descriptor_seconds": 0.00025486599770374596,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.003788279995205812,
+    "training_seconds": 2.349370525989798,
+    "evaluation_seconds": 0.013781636007479392,
+    "reference_seconds": 2.4827997549436986e-05,
+    "total_seconds": 2.3680350950016873,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "kink-development-00",
+    "descriptor_seconds": 0.000258865999057889,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.0039983890019357204,
+    "training_seconds": 2.2795758669963107,
+    "evaluation_seconds": 0.01465918000030797,
+    "reference_seconds": 2.4626002414152026e-05,
+    "total_seconds": 2.299368947002222,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "kink-development-01",
+    "descriptor_seconds": 0.000311049006995745,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.003747418988496065,
+    "training_seconds": 2.156686146001448,
+    "evaluation_seconds": 0.014836688002105802,
+    "reference_seconds": 2.264199429191649e-05,
+    "total_seconds": 2.1765469270030735,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "kink-development-02",
+    "descriptor_seconds": 0.00026773598801810294,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004514662010478787,
+    "training_seconds": 2.474070832002326,
+    "evaluation_seconds": 0.01481756501016207,
+    "reference_seconds": 2.4109991500154138e-05,
+    "total_seconds": 2.494743624003604,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "kink-development-03",
+    "descriptor_seconds": 0.0004358199948910624,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004630458992323838,
+    "training_seconds": 2.3435657160007395,
+    "evaluation_seconds": 0.015489015000639483,
+    "reference_seconds": 2.5506989913992584e-05,
+    "total_seconds": 2.3651171420060564,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "mixed-development-00",
+    "descriptor_seconds": 0.0004031870048493147,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.008759109012316912,
+    "training_seconds": 2.2607635390013456,
+    "evaluation_seconds": 0.016072897997219115,
+    "reference_seconds": 2.361999941058457e-05,
+    "total_seconds": 2.2869939809897915,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "mixed-development-01",
+    "descriptor_seconds": 0.00029460000223480165,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004190747989923693,
+    "training_seconds": 2.3107846100028837,
+    "evaluation_seconds": 0.016645455005345866,
+    "reference_seconds": 2.3615997633896768e-05,
+    "total_seconds": 2.332970904011745,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "mixed-development-02",
+    "descriptor_seconds": 0.0004972309980075806,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.004012714998680167,
+    "training_seconds": 2.902828275007778,
+    "evaluation_seconds": 0.023643814987735823,
+    "reference_seconds": 3.440299769863486e-05,
+    "total_seconds": 2.9318703780008946,
+    "parallel_runs_in_batch": 32
+  },
+  {
+    "task_id": "mixed-development-03",
+    "descriptor_seconds": 0.0005181969900149852,
+    "selection_seconds": 0.0,
+    "initialization_seconds": 0.007556728000054136,
+    "training_seconds": 2.6316301059996476,
+    "evaluation_seconds": 0.015791444006026722,
+    "reference_seconds": 2.5125002139247954e-05,
+    "total_seconds": 2.6567807579995133,
+    "parallel_runs_in_batch": 32
+  }
+]
