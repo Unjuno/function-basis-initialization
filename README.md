@@ -18,6 +18,14 @@ The research question is whether observations of a new function can predict a us
 
 これは固定した合成関数分布・最適化条件でのパイロットです。深いネットワーク、LLM、未知の関数群、実データへの有効性は別途検証します。
 
+## pilot-v001 の結果
+
+**一次比較: FAIL。** 開発20関数640試行、未使用評価30関数960試行が完了（数値的失敗0件）。観測特徴による選択は、開発で固定した `sine_high` に対して相対改善率 −38.78%（95%層別bootstrap区間 −93.52%〜+0.22%）。事前の10%改善目標を達成しなかった。対象ごとの検証探索は +43.18% の探索的改善だが、8回の適合を要する。区分線形補間がこの設定ではより低い誤差を示す。
+
+[結果報告](results/pilot_v001/report_ja.md) · [機械可読集計](results/pilot_v001/summary.json) · [全評価メトリクス](results/pilot_v001/holdout/metrics.csv) · [事後診断](results/pilot_v001/posthoc_diagnostics.md) · [保存物とハッシュ](results/pilot_v001/artifact_manifest.json)
+
+この結果は、現行の低コスト選択器の失敗を示すものであり、元素の存在や一般的な初期化選択の可能性を否定するものではない。次版の評価集合は新規に用意する。
+
 ## 再現
 
 Python 3.11以上、CPU、NumPy float64。実測環境の版は `requirements-lock.txt` と各実験の `environment.json` に記録します。
