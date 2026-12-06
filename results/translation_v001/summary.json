@@ -1,0 +1,290 @@
+{
+  "primary": {
+    "improvement": 0.9999997213041886,
+    "ci95": [
+      0.9999992999645754,
+      0.9999998930941955
+    ],
+    "decision": "PASS"
+  },
+  "functions": 21,
+  "arms": 52,
+  "optimizer_runs": 3276,
+  "rows": 6552,
+  "atlas": {
+    "relu": {
+      "relu": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 3.800771141046209e-32,
+        "median_outer_nmse": 1.5898551690916632e-31
+      },
+      "sin": {
+        "confirmed": 0,
+        "n": 3,
+        "median_slots_confirmed": null,
+        "median_test_nmse": 0.0032054461347737224,
+        "median_outer_nmse": 21.542162064225387
+      },
+      "tanh": {
+        "confirmed": 0,
+        "n": 3,
+        "median_slots_confirmed": null,
+        "median_test_nmse": 0.00038401432069109316,
+        "median_outer_nmse": 0.04698637059455092
+      },
+      "gaussian": {
+        "confirmed": 0,
+        "n": 3,
+        "median_slots_confirmed": null,
+        "median_test_nmse": 0.003653363619087171,
+        "median_outer_nmse": 0.21696212162955666
+      },
+      "softplus": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 14.0,
+        "median_test_nmse": 7.917056826763267e-05,
+        "median_outer_nmse": 0.00952982151251917
+      },
+      "windowed": {
+        "confirmed": 0,
+        "n": 3,
+        "median_slots_confirmed": null,
+        "median_test_nmse": 0.07476386852669986,
+        "median_outer_nmse": 3.0700450704153646
+      },
+      "phase_modulated": {
+        "confirmed": 0,
+        "n": 3,
+        "median_slots_confirmed": null,
+        "median_test_nmse": 0.014100573478909828,
+        "median_outer_nmse": 5.837728204698714
+      }
+    },
+    "sin": {
+      "relu": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 14.0,
+        "median_test_nmse": 2.203561127429155e-05,
+        "median_outer_nmse": 0.587820120688889
+      },
+      "sin": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 6.233500671051986e-32,
+        "median_outer_nmse": 2.9337747031480733e-31
+      },
+      "tanh": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 9.5,
+        "median_test_nmse": 9.121533732079522e-06,
+        "median_outer_nmse": 0.09020116993566345
+      },
+      "gaussian": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 6.037587683439335e-07,
+        "median_outer_nmse": 1.7056887717544522
+      },
+      "softplus": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 1.86959691730227e-05,
+        "median_outer_nmse": 0.47150003923325756
+      },
+      "windowed": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 14.0,
+        "median_test_nmse": 6.672658954058468e-05,
+        "median_outer_nmse": 1.9940001207140086
+      },
+      "phase_modulated": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 9.135503277039527e-32,
+        "median_outer_nmse": 9.809037874053338e-31
+      }
+    },
+    "tanh": {
+      "relu": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 11.0,
+        "median_test_nmse": 5.614546405323627e-05,
+        "median_outer_nmse": 0.4134115360664647
+      },
+      "sin": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 9.578517101678614e-06,
+        "median_outer_nmse": 0.7915285615662184
+      },
+      "tanh": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 1.8141169584712183e-32,
+        "median_outer_nmse": 5.26741839789909e-32
+      },
+      "gaussian": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 1.640958794967831e-05,
+        "median_outer_nmse": 5.679044538405039
+      },
+      "softplus": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 4.336100555353238e-06,
+        "median_outer_nmse": 0.08769605927131047
+      },
+      "windowed": {
+        "confirmed": 1,
+        "n": 3,
+        "median_slots_confirmed": 14.0,
+        "median_test_nmse": 0.004848617885272453,
+        "median_outer_nmse": 0.2606276145824667
+      },
+      "phase_modulated": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 11.0,
+        "median_test_nmse": 8.964526361006258e-05,
+        "median_outer_nmse": 2.9802512494753954
+      }
+    },
+    "gaussian": {
+      "relu": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 9.5,
+        "median_test_nmse": 8.507458035439503e-05,
+        "median_outer_nmse": 0.29063179187378685
+      },
+      "sin": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 2.4218765696450747e-05,
+        "median_outer_nmse": 8.245403678226598
+      },
+      "tanh": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 9.507953879705867e-06,
+        "median_outer_nmse": 0.20199024471397675
+      },
+      "gaussian": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 3.228418717198014e-32,
+        "median_outer_nmse": 9.10001898722969e-33
+      },
+      "softplus": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 1.127994374659767e-05,
+        "median_outer_nmse": 0.15029450404409261
+      },
+      "windowed": {
+        "confirmed": 1,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 0.00035083374585036166,
+        "median_outer_nmse": 0.0029895157975816954
+      },
+      "phase_modulated": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 11.0,
+        "median_test_nmse": 3.017154347449832e-05,
+        "median_outer_nmse": 3.3350459598912834
+      }
+    },
+    "mixed_allowed": {
+      "relu": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 3.800771141046209e-32,
+        "median_outer_nmse": 1.5898551690916632e-31
+      },
+      "sin": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 6.233500671051986e-32,
+        "median_outer_nmse": 2.9337747031480733e-31
+      },
+      "tanh": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 1.8141169584712183e-32,
+        "median_outer_nmse": 5.26741839789909e-32
+      },
+      "gaussian": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 3.228418717198014e-32,
+        "median_outer_nmse": 9.10001898722969e-33
+      },
+      "softplus": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 5.0,
+        "median_test_nmse": 1.127994374659767e-05,
+        "median_outer_nmse": 0.15029450404409261
+      },
+      "windowed": {
+        "confirmed": 2,
+        "n": 3,
+        "median_slots_confirmed": 11.0,
+        "median_test_nmse": 6.672658954058468e-05,
+        "median_outer_nmse": 1.6962962220230544
+      },
+      "phase_modulated": {
+        "confirmed": 3,
+        "n": 3,
+        "median_slots_confirmed": 8.0,
+        "median_test_nmse": 9.135503277039527e-32,
+        "median_outer_nmse": 9.809037874053338e-31
+      }
+    }
+  },
+  "budget8": {
+    "fixed": {
+      "median_nmse": 0.02211974830231365,
+      "confirmed": 2
+    },
+    "optimized": {
+      "median_nmse": 5.084456963504116e-32,
+      "confirmed": 19
+    }
+  },
+  "optimizer_status": {
+    "0": 1077,
+    "1": 588,
+    "2": 1565,
+    "3": 33,
+    "4": 13
+  },
+  "seconds": 30.748529315984342,
+  "freeze_sha256": "48c05f0d32564f10f8522bee9e1abea49a1245164fdcb8520050e526d7433916"
+}

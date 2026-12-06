@@ -90,3 +90,8 @@ python -m fbi.analysis --input results/reproduction
 - [v002の結果](results/layer_v002/report_ja.md)：全256三層条件、17,760試行。順序効果の再現はUNCERTAIN。
 - [v003プロトコル](docs/protocol_layer_v003.md) · [結果](results/layer_v003/report_ja.md) · [一次比較](results/layer_v003/summary.json)：7,872試行。接続効果の群間差74.77%、一次比較PASS。人工分布・固定条件に限定される。
 - [生評価CSV（gzip）](results/layer_v003/metrics.csv.gz) · [保存物とハッシュ](results/layer_v003/result_archive.json) · [検算](results/layer_v003/verification.json)
+
+
+## translation-v001：活性化変換の逆設計
+
+[プロトコル](docs/protocol_translation_v001.md) · [結果](results/translation_v001/report_ja.md) · [変換表](results/translation_v001/summary.json) · [選択構造](results/translation_v001/selected_parameters.json.gz)。52グラフ、21目標、3276回の連続最適化。8パラメータ以内で19/21近似基準達成（固定内部重み対照2/21）。有限区間・有限標本の結果であり、万能変換・数学的最小性・元素発見を保証しない。

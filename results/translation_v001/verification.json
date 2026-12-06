@@ -1,0 +1,25 @@
+{
+  "rows": 6552,
+  "selected": 147,
+  "primary": 0.9999997213041886,
+  "ci95": [
+    0.9999992999645754,
+    0.9999998930941955
+  ],
+  "freeze_hash_verified": true,
+  "all_predictions_recomputed": true,
+  "confirmed": {
+    "relu": 5,
+    "sin": 19,
+    "tanh": 17,
+    "gaussian": 18,
+    "mixed_allowed": 20
+  },
+  "also_confirmed_outside": {
+    "relu": 3,
+    "sin": 6,
+    "tanh": 3,
+    "gaussian": 4,
+    "mixed_allowed": 16
+  }
+}
