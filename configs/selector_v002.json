@@ -1,0 +1,27 @@
+{
+  "experiment_id": "pilot-v002",
+  "folds": 5,
+  "cv_min_improvement": 0.05,
+  "ridge_alphas": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "knn_neighbors": [
+    3,
+    7,
+    15
+  ],
+  "log_gain_margins": [
+    0.0,
+    0.22314355131420976,
+    0.5108256237659907
+  ],
+  "bootstrap_seed": 80018,
+  "practical_improvement": 0.1,
+  "bootstrap_replicates": 20000,
+  "factorial_donor_shift": 17,
+  "reference_knots": 97,
+  "timing_repeats": 3
+}
