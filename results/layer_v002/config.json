@@ -1,0 +1,26 @@
+{
+  "experiment_id": "layer-v002",
+  "task_seed": 2026120901,
+  "families": [
+    "additive_kink",
+    "additive_smooth",
+    "relu_then_sin",
+    "sin_then_relu",
+    "third_tanh"
+  ],
+  "tasks_per_family": 6,
+  "n_train": 64,
+  "n_validation": 64,
+  "n_test": 512,
+  "width": 8,
+  "seeds": [
+    47,
+    71
+  ],
+  "steps": 150,
+  "lr": 0.01,
+  "initial_scale": 2.0,
+  "bootstrap_seed": 80020,
+  "bootstrap_replicates": 20000,
+  "practical_improvement": 0.1
+}
