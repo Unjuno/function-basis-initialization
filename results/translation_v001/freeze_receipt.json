@@ -1,0 +1,518 @@
+{
+  "source": {
+    "configs/translation_v001.json": "1229b95d24bc00802694cf79bf3b2993444a61c1b6970e6c9bd22411342ff103",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30"
+  },
+  "config_digest": "864594825ede84aa56d47f7356602e3b972b97d36704e9963784c7a3eed15c27",
+  "arms_digest": "faaae2a981e35ec80b06657e4be0fdc2c9815118a937e6b5f23ee86863e4888e",
+  "manifest_digest": "ebb747e2554aa762ee5c88f724f8c99d0933fa42956166e82bd47d0c34947e73",
+  "frozen_sha256": "48c05f0d32564f10f8522bee9e1abea49a1245164fdcb8520050e526d7433916",
+  "optimizer_runs": 3276,
+  "choices": {
+    "relu-0": {
+      "fixed_budget8": 30,
+      "optimized_budget8": 31,
+      "relu": {
+        "index": 1,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 143,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 149,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 126,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 1,
+        "validation_pass": true
+      }
+    },
+    "relu-1": {
+      "fixed_budget8": 26,
+      "optimized_budget8": 26,
+      "relu": {
+        "index": 2,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 143,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 76,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 102,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 2,
+        "validation_pass": true
+      }
+    },
+    "relu-2": {
+      "fixed_budget8": 25,
+      "optimized_budget8": 1,
+      "relu": {
+        "index": 1,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 143,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 76,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 102,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 1,
+        "validation_pass": true
+      }
+    },
+    "sin-0": {
+      "fixed_budget8": 30,
+      "optimized_budget8": 47,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 3,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 77,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 102,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 3,
+        "validation_pass": true
+      }
+    },
+    "sin-1": {
+      "fixed_budget8": 78,
+      "optimized_budget8": 90,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 4,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 77,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 129,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 4,
+        "validation_pass": true
+      }
+    },
+    "sin-2": {
+      "fixed_budget8": 73,
+      "optimized_budget8": 5,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 5,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 7,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 102,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 5,
+        "validation_pass": true
+      }
+    },
+    "tanh-0": {
+      "fixed_budget8": 31,
+      "optimized_budget8": 72,
+      "relu": {
+        "index": 134,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 117,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 8,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 107,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 8,
+        "validation_pass": true
+      }
+    },
+    "tanh-1": {
+      "fixed_budget8": 13,
+      "optimized_budget8": 67,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 45,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 8,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 107,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 8,
+        "validation_pass": true
+      }
+    },
+    "tanh-2": {
+      "fixed_budget8": 67,
+      "optimized_budget8": 7,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 5,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 7,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 105,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 7,
+        "validation_pass": true
+      }
+    },
+    "gaussian-0": {
+      "fixed_budget8": 29,
+      "optimized_budget8": 57,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 123,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 11,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 11,
+        "validation_pass": true
+      }
+    },
+    "gaussian-1": {
+      "fixed_budget8": 66,
+      "optimized_budget8": 30,
+      "relu": {
+        "index": 108,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 75,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 10,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 10,
+        "validation_pass": true
+      }
+    },
+    "gaussian-2": {
+      "fixed_budget8": 31,
+      "optimized_budget8": 86,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 75,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 11,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 11,
+        "validation_pass": true
+      }
+    },
+    "softplus-0": {
+      "fixed_budget8": 91,
+      "optimized_budget8": 70,
+      "relu": {
+        "index": 133,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 4,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 7,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 9,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 9,
+        "validation_pass": true
+      }
+    },
+    "softplus-1": {
+      "fixed_budget8": 91,
+      "optimized_budget8": 76,
+      "relu": {
+        "index": 109,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 5,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 76,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 10,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 10,
+        "validation_pass": true
+      }
+    },
+    "softplus-2": {
+      "fixed_budget8": 85,
+      "optimized_budget8": 45,
+      "relu": {
+        "index": 133,
+        "validation_pass": true
+      },
+      "sin": {
+        "index": 4,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 7,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 9,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 9,
+        "validation_pass": true
+      }
+    },
+    "windowed-0": {
+      "fixed_budget8": 72,
+      "optimized_budget8": 103,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 143,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 144,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 103,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 103,
+        "validation_pass": true
+      }
+    },
+    "windowed-1": {
+      "fixed_budget8": 78,
+      "optimized_budget8": 105,
+      "relu": {
+        "index": 134,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 138,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 145,
+        "validation_pass": false
+      },
+      "gaussian": {
+        "index": 150,
+        "validation_pass": false
+      },
+      "mixed_allowed": {
+        "index": 138,
+        "validation_pass": true
+      }
+    },
+    "windowed-2": {
+      "fixed_budget8": 89,
+      "optimized_budget8": 102,
+      "relu": {
+        "index": 132,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 138,
+        "validation_pass": false
+      },
+      "tanh": {
+        "index": 144,
+        "validation_pass": false
+      },
+      "gaussian": {
+        "index": 126,
+        "validation_pass": false
+      },
+      "mixed_allowed": {
+        "index": 138,
+        "validation_pass": false
+      }
+    },
+    "phase_modulated-0": {
+      "fixed_budget8": 30,
+      "optimized_budget8": 46,
+      "relu": {
+        "index": 132,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 145,
+        "validation_pass": false
+      },
+      "gaussian": {
+        "index": 128,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 46,
+        "validation_pass": true
+      }
+    },
+    "phase_modulated-1": {
+      "fixed_budget8": 72,
+      "optimized_budget8": 46,
+      "relu": {
+        "index": 133,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 74,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 103,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 46,
+        "validation_pass": true
+      }
+    },
+    "phase_modulated-2": {
+      "fixed_budget8": 25,
+      "optimized_budget8": 46,
+      "relu": {
+        "index": 132,
+        "validation_pass": false
+      },
+      "sin": {
+        "index": 46,
+        "validation_pass": true
+      },
+      "tanh": {
+        "index": 146,
+        "validation_pass": true
+      },
+      "gaussian": {
+        "index": 150,
+        "validation_pass": true
+      },
+      "mixed_allowed": {
+        "index": 46,
+        "validation_pass": true
+      }
+    }
+  },
+  "seconds": 30.748529315984342
+}

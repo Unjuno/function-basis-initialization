@@ -1,0 +1,490 @@
+[
+  {
+    "id": "parallel:relu",
+    "seq": [
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 5
+  },
+  {
+    "id": "parallel:sin",
+    "seq": [
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 5
+  },
+  {
+    "id": "parallel:tanh",
+    "seq": [
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 5
+  },
+  {
+    "id": "parallel:gaussian",
+    "seq": [
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 5
+  },
+  {
+    "id": "parallel:relu-relu",
+    "seq": [
+      "relu",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:relu-relu",
+    "seq": [
+      "relu",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:relu-sin",
+    "seq": [
+      "relu",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:relu-sin",
+    "seq": [
+      "relu",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:relu-tanh",
+    "seq": [
+      "relu",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:relu-tanh",
+    "seq": [
+      "relu",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:relu-gaussian",
+    "seq": [
+      "relu",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:relu-gaussian",
+    "seq": [
+      "relu",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:sin-relu",
+    "seq": [
+      "sin",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:sin-relu",
+    "seq": [
+      "sin",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:sin-sin",
+    "seq": [
+      "sin",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:sin-sin",
+    "seq": [
+      "sin",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:sin-tanh",
+    "seq": [
+      "sin",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:sin-tanh",
+    "seq": [
+      "sin",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:sin-gaussian",
+    "seq": [
+      "sin",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:sin-gaussian",
+    "seq": [
+      "sin",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:tanh-relu",
+    "seq": [
+      "tanh",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:tanh-relu",
+    "seq": [
+      "tanh",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:tanh-sin",
+    "seq": [
+      "tanh",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:tanh-sin",
+    "seq": [
+      "tanh",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:tanh-gaussian",
+    "seq": [
+      "tanh",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:tanh-gaussian",
+    "seq": [
+      "tanh",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:gaussian-relu",
+    "seq": [
+      "gaussian",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:gaussian-relu",
+    "seq": [
+      "gaussian",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:gaussian-sin",
+    "seq": [
+      "gaussian",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:gaussian-sin",
+    "seq": [
+      "gaussian",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:gaussian-tanh",
+    "seq": [
+      "gaussian",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:gaussian-tanh",
+    "seq": [
+      "gaussian",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 8
+  },
+  {
+    "id": "chain:gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 8
+  },
+  {
+    "id": "parallel:relu-relu-relu",
+    "seq": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 11
+  },
+  {
+    "id": "chain:relu-relu-relu",
+    "seq": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 11
+  },
+  {
+    "id": "parallel:sin-sin-sin",
+    "seq": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 11
+  },
+  {
+    "id": "chain:sin-sin-sin",
+    "seq": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 11
+  },
+  {
+    "id": "parallel:tanh-tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 11
+  },
+  {
+    "id": "chain:tanh-tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 11
+  },
+  {
+    "id": "parallel:gaussian-gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 11
+  },
+  {
+    "id": "chain:gaussian-gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 11
+  },
+  {
+    "id": "parallel:relu-relu-relu-relu",
+    "seq": [
+      "relu",
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "top": "parallel",
+    "slots": 14
+  },
+  {
+    "id": "chain:relu-relu-relu-relu",
+    "seq": [
+      "relu",
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "top": "chain",
+    "slots": 14
+  },
+  {
+    "id": "parallel:sin-sin-sin-sin",
+    "seq": [
+      "sin",
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "top": "parallel",
+    "slots": 14
+  },
+  {
+    "id": "chain:sin-sin-sin-sin",
+    "seq": [
+      "sin",
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "top": "chain",
+    "slots": 14
+  },
+  {
+    "id": "parallel:tanh-tanh-tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh",
+      "tanh",
+      "tanh"
+    ],
+    "top": "parallel",
+    "slots": 14
+  },
+  {
+    "id": "chain:tanh-tanh-tanh-tanh",
+    "seq": [
+      "tanh",
+      "tanh",
+      "tanh",
+      "tanh"
+    ],
+    "top": "chain",
+    "slots": 14
+  },
+  {
+    "id": "parallel:gaussian-gaussian-gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian",
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "parallel",
+    "slots": 14
+  },
+  {
+    "id": "chain:gaussian-gaussian-gaussian-gaussian",
+    "seq": [
+      "gaussian",
+      "gaussian",
+      "gaussian",
+      "gaussian"
+    ],
+    "top": "chain",
+    "slots": 14
+  }
+]
