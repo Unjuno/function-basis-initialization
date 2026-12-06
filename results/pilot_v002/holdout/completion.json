@@ -1,0 +1,19 @@
+{
+  "phase": "holdout",
+  "completed_utc": "2026-12-06T04:34:18.305827+00:00",
+  "functions": 50,
+  "fits": 1600,
+  "config_sha256": "a9509b2c1324df7625b2a915185eaedbd858e0a377716bb7498371ce28bc1eb9",
+  "implementation": {
+    "files": {
+      "model.py": "2f16aa84205d35780133faed5bb44fab3456d6f7fd00bfadd64f856a26b45a18",
+      "tasks.py": "6fc27c310f9eecb3d2a111357b0ab7daf7c59b2679f08011225b8e3d20615d69",
+      "benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+    },
+    "sha256": "c573153169027de16bf6634d44cbc176690057135c15bbfc56c058077488225d"
+  },
+  "manifest_sha256": "7cc75788b5683e3daa3cb259777a3a222dfcc539b295d8d75601d2a908fb66cd",
+  "selector_sha256": "1089a8d4e6773a89f664d0a9b9e4f41e805aee0464d1d74297fd549cd7855180",
+  "failed_fits": 0,
+  "total_seconds": 62.97810338198906
+}

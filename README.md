@@ -26,6 +26,12 @@ The research question is whether observations of a new function can predict a us
 
 この結果は、現行の低コスト選択器の失敗を示すものであり、元素の存在や一般的な初期化選択の可能性を否定するものではない。次版の評価集合は新規に用意する。
 
+## pilot-v002 の結果
+
+**一次比較: FAIL（固定法へのフォールバックにより0%）。** 開発60関数・評価50関数、主比較3520適合、追加の対照介入1200適合。開発内CVで最良の適応規則は+3.13%に留まり、5%のゲートに達しなかった。全8候補の検証探索は+56.50%（探索的）。対照介入ではsinの入力重みスケール拡大で+97.33%、tanhで−34.07%、観測スペクトル対別関数スペクトルで+89.16%。いずれも指定条件での結果で、元素の普遍性を示さない。97節点補間に対する優位性も未確立。
+
+[事前固定プロトコル](docs/protocol_v002.md) · [結果報告](results/pilot_v002/report_ja.md) · [一次集計](results/pilot_v002/summary_v002.json) · [対照介入](results/pilot_v002/factorial_summary_v002.json) · [時間測定](results/pilot_v002/timing_summary_v002.json) · [保存物](results/pilot_v002/artifact_manifest.json)
+
 ## 再現
 
 Python 3.11以上、CPU、NumPy float64。実測環境の版は `requirements-lock.txt` と各実験の `environment.json` に記録します。

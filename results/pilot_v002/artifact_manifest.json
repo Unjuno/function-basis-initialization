@@ -1,0 +1,810 @@
+{
+  "experiment_id": "pilot-v002",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 799,
+      "sha256": "a79e2f6c41dff5ec2c4553d11be76ad5df336a0282a292fca7f62d40d517ec80",
+      "publication": "publish"
+    },
+    {
+      "path": "development/arrays/kink-development-00.npz",
+      "bytes": 239653,
+      "sha256": "87637276693beec9127f03f84def988184061c3976c9c188dca1950381cae7ef",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-01.npz",
+      "bytes": 240131,
+      "sha256": "9ec516af01f0632b2f639c92bb8e08967b40f9964334fa5c209ca8e7e05f030d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-02.npz",
+      "bytes": 240012,
+      "sha256": "005b67fe5135f5eb27f1429324d86f18aec660ce59cd6f6459949b3b6d325d49",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-03.npz",
+      "bytes": 239831,
+      "sha256": "e9aa80d50ec6494e23e198c73b251af412e92faadab3933183972172f47e2672",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-04.npz",
+      "bytes": 239983,
+      "sha256": "6355f97c65f865587cc6911c28ccdeb37830b90f1d3a550513afaf1409643ff1",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-05.npz",
+      "bytes": 239883,
+      "sha256": "dd4e4d3f1cca6d625a95a7b2757a55c71eb44aeb6d64e457450c4cab05f17d71",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-06.npz",
+      "bytes": 239717,
+      "sha256": "f19d8cea779b014843facd9a99cace085f4f6f8e9d33744bf6ca4f41c071ada4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-07.npz",
+      "bytes": 240078,
+      "sha256": "89783e61bf9f60231901b7af372666e10525ca66ce49a336c04ce0dc3f3fe2b0",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-08.npz",
+      "bytes": 240007,
+      "sha256": "51ce917ce0b04aff4cbb66575809d2d4e926c29a35ed09389109d5bdc8b772f8",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-09.npz",
+      "bytes": 239896,
+      "sha256": "ef929ff3d13e134bbfa67a96219f5b3ff22eebda031f4cda5cbbb498849831f7",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-10.npz",
+      "bytes": 239727,
+      "sha256": "5bfdc1ad288028edaded4e48e6ced2ed19da492563b8d405520fe2d0cea596a5",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/kink-development-11.npz",
+      "bytes": 240089,
+      "sha256": "405f86278f096cb1cf55e5b722a51e1eb3ec319ad06251288c63d3624291f45b",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-00.npz",
+      "bytes": 239726,
+      "sha256": "89f407950cbe73357d431eacef00cbf3ea743d65f1ef169c11de3bc7b6311012",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-01.npz",
+      "bytes": 239775,
+      "sha256": "43b287d99f8c7c0bd4dab658bc78e2472305dc950d53a4060b0fb31b79e45e37",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-02.npz",
+      "bytes": 239348,
+      "sha256": "154225150eeb07b7430f1a84ad3b29d20016bdc98680fcf4177ddc6d4cb721b1",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-03.npz",
+      "bytes": 239900,
+      "sha256": "d16f5364d7a38da6d3b5f7f3d43937ade8b7633518912925d6c8b20abdd06414",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-04.npz",
+      "bytes": 239586,
+      "sha256": "7cf8adda5ba35e79e2a1bcb133e18a91543f8ab7526ef78224b540d7f63f4420",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-05.npz",
+      "bytes": 239252,
+      "sha256": "488fc40c8d0abb91e9295ce691e74901c00add6b96057f2dab671a4825078457",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-06.npz",
+      "bytes": 239966,
+      "sha256": "76da73346b41312efb76118d62e798f204e46aad7c62c19cacdb9744009d9274",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-07.npz",
+      "bytes": 240111,
+      "sha256": "67f1e891d8224c93b7a6cde54712507b2508f9c559d6846096d0afc35d383ecf",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-08.npz",
+      "bytes": 240064,
+      "sha256": "c29bf8330d8e7fb1f2b3e914fa176ad27bab355fae959b765b7dea28f53c4527",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-09.npz",
+      "bytes": 238894,
+      "sha256": "6c120e0d37aee932c92e50402f4b33d5e535abb4aaffa2675accb8449cf65cb3",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-10.npz",
+      "bytes": 240176,
+      "sha256": "82387768940585341e7f7e3e6bc3b10883559223c713d6afaaee63039be4aef1",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/localized-development-11.npz",
+      "bytes": 240077,
+      "sha256": "bbe73b5356a4028b3fbe0f3ee4b14af9ceee7a59247d87404cad385b1b239e49",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-00.npz",
+      "bytes": 239816,
+      "sha256": "573310d38b945c6babaea8c71185a1e1a67d2f838769a66ad9b92467b6a4bb38",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-01.npz",
+      "bytes": 238500,
+      "sha256": "63ab3c35c2e1116417c25f9a4ea8824f705a03402ea4ff2e45427955f25e195c",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-02.npz",
+      "bytes": 239197,
+      "sha256": "a2c09106a041663611a05a12c6a555425d3bd0721b8cb53abaa9fde4a61739d9",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-03.npz",
+      "bytes": 239461,
+      "sha256": "132564e50f5d2121525081447ae75e690415175fa69d3c94bf18f8ffcedb3da0",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-04.npz",
+      "bytes": 239905,
+      "sha256": "fdb3127d0139ccdce4a67063d78b81e4e58b6b2467e1227284fb697f02d947c2",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-05.npz",
+      "bytes": 239306,
+      "sha256": "5ec10c71486f7aba022e1b0d9e1a48ead5cc4a223b4683b88f72773b142262b7",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-06.npz",
+      "bytes": 239868,
+      "sha256": "c84a647b0ed346fc48352e40bf42db0e4ae6fb1f7a09c1ae9c60d5a1ac171035",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-07.npz",
+      "bytes": 238575,
+      "sha256": "5a5aa7cc4f7696036d376b3ea36e930ced47d24688b3107f247f4a7f75782fb3",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-08.npz",
+      "bytes": 238612,
+      "sha256": "bc131ada78a2231c2ba4dda3208ab0f167497041cd5673e00c542f6d71e3b8d4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-09.npz",
+      "bytes": 239110,
+      "sha256": "c1f799a62dca92a4530b15dce6c0b0983f0f8e4f35d8a6fcfcb96502d0d22aae",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-10.npz",
+      "bytes": 239976,
+      "sha256": "ac4b57d61faf6293d687d6456ece9b4e28b3cd55ec9d2cb04efa9651496dd12d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/mixed-development-11.npz",
+      "bytes": 238766,
+      "sha256": "187d3e8ff2bfa4f6dc15b8d6e177ad65e37b9c9b21edad32a96ebb4a5b517773",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-00.npz",
+      "bytes": 239095,
+      "sha256": "d2f969da9c67f6e0a858bb3d6cf2c9a5f7f4622acf5912e187416d8eb8d4f91c",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-01.npz",
+      "bytes": 239294,
+      "sha256": "5c6e4d49571d1a7313590c536c50791ac91c5058f1d84c6add87c0039b78269b",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-02.npz",
+      "bytes": 239910,
+      "sha256": "54c8470c746f3785e6658aaf0026b0b6b46b305e605d4eb0e9b888568c3710a4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-03.npz",
+      "bytes": 239179,
+      "sha256": "544a38f099eab7551a0b72dc9783a562d56743c1ae74e2c0b0c995a52ce49676",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-04.npz",
+      "bytes": 237331,
+      "sha256": "d1d69688ca2fe62dcc4b62313afa4e95db22db9d3d74d0fb7cf8161359fca4e1",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-05.npz",
+      "bytes": 239383,
+      "sha256": "2edcb8d5dc3331ae9503c4b7f1444746c21d2585d5ab2cc3a504762fa9a813b0",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-06.npz",
+      "bytes": 237292,
+      "sha256": "dc9eaf813c6bdcd067393fa07c7a4e948c6dfa8b1c83abac0e4af2259cc18f27",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-07.npz",
+      "bytes": 238987,
+      "sha256": "baf78d8f448d280e117992d25c3afa53138874c54614bcdba83a0dc959c8c40b",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-08.npz",
+      "bytes": 239621,
+      "sha256": "45f9f1fc0a8e6a5084872065560dd2132295fc5f6295e9c694872532ace6676d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-09.npz",
+      "bytes": 238243,
+      "sha256": "159ca0e711ab12a425c08c03017ab0c19b506b822c616fef4d3860d7a03f6152",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-10.npz",
+      "bytes": 239426,
+      "sha256": "febf6fe282e37b6da5568f78b3ee0b19c8486ff0e025335097c09e517652ea97",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/oscillatory-development-11.npz",
+      "bytes": 238241,
+      "sha256": "c00086ad741e486c942b93d3d28537b6c08ce2f33a9549e54d94de3b14207bac",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-00.npz",
+      "bytes": 240106,
+      "sha256": "fbff68670caae33750d682a915046a38a5df5f6eb10398cec727575fb8768141",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-01.npz",
+      "bytes": 239951,
+      "sha256": "c2e856e56bca0adecbad57044cf64b7d808040dab06901ef5010b428b95d3fe4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-02.npz",
+      "bytes": 240082,
+      "sha256": "12e4d5daf7d360b47731fa5b41a9b0ab4174ae4bc7753843d2baec54dbde1838",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-03.npz",
+      "bytes": 240013,
+      "sha256": "daab06a382cb32f85ae79a4f968bf6ed3b5e744493ce98aef4269dd1a2efc7b7",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-04.npz",
+      "bytes": 240099,
+      "sha256": "308ae7a1979bde98ef98cb20401d6ab1e1d9429cab2141517178b567a35571ce",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-05.npz",
+      "bytes": 240120,
+      "sha256": "ae4029b87cb3474ce837289f234eff002a0c594ec77f8b1d646d71f872ac2b53",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-06.npz",
+      "bytes": 240087,
+      "sha256": "4ca87fbd1f52a55d905d1cb1e5dbb98fd49e46a6700e7e4358a2c248d066eb1e",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-07.npz",
+      "bytes": 239987,
+      "sha256": "8e9a5298c798cd7bbf25b42fa42b97e871058e86b8074da0bca05fa654216602",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-08.npz",
+      "bytes": 240252,
+      "sha256": "7a2d3278d9c01036b182d1a50d2d4451abcc67b81ae49acf68e904755c7a8d28",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-09.npz",
+      "bytes": 239998,
+      "sha256": "30c2b1811eb6505013e66e6e0e1e3d638559afdd7edc85553413eaef1756613d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-10.npz",
+      "bytes": 240031,
+      "sha256": "039ddf8baa01229796b1a290b045f3e5cbabe5cd14dbf5d92460fe4ee39d4d97",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/arrays/polynomial-development-11.npz",
+      "bytes": 239930,
+      "sha256": "1f8b2738db93aded16e1f14ffe19627cde58fb3472263dfcb33230cf6373d899",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "development/completion.json",
+      "bytes": 834,
+      "sha256": "4e511a15368e0e3a7c1495ecdf2c1f3d95905fb7cb36c1c83cd504f27f5f38eb",
+      "publication": "publish"
+    },
+    {
+      "path": "development/environment.json",
+      "bytes": 3662,
+      "sha256": "8077879e526deb270868f39cdcd4155539fc1fae6098dbca84a5ea51065cfbaf",
+      "publication": "publish"
+    },
+    {
+      "path": "development/failures.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "publication": "publish"
+    },
+    {
+      "path": "development/metrics.csv",
+      "bytes": 276838,
+      "sha256": "05f8dd7fba7d3a51adee44ceee4bd3bbb1b2d9c23c22ccfe61e0953c6eed8696",
+      "publication": "publish"
+    },
+    {
+      "path": "development/reference_metrics.csv",
+      "bytes": 3461,
+      "sha256": "d5172827633df077697aca1bb06da01a0f776484299f910f90bef3ead407eb44",
+      "publication": "publish"
+    },
+    {
+      "path": "development/task_timings.json",
+      "bytes": 23786,
+      "sha256": "4f610e4a90c161332bdde4a84deb736a481f73960b6151d1debd0fd1f1b16101",
+      "publication": "publish"
+    },
+    {
+      "path": "factorial_summary_v002.json",
+      "bytes": 6585,
+      "sha256": "37d0c87df75e509a14205ae1dd1041987ac99145782ec6a436a4dfa4552024dd",
+      "publication": "publish"
+    },
+    {
+      "path": "factorial_v002.csv",
+      "bytes": 127831,
+      "sha256": "322f1a5af1d456f049deaedf18ddb0184a6e61e8fb2cfa01c6fbb8b8407894e8",
+      "publication": "publish"
+    },
+    {
+      "path": "frozen_v002.json",
+      "bytes": 25488,
+      "sha256": "fe800b0b693ce7362f1a5ade69b76562924cb4ed83fa8341199c289ad99e67bf",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-00.npz",
+      "bytes": 490820,
+      "sha256": "4d09ea6762f5c2317cb68749ae07831d2e0354489257beb176c5deb79d47877b",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-01.npz",
+      "bytes": 490471,
+      "sha256": "aff68407d71576f8aea15c22c41f73269dd77c1ad8b2d642fa098cfb1a0c1eec",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-02.npz",
+      "bytes": 490406,
+      "sha256": "6f13c5444b6c2e970b731a08daa3ec0ff55fee612042a5125fc6aaf6c9d11f11",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-03.npz",
+      "bytes": 488687,
+      "sha256": "daaf367a7a1b9a427b8c2b623aee1697ef539fb490ce2b2b00558015dec492ea",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-04.npz",
+      "bytes": 490453,
+      "sha256": "2ee4c9ac607c318afb357ac386a0fdbd786462b78ea2dc3b110f5d0fc055cb14",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-05.npz",
+      "bytes": 488787,
+      "sha256": "c9babe1f86637493ffe1a99037ea193bc1e8e90071fd75c46a5b64c322ab88e6",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-06.npz",
+      "bytes": 490729,
+      "sha256": "d0ad989d376aead87548cb56000aa1b32600ec3a0a5ca38ef26d29e63ae0827a",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-07.npz",
+      "bytes": 490321,
+      "sha256": "58d13f3f233d264f316870a1e933fb4d28ed95ad120ed68b2a1cecf9ae622b35",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-08.npz",
+      "bytes": 489884,
+      "sha256": "6d7d6d2b1320e7a51cefcaf37913cb2f12ad653ed7385ad92d6bb9dac57df0f4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/kink-holdout-09.npz",
+      "bytes": 490392,
+      "sha256": "f6af25db32857c4539ec7d6c208a73065a61aa8fd8a0f313867838bf128fa607",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-00.npz",
+      "bytes": 490111,
+      "sha256": "e8d2bec781eee54e1a0476c088b8ad1d38faa4d0b0fbe34199ddbb92032c998d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-01.npz",
+      "bytes": 489664,
+      "sha256": "4a5514d8048984da11a710a94177d2de27a6c1b16ff89ae285e3535fcb70de28",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-02.npz",
+      "bytes": 491038,
+      "sha256": "af0d8629ad837470ee7101c57e3c52282bbecd0626285e7ea7d984697722ec7d",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-03.npz",
+      "bytes": 489966,
+      "sha256": "761f27b46959baadc41da57cb8f6f1cf2ab4de6f3b117727fe59bf82a7553e69",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-04.npz",
+      "bytes": 490443,
+      "sha256": "0ff5814be28f30dd0ea3145c06e33f7919f91feaee30fb831c48b91ccc8b2ba8",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-05.npz",
+      "bytes": 486646,
+      "sha256": "b294a693020a85040c5bf469b4f5ab66b3e63278822d44e3c4bf3443cf088fbf",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-06.npz",
+      "bytes": 490173,
+      "sha256": "c8c17382c066dc11e8b28f531900ca4c525476764a82a37e395e22c0645364c7",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-07.npz",
+      "bytes": 486864,
+      "sha256": "a3f149b8234d0049c83ffc5a8d2ccd6ffef02a49dbd2e32e8296509219608ba7",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-08.npz",
+      "bytes": 484895,
+      "sha256": "6cb35f2fc912c9b904c6179923b9de5314241295b0c75807f8a7f7e07f207d88",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/localized-holdout-09.npz",
+      "bytes": 490853,
+      "sha256": "b7e02cfd128f1ede52e461b25575fe4b9b36b368ecc4c98b4e0e5ceccf3e04af",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-00.npz",
+      "bytes": 490260,
+      "sha256": "95613cf4cf66a4c1a5a84e008041c5444171c5be4e25a70efee8705090f54cbb",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-01.npz",
+      "bytes": 489480,
+      "sha256": "eb0c288cc0f9d46348f3bf47c9b5dbbde14bd25215c605b033ab2973364ce472",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-02.npz",
+      "bytes": 489139,
+      "sha256": "419c115092bc7e979bdc2a071feabf38d5360b01f285cac2f1b64178c3b51b04",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-03.npz",
+      "bytes": 490590,
+      "sha256": "95d4cbb9d731197d9cb4a8c369c87e34da8ad47a55865ffd67a0130ef8e33244",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-04.npz",
+      "bytes": 489832,
+      "sha256": "5a546f45b5379ee012b80a99a9b387659c520917e1142795a2e41185177eebfe",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-05.npz",
+      "bytes": 490675,
+      "sha256": "c39603dd8ad9580a7d4e7d33d09a92d2e0f2a750604f8347dd46b47c499141ab",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-06.npz",
+      "bytes": 489154,
+      "sha256": "b7e18bb9dda0a9635e415dde69dcc21f4c2d6db3c1074817b3a6c34d3e435730",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-07.npz",
+      "bytes": 490363,
+      "sha256": "97054b32611e049966d0dc748f8b20f1a7596a8d3b3b069ef431a0153ddaba14",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-08.npz",
+      "bytes": 490671,
+      "sha256": "0f34a7954ac81495071ed945b0b8a0f294677f2a9f273764b2db48d1e36449e8",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/mixed-holdout-09.npz",
+      "bytes": 488649,
+      "sha256": "396e39027ea77be0c880e7024148add363ac7d204952874a9ca6fe4ebb1137c0",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-00.npz",
+      "bytes": 489134,
+      "sha256": "fd3deea60e234c3c359994fed3cf3ca8685c3a28f1e19dfb2f69abf4249480b5",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-01.npz",
+      "bytes": 489630,
+      "sha256": "675b8079173b6ef2ae380de12bc54f6e1ca6dc76a5bf9d08c04ee2e0a4626fd0",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-02.npz",
+      "bytes": 490483,
+      "sha256": "73d7306b113a53f22ccb1abe3f6addf67093e00d7e5b3acd95a5c2acf2260d77",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-03.npz",
+      "bytes": 487658,
+      "sha256": "41b07aa5da35f8e5c2d58b41bd9be93f3ee19596424ea593115fe8c945ac7215",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-04.npz",
+      "bytes": 490681,
+      "sha256": "47289dadac045123972e2b7f2b118f47111aee41ce937260840a9390cba5901b",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-05.npz",
+      "bytes": 490270,
+      "sha256": "559090812ecb814549f076cca76535e6c8667857b89eff2b2633b397fcc27ba5",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-06.npz",
+      "bytes": 489320,
+      "sha256": "0a69084dca92b8425de18857da76c9e2d6f9096e5284391c8e3bff5f8e0eb552",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-07.npz",
+      "bytes": 488085,
+      "sha256": "57899d55ac39527965d77fca985d79dcc17299b5d21d5ed7c3c07e04d92eb652",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-08.npz",
+      "bytes": 486994,
+      "sha256": "46b6ac2601cf572b5c1ec7d8cd050e01ef4d7d45492cd5f0da8a2a5b391025a3",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/oscillatory-holdout-09.npz",
+      "bytes": 490067,
+      "sha256": "1e4a24f33ccdecd789cc04547ed982a4b923e2390d62abd9e54fdb7b0fbea4c2",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-00.npz",
+      "bytes": 490348,
+      "sha256": "b50d6a4f03cfc86a95456e3f4972049c29d8a24f53bcbece00fac0dc85e85eca",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-01.npz",
+      "bytes": 490766,
+      "sha256": "085dee14d98d83f0a6b4454bb3a5441376924b2117dfac6a9e8702fa10342ae6",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-02.npz",
+      "bytes": 490780,
+      "sha256": "482ec2f88ce1737824f7801acea231d53c0f9c8c5c62f252c42b4202f701ea05",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-03.npz",
+      "bytes": 490918,
+      "sha256": "663685932d2712e4a5370ef23390276bfedd3cf509db3eb8f3158aae2e2c3cfc",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-04.npz",
+      "bytes": 490362,
+      "sha256": "7a928760c2d4329cbfabbd12f8bf28a40d7b49cbc5f815a2c8037e3b394d05f4",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-05.npz",
+      "bytes": 491141,
+      "sha256": "fc0d6aba68e1c9107afc0da020b8d2dbfe41e4bd266441656d05187bb59826ab",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-06.npz",
+      "bytes": 490388,
+      "sha256": "69f01e68c99f351e984aa5627bc318079e90da767273157606518403f8f76325",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-07.npz",
+      "bytes": 490265,
+      "sha256": "6f20905ce068d1feee4485b9c3f1a8366df59a274cf6a25af3c87d6ab41e2d46",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-08.npz",
+      "bytes": 488047,
+      "sha256": "ada93b04d9e5437cc5cd4146b824e654aa009c115eeffb1c4f88a006ecd811cf",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/arrays/polynomial-holdout-09.npz",
+      "bytes": 489916,
+      "sha256": "2cf69b48f67aadb68a9bd0d06d65eb8126fe23e176a00ff01e375a1ece644c15",
+      "publication": "execution_workspace_only"
+    },
+    {
+      "path": "holdout/choices.json",
+      "bytes": 23575,
+      "sha256": "e44a7d49ff147df0c1c1fc8b50b0619f89228deb4867244be9f4db642c8ca80f",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/completion.json",
+      "bytes": 829,
+      "sha256": "3920cad5411c675186672194c310169d7559998ac122047872c6d9a7248372e6",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/environment.json",
+      "bytes": 3662,
+      "sha256": "5637d5dd26ccedca4ae62213d42830781867a3f4af7b2c98429bc28bdcbf8fc9",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/failures.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/metrics.csv",
+      "bytes": 249805,
+      "sha256": "3e9dba3f0112272d1742036dfe3be79e2427f82e73809741c26cbf251b537a91",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/reference_metrics.csv",
+      "bytes": 3753,
+      "sha256": "b28557041e055c7cd656681454c609cbba22755401eda61018fc00616673d605",
+      "publication": "publish"
+    },
+    {
+      "path": "holdout/task_timings.json",
+      "bytes": 20499,
+      "sha256": "96a3f63e40a871326e1e1d7aea998117d796696b7e00dd1f88405ec2fb172f97",
+      "publication": "publish"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 126664,
+      "sha256": "ecedb0e0da6b72cc8ff408f51c38ee47878ecbb4f98c0743e916c221059d824d",
+      "publication": "publish"
+    },
+    {
+      "path": "per_function_v002.csv",
+      "bytes": 8728,
+      "sha256": "30555a3781ab01b1802b40c751c6c8cc508363ae23ddea73ae76418014953ae8",
+      "publication": "publish"
+    },
+    {
+      "path": "report_ja.md",
+      "bytes": 6676,
+      "sha256": "6759fbfb7d77907485ad8e62dae10f67bb739386eeb8fa0b32bc855a6edaede9",
+      "publication": "publish"
+    },
+    {
+      "path": "selector.json",
+      "bytes": 26746,
+      "sha256": "aaa4fdb5da865028ede2111b2c9417e4e6915622a933b3d673b193a676679043",
+      "publication": "publish"
+    },
+    {
+      "path": "summary_v002.json",
+      "bytes": 4875,
+      "sha256": "f9be5f7e53b05d9f5447e2e66662596c1f6167f3e8dd2f5758e92465105f4d2e",
+      "publication": "publish"
+    },
+    {
+      "path": "timing_summary_v002.json",
+      "bytes": 4438,
+      "sha256": "fd3bd59eef0cc5b831919349600e34aa514c6e325a9992ede7e37a20fbfeb79c",
+      "publication": "publish"
+    },
+    {
+      "path": "timing_v002.csv",
+      "bytes": 3204,
+      "sha256": "ce6300aec0ed99247139ccc99e9527b83b7059fede841aaaf591adddcff5c037",
+      "publication": "publish"
+    }
+  ],
+  "note": "NPZ snapshots for the 110 main-comparison tasks are retained in the execution workspace. Factorial CSV records all fits; individual factorial weights were not saved. Regeneration uses frozen protocol and code; cross-platform bitwise identity not guaranteed."
+}
