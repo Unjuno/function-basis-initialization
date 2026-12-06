@@ -1,0 +1,53 @@
+{
+  "experiment_id": "motif-v001",
+  "encoding": "concatenate each file’s gz.partNN in order, then gzip-decompress to original JSON",
+  "files": [
+    {
+      "path": "library.json",
+      "bytes": 264468,
+      "sha256": "abd5915e178a640fbc782bfe0211e8e006d4ca11b24ce13f9127398bfeca813c",
+      "parts": [
+        {
+          "name": "library.json.gz.part00",
+          "bytes": 18308,
+          "sha256": "9efe4f40066cd3626f13385b2b80d8cb4e360f67b95f3d36de98c1f1e2d846b9"
+        }
+      ]
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 69451,
+      "sha256": "ab904b6c29026f3bd8020c2b84889078c127e85d1a71cc2dba2a3c1281b099de",
+      "parts": [
+        {
+          "name": "manifest.json.gz.part00",
+          "bytes": 27500,
+          "sha256": "61b7cd461a4db9bd6a3cbd6120bdbdf580cc694c287f8dfea816aeee492874bb"
+        }
+      ]
+    },
+    {
+      "path": "frozen.json",
+      "bytes": 475561,
+      "sha256": "f39c0b0d5ea1f33f453e1f2bd66d3175f0949a999a292105016272f100a7cc21",
+      "parts": [
+        {
+          "name": "frozen.json.gz.part00",
+          "bytes": 75000,
+          "sha256": "43f585aa04accda7d435bf31af83ae6574c1fd567ec34788eaf41d9732973e10"
+        },
+        {
+          "name": "frozen.json.gz.part01",
+          "bytes": 75000,
+          "sha256": "852e7b11edfe86db138193c0bf18ae36de39bc2ca6915abca0b4e3c1936de27a"
+        },
+        {
+          "name": "frozen.json.gz.part02",
+          "bytes": 49026,
+          "sha256": "72efb145a38eb96ee65dca0c6e4f346859b6c6f1212b1f7381b4bd65971bbe9a"
+        }
+      ]
+    }
+  ],
+  "code_commit": "569c9ed2affd4d1299cb3f1cbaf446fd55aa3aee"
+}
