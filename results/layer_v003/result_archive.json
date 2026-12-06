@@ -1,0 +1,38 @@
+{
+  "files": [
+    {
+      "file": "metrics.csv",
+      "bytes": 752134,
+      "sha256": "ed3c43e5676d8315fa2086a6bf684ac1b103bf03f3c8e6596eabe66bb006ecb6",
+      "gzip_bytes": 179938,
+      "gzip_sha256": "2de0748224bd355da725477dd0047d435aa85325f7f4bc3c99b881636201806b"
+    },
+    {
+      "file": "trajectories.csv",
+      "bytes": 8380809,
+      "sha256": "f3651313cf7ff500299f27a396ac4578cd3e4c9bd451b57aacdf552b95dfc8e2",
+      "gzip_bytes": 2316618,
+      "gzip_sha256": "fa32c420d8b29697f4d749def3ff44901e85faad3dea340dfff86296f228957b"
+    },
+    {
+      "file": "atlas.csv",
+      "bytes": 23345,
+      "sha256": "09daa91eb90ec51a6640d5f8b7908237f9639ce6bd94af632e38d02204c8cb5f",
+      "gzip_bytes": 7644,
+      "gzip_sha256": "7605ae0458c568a21741df7d3550a1624d3aeafd83648958ec0c532a828f37c7"
+    }
+  ],
+  "weights_manifest": "freeze.json",
+  "workspace_only": [
+    "trajectories.csv.gz",
+    "arrays/"
+  ],
+  "published": [
+    "atlas.csv.gz",
+    "order_cross.csv",
+    "topology_per_task.csv",
+    "summary.json",
+    "verification.json",
+    "metrics.csv.gz"
+  ]
+}

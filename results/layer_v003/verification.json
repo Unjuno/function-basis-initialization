@@ -1,0 +1,19 @@
+{
+  "verified_models": 7872,
+  "verified_trajectory_rows": 62976,
+  "verified_mask_contrasts": 15,
+  "verified_crossed_order_cells": 4,
+  "primary_bootstrap_verified": true,
+  "checkpoint_hashes_verified": true,
+  "primary": 0.7476664335226959,
+  "ci95": [
+    0.6967344058514682,
+    0.7946012291793412
+  ],
+  "atlas_cells": 320,
+  "diagnostic": {
+    "train_loss_worsened_75_to_150": 0,
+    "train_loss_improvement_lt_1pct": 24,
+    "n": 7680
+  }
+}

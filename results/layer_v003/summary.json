@@ -1,0 +1,65 @@
+{
+  "primary": {
+    "improvement": 0.7476664335226959,
+    "ci95": [
+      0.6967344058514682,
+      0.7946012291793412
+    ],
+    "decision": "PASS"
+  },
+  "crossed_order": {
+    "A:old": {
+      "improvement": 0.5714125760463336,
+      "wins": 10,
+      "n": 12
+    },
+    "A:new": {
+      "improvement": 0.37377209757312285,
+      "wins": 10,
+      "n": 12
+    },
+    "B:old": {
+      "improvement": 0.43498801573535334,
+      "wins": 11,
+      "n": 12
+    },
+    "B:new": {
+      "improvement": 0.04260088193634456,
+      "wins": 6,
+      "n": 12
+    }
+  },
+  "mask_effects": {
+    "additive_kink": {
+      "cross0": -0.46364597709297084,
+      "cross1": -0.4991434849349277,
+      "cross2": -0.3046645919266323
+    },
+    "additive_smooth": {
+      "cross0": -1.0862550555299149,
+      "cross1": -1.5161835838303368,
+      "cross2": -0.8013238879280382
+    },
+    "relu_then_sin": {
+      "cross0": 0.6286208185175244,
+      "cross1": 0.6370427317062614,
+      "cross2": 0.6331579925092352
+    },
+    "sin_then_relu": {
+      "cross0": 0.5097808875551801,
+      "cross1": 0.41902771066180244,
+      "cross2": 0.5233761323871702
+    },
+    "third_tanh": {
+      "cross0": 0.5603790961107835,
+      "cross1": 0.5413422444317602,
+      "cross2": 0.5684271810711455
+    }
+  },
+  "fits": 7872,
+  "n_new_functions": 30,
+  "n_old_functions": 24,
+  "trajectory_rows": 62976,
+  "freeze_sha256": "231053804ccdf40df72aeddd02b3dd9fab7692b4135d443c6cea06021efcccee",
+  "fit_seconds": 25.189411467988975
+}
