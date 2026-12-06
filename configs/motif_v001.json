@@ -1,0 +1,15 @@
+{
+  "experiment_id": "motif-v001",
+  "task_seed": 2026120701,
+  "families": ["polynomial","oscillatory","localized","kink","mixed","windowed","phase_modulated","windowed_phase"],
+  "tasks_per_family": 10,
+  "n_train": 64,
+  "n_validation": 64,
+  "n_test": 512,
+  "slot_budget": 97,
+  "ridge": 1e-7,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 80019,
+  "practical_improvement": 0.1,
+  "primary_families": ["windowed","phase_modulated","windowed_phase"]
+}
