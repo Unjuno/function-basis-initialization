@@ -74,3 +74,12 @@ python -m fbi.analysis --input results/reproduction
 - [学習済みReLU折点の探索的解析](results/relu_knot_audit_v001/report_ja.md): 320行。対象折点付近への傾き変化量の集中を観測したが、特異的除去の因果的優位性は未確認。
 
 設計済みモチーフ・自然出現・因果的機能・再利用と合成予測を段階分けする。現在は元素の認定や周期律の発見ではない。
+
+
+## 層間元素表：活性化順序・接続・中間出力
+- [層間元素表の仕様](docs/layer_element_schema.md)
+- [固定プロトコル](docs/protocol_layer_v001.md)
+- [layer-v001結果](results/layer_v001/report_ja.md): 104条件、30関数、6240適合、31680層記述子。生成順序に整合する2層構成は逆順に対し57.14%改善（95%区間37.22〜71.42%、一次比較PASS）。対象生成構造が既知の限定された合成関数実験であり、元素の自然発見や普遍性は未確立。
+- [公開データの復元・ハッシュ](results/layer_v001/result_archive.json) · [独立集計検算](src/fbi/verify_layer_atlas.py)
+
+失敗条件を含む全比較を保存し、結合則は測定された対象・予算に条件づけて扱う。結果を見た後に条件を変更する場合は別バージョンに分離する。

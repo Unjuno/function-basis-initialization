@@ -1,0 +1,100 @@
+{
+  "encoding": "concatenate each file ordered gzip parts, then decompress to CSV",
+  "published": [
+    {
+      "path": "metrics.csv",
+      "bytes": 626812,
+      "sha256": "e8025de21988afc312ad8cc76cafe8b91f6d6b2a4f2b947e8f90a1d3663f2103",
+      "parts": [
+        {
+          "name": "metrics.csv.gz.part00",
+          "bytes": 80000,
+          "sha256": "2b1ad09d9d4d3568296c19c414174be1d23aba3c289d3ae0e5c3d8551da3119e"
+        },
+        {
+          "name": "metrics.csv.gz.part01",
+          "bytes": 65579,
+          "sha256": "76dfec196a8432dd798148a5b81905b750a995c9bb09b37e400bfaa54f84db5e"
+        }
+      ]
+    },
+    {
+      "path": "atlas.csv",
+      "bytes": 44897,
+      "sha256": "da15c55749e9147c7f407e2153911ead7312d251cd107777ac28da34083c5e69",
+      "parts": [
+        {
+          "name": "atlas.csv.gz.part00",
+          "bytes": 12618,
+          "sha256": "8deaf4d667a70de0f225fd788cb526d64eb0c24c3a04d94f66058a1dabb57c83"
+        }
+      ]
+    },
+    {
+      "path": "layer_atlas.csv",
+      "bytes": 268771,
+      "sha256": "b94eb28172fedb1ef104ce853a1ee7af476c7a6ec50f2b8993cff9eba216a8dc",
+      "parts": [
+        {
+          "name": "layer_atlas.csv.gz.part00",
+          "bytes": 53188,
+          "sha256": "821b187b9a6b8d0ff3f7a605fdafaca6d150cb81afdc7d47ea69837acc734bc5"
+        }
+      ]
+    },
+    {
+      "path": "layer_descriptors.csv",
+      "bytes": 3262557,
+      "sha256": "0ff75a79f214de5e6f7a667cb68ad6193891b84540e1d40fdecf986a522b0aa1",
+      "parts": [
+        {
+          "name": "layer_descriptors.csv.gz.part00",
+          "bytes": 80000,
+          "sha256": "06d447ffb1c4f881990997e7dd719e57e85417bafa45198469097c3a46fcb4d8"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part01",
+          "bytes": 80000,
+          "sha256": "53b05675fdbd99997da67eb7fced567f5085d19fc2dd732e1b72d789de506a7a"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part02",
+          "bytes": 80000,
+          "sha256": "7498f04ed5433c39778b29b005dc26989b016af94f30d00a915cee00b1f6dbcf"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part03",
+          "bytes": 80000,
+          "sha256": "925256972423aced882989ee012ecdff79b233cd835fd8132a22ac3607d6912c"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part04",
+          "bytes": 80000,
+          "sha256": "b118fdf9a4ee7652be1064c6283200b0d07ca60f0010f2d810e82490ed1b8436"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part05",
+          "bytes": 80000,
+          "sha256": "e1351cbeb0df7bfc0486212c5768544d4d6a6d2d90227f61b870b2af6ccc59e3"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part06",
+          "bytes": 80000,
+          "sha256": "d1b3c8c5e1ef9006324aa7d76f21079c059948b80ec6ad3e8d11309f6a435d81"
+        },
+        {
+          "name": "layer_descriptors.csv.gz.part07",
+          "bytes": 59714,
+          "sha256": "59ebb0eef0356bd852ded8ce79919e0d1840ff78f249b33e8748a8f9e8f961a7"
+        }
+      ]
+    }
+  ],
+  "workspace_only": [
+    {
+      "path": "arrays/",
+      "files": 120,
+      "sha256_manifest": "freeze.json array_sha256"
+    }
+  ]
+}

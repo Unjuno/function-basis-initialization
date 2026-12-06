@@ -1,0 +1,395 @@
+{
+  "experiment_id": "layer-v001",
+  "primary": {
+    "improvement": 0.5714125760463336,
+    "ci95": [
+      0.37220346786592684,
+      0.7142281961879654
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 2,
+    "decision": "PASS"
+  },
+  "n_tasks": 30,
+  "n_primary": 12,
+  "fits": 6240,
+  "descriptor_rows": 31680,
+  "arms": 104,
+  "family_summary": {
+    "additive_kink": {
+      "2": {
+        "selected_deep_median": 0.0027559704203295905,
+        "selected_shallow_median": 0.004964963891459266,
+        "deep_vs_shallow": {
+          "improvement": 0.43672937907214565,
+          "ci95": [
+            0.2615049173063674,
+            0.5623358704328811
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d2:sin-sin:block",
+          "d2:sin-sin:block",
+          "d2:relu-relu:cross",
+          "d2:sin-sin:block",
+          "d2:sin-sin:block",
+          "d2:sin-sin:block"
+        ],
+        "shallow_choices": [
+          "shallow65:sin",
+          "shallow65:sin",
+          "shallow65:relu",
+          "shallow65:sin",
+          "shallow65:sin",
+          "shallow65:relu"
+        ]
+      },
+      "3": {
+        "selected_deep_median": 0.0035346120716305907,
+        "selected_shallow_median": 0.003944918586240404,
+        "deep_vs_shallow": {
+          "improvement": 0.28776501285429,
+          "ci95": [
+            0.060530885701448885,
+            0.4600368770045132
+          ],
+          "wins": 5,
+          "ties": 0,
+          "losses": 1
+        },
+        "deep_choices": [
+          "d3:sin-sin-tanh:block-block",
+          "d3:sin-sin-relu:block-block",
+          "d3:sin-sin-sin:block-block",
+          "d3:sin-relu-sin:block-cross",
+          "d3:relu-relu-gaussian:block-block",
+          "d3:sin-sin-tanh:block-block"
+        ],
+        "shallow_choices": [
+          "shallow105:sin",
+          "shallow105:sin",
+          "shallow105:sin",
+          "shallow105:sin",
+          "shallow105:relu",
+          "shallow105:sin"
+        ]
+      }
+    },
+    "additive_smooth": {
+      "2": {
+        "selected_deep_median": 0.0020761066752891474,
+        "selected_shallow_median": 0.019689581809167876,
+        "deep_vs_shallow": {
+          "improvement": 0.9120245873644912,
+          "ci95": [
+            0.8629765080688756,
+            0.9441146005975062
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d2:sin-sin:block",
+          "d2:tanh-gaussian:block",
+          "d2:sin-sin:block",
+          "d2:tanh-gaussian:block",
+          "d2:tanh-gaussian:block",
+          "d2:sin-sin:block"
+        ],
+        "shallow_choices": [
+          "shallow65:gaussian",
+          "shallow65:tanh",
+          "shallow65:gaussian",
+          "shallow65:gaussian",
+          "shallow65:gaussian",
+          "shallow65:gaussian"
+        ]
+      },
+      "3": {
+        "selected_deep_median": 0.001233677873534929,
+        "selected_shallow_median": 0.006825618954009904,
+        "deep_vs_shallow": {
+          "improvement": 0.8861126585595658,
+          "ci95": [
+            0.8184427427082362,
+            0.9370040091370505
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d3:sin-sin-relu:block-block",
+          "d3:sin-sin-tanh:block-block",
+          "d3:sin-sin-sin:block-block",
+          "d3:sin-sin-tanh:block-block",
+          "d3:sin-sin-tanh:block-block",
+          "d3:sin-sin-tanh:block-block"
+        ],
+        "shallow_choices": [
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:sin",
+          "shallow105:gaussian"
+        ]
+      }
+    },
+    "relu_then_sin": {
+      "2": {
+        "selected_deep_median": 0.0696806487343345,
+        "selected_shallow_median": 0.07497290663884104,
+        "deep_vs_shallow": {
+          "improvement": 0.2726476409703047,
+          "ci95": [
+            0.07435070495257659,
+            0.41989471532021666
+          ],
+          "wins": 5,
+          "ties": 0,
+          "losses": 1
+        },
+        "deep_choices": [
+          "d2:sin-sin:cross",
+          "d2:sin-sin:cross",
+          "d2:relu-sin:cross",
+          "d2:tanh-sin:cross",
+          "d2:relu-sin:cross",
+          "d2:relu-sin:cross"
+        ],
+        "shallow_choices": [
+          "shallow65:sin",
+          "shallow65:sin",
+          "shallow65:gaussian",
+          "shallow65:sin",
+          "shallow65:tanh",
+          "shallow65:sin"
+        ]
+      },
+      "3": {
+        "selected_deep_median": 0.060294532300368756,
+        "selected_shallow_median": 0.06581073629881046,
+        "deep_vs_shallow": {
+          "improvement": 0.3347772275351357,
+          "ci95": [
+            -0.0165446586192253,
+            0.5493449337658857
+          ],
+          "wins": 5,
+          "ties": 0,
+          "losses": 1
+        },
+        "deep_choices": [
+          "d3:relu-sin-sin:cross-cross",
+          "d3:relu-sin-sin:cross-block",
+          "d3:relu-sin-sin:cross-block",
+          "d3:relu-sin-gaussian:cross-block",
+          "d3:relu-sin-tanh:cross-block",
+          "d3:relu-sin-gaussian:cross-block"
+        ],
+        "shallow_choices": [
+          "shallow105:sin",
+          "shallow105:tanh",
+          "shallow105:sin",
+          "shallow105:sin",
+          "shallow105:relu",
+          "shallow105:sin"
+        ]
+      }
+    },
+    "sin_then_relu": {
+      "2": {
+        "selected_deep_median": 0.031177998844887558,
+        "selected_shallow_median": 0.16562082652976584,
+        "deep_vs_shallow": {
+          "improvement": 0.7839690727684214,
+          "ci95": [
+            0.6856828269415745,
+            0.8662668337326345
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d2:sin-relu:cross",
+          "d2:sin-relu:cross",
+          "d2:sin-relu:cross",
+          "d2:sin-sin:cross",
+          "d2:sin-relu:cross",
+          "d2:sin-sin:cross"
+        ],
+        "shallow_choices": [
+          "shallow65:gaussian",
+          "shallow65:gaussian",
+          "shallow65:gaussian",
+          "shallow65:tanh",
+          "shallow65:tanh",
+          "shallow65:sin"
+        ]
+      },
+      "3": {
+        "selected_deep_median": 0.025284231441216255,
+        "selected_shallow_median": 0.12167238092503017,
+        "deep_vs_shallow": {
+          "improvement": 0.7746693817920265,
+          "ci95": [
+            0.6867079301367566,
+            0.8426241256904342
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d3:sin-sin-relu:cross-block",
+          "d3:sin-sin-relu:cross-block",
+          "d3:sin-relu-relu:cross-block",
+          "d3:relu-sin-gaussian:block-cross",
+          "d3:sin-sin-sin:block-cross",
+          "d3:sin-relu-relu:cross-block"
+        ],
+        "shallow_choices": [
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:sin"
+        ]
+      }
+    },
+    "third_tanh": {
+      "2": {
+        "selected_deep_median": 0.1972048687987103,
+        "selected_shallow_median": 0.3081413132235475,
+        "deep_vs_shallow": {
+          "improvement": 0.24824906400188584,
+          "ci95": [
+            0.13018103070223186,
+            0.3618874601653365
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d2:gaussian-gaussian:cross",
+          "d2:relu-sin:cross",
+          "d2:gaussian-sin:cross",
+          "d2:sin-sin:cross",
+          "d2:sin-sin:cross",
+          "d2:sin-gaussian:cross"
+        ],
+        "shallow_choices": [
+          "shallow65:gaussian",
+          "shallow65:tanh",
+          "shallow65:sin",
+          "shallow65:sin",
+          "shallow65:sin",
+          "shallow65:gaussian"
+        ]
+      },
+      "3": {
+        "selected_deep_median": 0.15149966195603445,
+        "selected_shallow_median": 0.27426461480804815,
+        "deep_vs_shallow": {
+          "improvement": 0.38911484672649416,
+          "ci95": [
+            0.1987592909986797,
+            0.528911927325713
+          ],
+          "wins": 6,
+          "ties": 0,
+          "losses": 0
+        },
+        "deep_choices": [
+          "d3:relu-sin-gaussian:block-cross",
+          "d3:sin-sin-sin:block-cross",
+          "d3:sin-sin-gaussian:block-cross",
+          "d3:sin-sin-tanh:cross-block",
+          "d3:sin-sin-sin:cross-block",
+          "d3:sin-sin-relu:cross-block"
+        ],
+        "shallow_choices": [
+          "shallow105:gaussian",
+          "shallow105:gaussian",
+          "shallow105:sin",
+          "shallow105:gaussian",
+          "shallow105:sin",
+          "shallow105:gaussian"
+        ]
+      }
+    }
+  },
+  "topology": {
+    "additive_kink:d2:edge1": {
+      "cross_vs_block_improvement": -0.11416760900230348,
+      "pairs_per_task": 16
+    },
+    "additive_kink:d3:edge1": {
+      "cross_vs_block_improvement": -0.037168939376036166,
+      "pairs_per_task": 32
+    },
+    "additive_kink:d3:edge2": {
+      "cross_vs_block_improvement": -0.5891410801313612,
+      "pairs_per_task": 32
+    },
+    "additive_smooth:d2:edge1": {
+      "cross_vs_block_improvement": -1.0973402355911699,
+      "pairs_per_task": 16
+    },
+    "additive_smooth:d3:edge1": {
+      "cross_vs_block_improvement": -0.8339894419375957,
+      "pairs_per_task": 32
+    },
+    "additive_smooth:d3:edge2": {
+      "cross_vs_block_improvement": -0.7264783839020629,
+      "pairs_per_task": 32
+    },
+    "relu_then_sin:d2:edge1": {
+      "cross_vs_block_improvement": 0.7147102483737291,
+      "pairs_per_task": 16
+    },
+    "relu_then_sin:d3:edge1": {
+      "cross_vs_block_improvement": 0.6719845216403253,
+      "pairs_per_task": 32
+    },
+    "relu_then_sin:d3:edge2": {
+      "cross_vs_block_improvement": 0.3883057976040909,
+      "pairs_per_task": 32
+    },
+    "sin_then_relu:d2:edge1": {
+      "cross_vs_block_improvement": 0.5730888086948198,
+      "pairs_per_task": 16
+    },
+    "sin_then_relu:d3:edge1": {
+      "cross_vs_block_improvement": 0.4481635425490787,
+      "pairs_per_task": 32
+    },
+    "sin_then_relu:d3:edge2": {
+      "cross_vs_block_improvement": 0.3103420840526748,
+      "pairs_per_task": 32
+    },
+    "third_tanh:d2:edge1": {
+      "cross_vs_block_improvement": 0.5927810482684533,
+      "pairs_per_task": 16
+    },
+    "third_tanh:d3:edge1": {
+      "cross_vs_block_improvement": 0.478818043874516,
+      "pairs_per_task": 32
+    },
+    "third_tanh:d3:edge2": {
+      "cross_vs_block_improvement": 0.3599253654551433,
+      "pairs_per_task": 32
+    }
+  },
+  "fit_wall_seconds": 36.35705072898418,
+  "frozen_sha256": "4e395484261b741ac59cc96083727438793dcc9032688dc30717540cf6997294"
+}
