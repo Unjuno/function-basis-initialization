@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "path": "metrics.csv",
+      "archive": "metrics.csv.gz",
+      "bytes": 1863648,
+      "sha256": "ff4a1c3b95d93525de1314f068f38c05c03bade1b97c14373da3f4d6357d5af9",
+      "archive_sha256": "5f155aae08e58dfcf207651e825855f0d3512467152481cde98fd9fba6c7d4f2"
+    },
+    {
+      "path": "atlas.csv",
+      "archive": "atlas.csv.gz",
+      "bytes": 134633,
+      "sha256": "60bdce92dbacd49f190381949c72533f803be09257ff4119a63f85870226ac7a",
+      "archive_sha256": "ad053abbbeaf51c1485237e68245e1b551ae98882ff87ece9a18fd6aa82f44bf"
+    },
+    {
+      "path": "layer_atlas.csv",
+      "archive": "layer_atlas.csv.gz",
+      "bytes": 890562,
+      "sha256": "e71975b4d91263703ad6ea85492a55790e42d6193a700040d670c198f108b251",
+      "archive_sha256": "5d73ace8c753732736a4c8a31e1519251aa8fb2c6038c6e59e5bf86f182e9d99"
+    },
+    {
+      "path": "layer_descriptors.csv",
+      "archive": "layer_descriptors.csv.gz",
+      "bytes": 10767029,
+      "sha256": "866e9c93cceff4ef4b31ce086d97f55afc11f5d604fffec2a5d253df403a9778",
+      "archive_sha256": "1b40b139cf98ae1f4b59babca99155ed3d137a0b4d9edd2aa181b6ea465ad47c"
+    },
+    {
+      "path": "validation.csv",
+      "archive": "validation.csv.gz",
+      "bytes": 2015760,
+      "sha256": "e60439474457afc1a75ad3c8aadd2b18bea9a09d24eeb642a4f1761dc342d07a",
+      "archive_sha256": "1cf631505b192de0cf7507cfb4d2ad0da1fddc85c2a4d683446fc56f9028c8d8"
+    },
+    {
+      "path": "arms.json",
+      "archive": "arms.json.gz",
+      "bytes": 60319,
+      "sha256": "06a52a5be5839ff0c8ed438b67919a46d74debea953bbae5dca93b7ea2f1f545",
+      "archive_sha256": "87fb4f3a261a3dfb5030129ee1626e1e2147030665c8d672ace885d91cd7ac73"
+    },
+    {
+      "path": "manifest.json",
+      "archive": "manifest.json.gz",
+      "bytes": 22556,
+      "sha256": "3973f08dba825233835b169597d7ecec656ccb960af2347ffed289af80541000",
+      "archive_sha256": "c8caf6e6a891eaf9f05b9553e914c63bab457bcac0d5ca47d4e15a8a40c95690"
+    }
+  ],
+  "note": "Full raw files and weights retained in execution workspace; publication status is recorded in report."
+}
