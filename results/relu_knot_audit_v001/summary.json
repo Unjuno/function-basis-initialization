@@ -1,0 +1,126 @@
+{
+  "status": "exploratory_posthoc",
+  "n_tasks": 10,
+  "n_seeds": 4,
+  "n_rows": 320,
+  "source_snapshot_sha256": {
+    "kink-holdout-00.npz": "4d09ea6762f5c2317cb68749ae07831d2e0354489257beb176c5deb79d47877b",
+    "kink-holdout-01.npz": "aff68407d71576f8aea15c22c41f73269dd77c1ad8b2d642fa098cfb1a0c1eec",
+    "kink-holdout-02.npz": "6f13c5444b6c2e970b731a08daa3ec0ff55fee612042a5125fc6aaf6c9d11f11",
+    "kink-holdout-03.npz": "daaf367a7a1b9a427b8c2b623aee1697ef539fb490ce2b2b00558015dec492ea",
+    "kink-holdout-04.npz": "2ee4c9ac607c318afb357ac386a0fdbd786462b78ea2dc3b110f5d0fc055cb14",
+    "kink-holdout-05.npz": "c9babe1f86637493ffe1a99037ea193bc1e8e90071fd75c46a5b64c322ab88e6",
+    "kink-holdout-06.npz": "d0ad989d376aead87548cb56000aa1b32600ec3a0a5ca38ef26d29e63ae0827a",
+    "kink-holdout-07.npz": "58d13f3f233d264f316870a1e933fb4d28ed95ad120ed68b2a1cecf9ae622b35",
+    "kink-holdout-08.npz": "6d7d6d2b1320e7a51cefcaf37913cb2f12ad653ed7385ad92d6bb9dac57df0f4",
+    "kink-holdout-09.npz": "f6af25db32857c4539ec7d6c208a73065a61aa8fd8a0f313867838bf128fa607"
+  },
+  "radius": 0.08,
+  "peak_separation": 0.1,
+  "max_canonical_error": 2.3314683517128287e-15,
+  "aggregates": {
+    "relu_he@0": {
+      "own_mass_median": 0.0,
+      "donor_mass_median": 0.2222222222222222,
+      "own_minus_donor_mass_median": -0.2222222222222222,
+      "lesion_own_nmse_median": 0.05941103559817576,
+      "lesion_donor_nmse_median": 0.05941103559817576,
+      "lesion_own_minus_donor_median": 0.0,
+      "full_refit_nmse_median": 0.054760130145814906,
+      "tasks_own_lesion_worse_than_donor": 0,
+      "tasks_own_mass_larger_than_donor": 2,
+      "removed_units_median": 0.0
+    },
+    "relu_he@25": {
+      "own_mass_median": 0.3908077743772286,
+      "donor_mass_median": 0.39183109815683675,
+      "own_minus_donor_mass_median": 0.023356230849458037,
+      "lesion_own_nmse_median": 0.00483858664121719,
+      "lesion_donor_nmse_median": 0.009099906754580382,
+      "lesion_own_minus_donor_median": -0.0006379754860040329,
+      "full_refit_nmse_median": 0.0033143905904906854,
+      "tasks_own_lesion_worse_than_donor": 4,
+      "tasks_own_mass_larger_than_donor": 6,
+      "removed_units_median": 10.875
+    },
+    "relu_he@100": {
+      "own_mass_median": 0.4698319230891756,
+      "donor_mass_median": 0.3624679539344908,
+      "own_minus_donor_mass_median": 0.06675297416401071,
+      "lesion_own_nmse_median": 0.0035187887856777122,
+      "lesion_donor_nmse_median": 0.0069429045965070275,
+      "lesion_own_minus_donor_median": -0.0022919113866686353,
+      "full_refit_nmse_median": 0.0019408535836950326,
+      "tasks_own_lesion_worse_than_donor": 3,
+      "tasks_own_mass_larger_than_donor": 8,
+      "removed_units_median": 11.75
+    },
+    "relu_he@300": {
+      "own_mass_median": 0.6809194771864912,
+      "donor_mass_median": 0.3394129443568421,
+      "own_minus_donor_mass_median": 0.23259988790651148,
+      "lesion_own_nmse_median": 0.007758555483539335,
+      "lesion_donor_nmse_median": 0.013014818988377683,
+      "lesion_own_minus_donor_median": -0.0004147360278760181,
+      "full_refit_nmse_median": 0.00012615336946966558,
+      "tasks_own_lesion_worse_than_donor": 5,
+      "tasks_own_mass_larger_than_donor": 10,
+      "removed_units_median": 14.0
+    },
+    "relu_knots@0": {
+      "own_mass_median": 0.2669939397129738,
+      "donor_mass_median": 0.2521126808678841,
+      "own_minus_donor_mass_median": 0.01488125884508976,
+      "lesion_own_nmse_median": 0.002171798228308798,
+      "lesion_donor_nmse_median": 0.0010200545973901836,
+      "lesion_own_minus_donor_median": 0.0009976089505658293,
+      "full_refit_nmse_median": 0.0002207619230671193,
+      "tasks_own_lesion_worse_than_donor": 10,
+      "tasks_own_mass_larger_than_donor": 6,
+      "removed_units_median": 8.625
+    },
+    "relu_knots@25": {
+      "own_mass_median": 0.2848766775653919,
+      "donor_mass_median": 0.2400819132325721,
+      "own_minus_donor_mass_median": 0.010958107368566209,
+      "lesion_own_nmse_median": 0.001754888477305451,
+      "lesion_donor_nmse_median": 0.0009513080646075926,
+      "lesion_own_minus_donor_median": 0.001060728193391006,
+      "full_refit_nmse_median": 9.315987054270064e-05,
+      "tasks_own_lesion_worse_than_donor": 9,
+      "tasks_own_mass_larger_than_donor": 5,
+      "removed_units_median": 8.25
+    },
+    "relu_knots@100": {
+      "own_mass_median": 0.4458979969081762,
+      "donor_mass_median": 0.2541187512899221,
+      "own_minus_donor_mass_median": 0.19623463430458865,
+      "lesion_own_nmse_median": 0.0025434314162507,
+      "lesion_donor_nmse_median": 0.0021189617850819725,
+      "lesion_own_minus_donor_median": -0.0005410931185985347,
+      "full_refit_nmse_median": 6.219880339685268e-05,
+      "tasks_own_lesion_worse_than_donor": 4,
+      "tasks_own_mass_larger_than_donor": 10,
+      "removed_units_median": 10.25
+    },
+    "relu_knots@300": {
+      "own_mass_median": 0.69644240856866,
+      "donor_mass_median": 0.27999018166652856,
+      "own_minus_donor_mass_median": 0.3570155213515132,
+      "lesion_own_nmse_median": 0.007776662471922146,
+      "lesion_donor_nmse_median": 0.012503829733799397,
+      "lesion_own_minus_donor_median": -0.0040425253765104165,
+      "full_refit_nmse_median": 1.0558738587455196e-05,
+      "tasks_own_lesion_worse_than_donor": 3,
+      "tasks_own_mass_larger_than_donor": 10,
+      "removed_units_median": 14.5
+    }
+  },
+  "limitations": [
+    "synthetic kink tasks already examined in pilot-v002",
+    "peak locations estimated from training data, fixed radius is post-hoc",
+    "donors from other nine tasks; lesion count matched, not jump mass or position; may overlap",
+    "refitting canonical hinges plus affine skip tests functional recoverability, not original network topology",
+    "no independent transfer or repeated motif discovery established"
+  ]
+}

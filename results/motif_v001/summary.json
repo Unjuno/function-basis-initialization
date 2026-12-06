@@ -1,0 +1,287 @@
+{
+  "experiment_id": "motif-v001",
+  "primary": {
+    "improvement": -4.501543175779333,
+    "ci95": [
+      -10.09261812610034,
+      -1.6642401812106518
+    ],
+    "wins": 7,
+    "ties": 0,
+    "losses": 23,
+    "decision": "FAIL"
+  },
+  "n_functions": 80,
+  "n_primary": 30,
+  "dictionary_counts": {
+    "sin": 48,
+    "relu": 19,
+    "gaussian": 39,
+    "tanh": 39,
+    "heterogeneous": 145,
+    "graph": 534,
+    "dense_unary": 534
+  },
+  "fits": 560,
+  "graph_motif_counts": {
+    "gaussian": 174,
+    "sin": 1494,
+    "relu": 77,
+    "phase_modulated": 299,
+    "tanh": 62,
+    "windowed": 11
+  },
+  "family_motif_counts": {
+    "polynomial": {
+      "gaussian": 18,
+      "sin": 189,
+      "relu": 12,
+      "phase_modulated": 33,
+      "tanh": 10,
+      "windowed": 3
+    },
+    "oscillatory": {
+      "sin": 201,
+      "tanh": 9,
+      "phase_modulated": 34,
+      "windowed": 2,
+      "gaussian": 16,
+      "relu": 5
+    },
+    "localized": {
+      "relu": 10,
+      "sin": 186,
+      "gaussian": 17,
+      "tanh": 8,
+      "phase_modulated": 41
+    },
+    "kink": {
+      "relu": 8,
+      "gaussian": 33,
+      "tanh": 6,
+      "sin": 160,
+      "phase_modulated": 44,
+      "windowed": 3
+    },
+    "mixed": {
+      "gaussian": 29,
+      "sin": 195,
+      "relu": 10,
+      "tanh": 8,
+      "phase_modulated": 30,
+      "windowed": 2
+    },
+    "windowed": {
+      "sin": 181,
+      "relu": 13,
+      "tanh": 8,
+      "phase_modulated": 38,
+      "gaussian": 20
+    },
+    "phase_modulated": {
+      "sin": 198,
+      "tanh": 7,
+      "phase_modulated": 39,
+      "relu": 10,
+      "gaussian": 16
+    },
+    "windowed_phase": {
+      "sin": 184,
+      "phase_modulated": 40,
+      "gaussian": 25,
+      "relu": 9,
+      "tanh": 6,
+      "windowed": 1
+    }
+  },
+  "median_nmse": {
+    "best_pure": 1.7836113269558102e-08,
+    "heterogeneous": 3.083255168064885e-06,
+    "dense_unary": 2.879090953762075e-06,
+    "graph": 2.4675618403120934e-05,
+    "interpolation": 0.00042244093208961627
+  },
+  "family_medians": {
+    "polynomial": {
+      "best_pure": 1.3580156572650785e-08,
+      "heterogeneous": 4.2366468196076566e-07,
+      "dense_unary": 4.1991598919905864e-07,
+      "graph": 1.704799820581198e-05,
+      "interpolation": 0.00014384498140852307
+    },
+    "oscillatory": {
+      "best_pure": 5.633201947643631e-09,
+      "heterogeneous": 8.166548482191805e-07,
+      "dense_unary": 1.1366084619779895e-06,
+      "graph": 9.426468341600005e-05,
+      "interpolation": 0.003247043597644124
+    },
+    "localized": {
+      "best_pure": 2.700252774485432e-09,
+      "heterogeneous": 1.9366033644110233e-06,
+      "dense_unary": 3.49218290418644e-06,
+      "graph": 1.5098697764770495e-05,
+      "interpolation": 1.6721842324055037e-05
+    },
+    "kink": {
+      "best_pure": 1.710556045499021e-05,
+      "heterogeneous": 1.0836187785237758e-05,
+      "dense_unary": 1.137506632861813e-05,
+      "graph": 2.117281969672185e-05,
+      "interpolation": 1.878481836064865e-05
+    },
+    "mixed": {
+      "best_pure": 2.877078261912167e-08,
+      "heterogeneous": 1.1672433741416585e-06,
+      "dense_unary": 2.9765290873935565e-06,
+      "graph": 2.1060360650331903e-05,
+      "interpolation": 0.0018307785663340469
+    },
+    "windowed": {
+      "best_pure": 7.4362090155793074e-09,
+      "heterogeneous": 1.0178608566524145e-06,
+      "dense_unary": 3.1038513844231606e-06,
+      "graph": 2.553190213886108e-05,
+      "interpolation": 0.0008486659563117253
+    },
+    "phase_modulated": {
+      "best_pure": 1.5542263830967914e-08,
+      "heterogeneous": 7.933267012225132e-06,
+      "dense_unary": 2.122388976591977e-06,
+      "graph": 9.985999114621113e-06,
+      "interpolation": 0.000667500561804353
+    },
+    "windowed_phase": {
+      "best_pure": 2.1848447940572785e-05,
+      "heterogeneous": 1.694478071718506e-05,
+      "dense_unary": 2.9360190840667904e-05,
+      "graph": 7.06442053999754e-05,
+      "interpolation": 0.0015828544555356527
+    }
+  },
+  "family_graph_vs_dense": {
+    "polynomial": {
+      "improvement": -19.271111175565785,
+      "ci95": [
+        -51.25297751805848,
+        -6.787855480266302
+      ],
+      "wins": 0,
+      "ties": 0,
+      "losses": 10
+    },
+    "oscillatory": {
+      "improvement": -43.25506823429817,
+      "ci95": [
+        -150.31151815564488,
+        -10.393080998437961
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 9
+    },
+    "localized": {
+      "improvement": -7.845364932569413,
+      "ci95": [
+        -28.441900452415734,
+        -2.1592977061647267
+      ],
+      "wins": 0,
+      "ties": 0,
+      "losses": 10
+    },
+    "kink": {
+      "improvement": -2.0001418737992998,
+      "ci95": [
+        -7.071721401247692,
+        -0.40945196971088355
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 9
+    },
+    "mixed": {
+      "improvement": -7.068097423756468,
+      "ci95": [
+        -19.587255916270944,
+        -2.1325196664281
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 9
+    },
+    "windowed": {
+      "improvement": -9.762246118901112,
+      "ci95": [
+        -35.66287780741528,
+        -1.6156309634378523
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 9
+    },
+    "phase_modulated": {
+      "improvement": -5.148224387441653,
+      "ci95": [
+        -22.259464769598363,
+        -0.5871966404060376
+      ],
+      "wins": 3,
+      "ties": 0,
+      "losses": 7
+    },
+    "windowed_phase": {
+      "improvement": -1.5165232549825838,
+      "ci95": [
+        -5.8501918050112565,
+        0.013294115087474303
+      ],
+      "wins": 3,
+      "ties": 0,
+      "losses": 7
+    }
+  },
+  "exploratory": {
+    "heterogeneous": {
+      "improvement": -3.3326451406944613,
+      "ci95": [
+        -8.034236324660014,
+        -1.046652989300646
+      ],
+      "wins": 8,
+      "ties": 0,
+      "losses": 22
+    },
+    "best_pure": {
+      "improvement": -99.65359051248008,
+      "ci95": [
+        -443.2227153214065,
+        -21.06802996459038
+      ],
+      "wins": 8,
+      "ties": 0,
+      "losses": 22
+    },
+    "interpolation": {
+      "improvement": 0.9639596837796648,
+      "ci95": [
+        0.9228568184504187,
+        0.9841337668477934
+      ],
+      "wins": 28,
+      "ties": 0,
+      "losses": 2
+    }
+  },
+  "timing_medians": {
+    "sin": 0.0024358234950341284,
+    "relu": 0.0012871765065938234,
+    "gaussian": 0.0023015180049696937,
+    "tanh": 0.0021991430112393573,
+    "heterogeneous": 0.003583989993785508,
+    "graph": 0.015241700995829888,
+    "dense_unary": 0.008303431503009051
+  },
+  "fit_wall_seconds": 2.8981587770103943,
+  "freeze_sha256": "f39c0b0d5ea1f33f453e1f2bd66d3175f0949a999a292105016272f100a7cc21"
+}
