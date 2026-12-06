@@ -1,0 +1,17 @@
+{
+  "path": "validation.csv",
+  "sha256": "ec8747e86928bfd1853368678df99459e3a1ef80d5c0e17528b0d9b815d3c800",
+  "parts": [
+    {
+      "name": "validation.csv.gz.part00",
+      "bytes": 70000,
+      "sha256": "655b6b63e8867e1080c741dbe4679e89ff400bc3f90e279e8449bb8b49719278"
+    },
+    {
+      "name": "validation.csv.gz.part01",
+      "bytes": 18270,
+      "sha256": "7fc07206d0ae37423c45e1e3739be13331f7d69f50fbfa3b594d7c49afb6667b"
+    }
+  ],
+  "encoding": "concatenate ordered gzip parts then decompress; raw NPZ snapshots retained in execution workspace, hashes in freeze.json"
+}

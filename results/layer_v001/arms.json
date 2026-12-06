@@ -1,0 +1,1354 @@
+[
+  {
+    "id": "d2:relu-relu:block",
+    "sequence": [
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-relu:cross",
+    "sequence": [
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-sin:block",
+    "sequence": [
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-sin:cross",
+    "sequence": [
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-tanh:block",
+    "sequence": [
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-tanh:cross",
+    "sequence": [
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-gaussian:block",
+    "sequence": [
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:relu-gaussian:cross",
+    "sequence": [
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-relu:block",
+    "sequence": [
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-relu:cross",
+    "sequence": [
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-sin:block",
+    "sequence": [
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-sin:cross",
+    "sequence": [
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-tanh:block",
+    "sequence": [
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-tanh:cross",
+    "sequence": [
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-gaussian:block",
+    "sequence": [
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:sin-gaussian:cross",
+    "sequence": [
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-relu:block",
+    "sequence": [
+      "tanh",
+      "relu"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-relu:cross",
+    "sequence": [
+      "tanh",
+      "relu"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-sin:block",
+    "sequence": [
+      "tanh",
+      "sin"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-sin:cross",
+    "sequence": [
+      "tanh",
+      "sin"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-tanh:block",
+    "sequence": [
+      "tanh",
+      "tanh"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-tanh:cross",
+    "sequence": [
+      "tanh",
+      "tanh"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-gaussian:block",
+    "sequence": [
+      "tanh",
+      "gaussian"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:tanh-gaussian:cross",
+    "sequence": [
+      "tanh",
+      "gaussian"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-relu:block",
+    "sequence": [
+      "gaussian",
+      "relu"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-relu:cross",
+    "sequence": [
+      "gaussian",
+      "relu"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-sin:block",
+    "sequence": [
+      "gaussian",
+      "sin"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-sin:cross",
+    "sequence": [
+      "gaussian",
+      "sin"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-tanh:block",
+    "sequence": [
+      "gaussian",
+      "tanh"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-tanh:cross",
+    "sequence": [
+      "gaussian",
+      "tanh"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-gaussian:block",
+    "sequence": [
+      "gaussian",
+      "gaussian"
+    ],
+    "topology": [
+      "block"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d2:gaussian-gaussian:cross",
+    "sequence": [
+      "gaussian",
+      "gaussian"
+    ],
+    "topology": [
+      "cross"
+    ],
+    "width": 8,
+    "budget": 65
+  },
+  {
+    "id": "d3:relu-relu-relu:block-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-relu:block-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-relu:cross-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-relu:cross-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-sin:block-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-sin:block-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-sin:cross-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-sin:cross-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-tanh:block-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-tanh:block-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-tanh:cross-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-tanh:cross-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-gaussian:block-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-gaussian:block-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-gaussian:cross-block",
+    "sequence": [
+      "relu",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-relu-gaussian:cross-cross",
+    "sequence": [
+      "relu",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-relu:block-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-relu:block-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-relu:cross-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-relu:cross-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-sin:block-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-sin:block-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-sin:cross-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-sin:cross-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-tanh:block-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-tanh:block-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-tanh:cross-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-tanh:cross-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-gaussian:block-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-gaussian:block-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-gaussian:cross-block",
+    "sequence": [
+      "relu",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:relu-sin-gaussian:cross-cross",
+    "sequence": [
+      "relu",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-relu:block-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-relu:block-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-relu:cross-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-relu:cross-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-sin:block-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-sin:block-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-sin:cross-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-sin:cross-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-tanh:block-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-tanh:block-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-tanh:cross-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-tanh:cross-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-gaussian:block-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-gaussian:block-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-gaussian:cross-block",
+    "sequence": [
+      "sin",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-relu-gaussian:cross-cross",
+    "sequence": [
+      "sin",
+      "relu",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-relu:block-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-relu:block-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-relu:cross-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-relu:cross-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "relu"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-sin:block-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-sin:block-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-sin:cross-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-sin:cross-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "sin"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-tanh:block-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-tanh:block-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-tanh:cross-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-tanh:cross-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "tanh"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-gaussian:block-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-gaussian:block-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "block",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-gaussian:cross-block",
+    "sequence": [
+      "sin",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "block"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "d3:sin-sin-gaussian:cross-cross",
+    "sequence": [
+      "sin",
+      "sin",
+      "gaussian"
+    ],
+    "topology": [
+      "cross",
+      "cross"
+    ],
+    "width": 8,
+    "budget": 105
+  },
+  {
+    "id": "shallow65:relu",
+    "sequence": [
+      "relu"
+    ],
+    "topology": [],
+    "width": 16,
+    "budget": 65
+  },
+  {
+    "id": "shallow65:sin",
+    "sequence": [
+      "sin"
+    ],
+    "topology": [],
+    "width": 16,
+    "budget": 65
+  },
+  {
+    "id": "shallow65:tanh",
+    "sequence": [
+      "tanh"
+    ],
+    "topology": [],
+    "width": 16,
+    "budget": 65
+  },
+  {
+    "id": "shallow65:gaussian",
+    "sequence": [
+      "gaussian"
+    ],
+    "topology": [],
+    "width": 16,
+    "budget": 65
+  },
+  {
+    "id": "shallow105:relu",
+    "sequence": [
+      "relu"
+    ],
+    "topology": [],
+    "width": 26,
+    "budget": 105
+  },
+  {
+    "id": "shallow105:sin",
+    "sequence": [
+      "sin"
+    ],
+    "topology": [],
+    "width": 26,
+    "budget": 105
+  },
+  {
+    "id": "shallow105:tanh",
+    "sequence": [
+      "tanh"
+    ],
+    "topology": [],
+    "width": 26,
+    "budget": 105
+  },
+  {
+    "id": "shallow105:gaussian",
+    "sequence": [
+      "gaussian"
+    ],
+    "topology": [],
+    "width": 26,
+    "budget": 105
+  }
+]
