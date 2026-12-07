@@ -1,0 +1,33 @@
+{
+  "start": 40,
+  "count": 20,
+  "seconds": 14.510452521994011,
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "task_sha256": {
+    "holdout_softplus-00.json": "18d93089ad1f5f6c3b34748d091db2fbf9673cdfb94bd2c83072bf88f38124db",
+    "holdout_softplus-01.json": "a4d5f65a7cf249ea20c0e8c157ca0e625a3d2f6976181da9ec8c0cb4ca8f57ec",
+    "holdout_softplus-02.json": "516755b53065494f2e4e99f4038ca10382504e0e2bc70237245bcdc9b06e9873",
+    "holdout_softplus-03.json": "27eee310e3df810d5a2e1d98885b20af9ef2e873838baa006d5dd6067d851ffa",
+    "holdout_softplus-04.json": "e30de1213979756568ce8d3831f2e4773a4178317ed40ba59dbe59136a9c46ae",
+    "holdout_softplus-05.json": "1220854e2648f2cdbdd456d8cf9d365d91182123344a9e789275b12032304241",
+    "holdout_softplus-06.json": "8f56ba56c755b473ec502afeca3cba71b5a079eefd6523548c33740b4aaefed0",
+    "holdout_softplus-07.json": "fa7ad82aab9db87abb92bc19882dd0bd22f37f532ef5c6017c5aa62a2233e14a",
+    "holdout_softplus-08.json": "af291cdecc2c68455d8ead634e3f5870cdd4798037be88a54026fd3fa9d02072",
+    "holdout_softplus-09.json": "8cf3dcb7c7de187f9088739ce7793ef1c8e839724543731dedca403f876cfe03",
+    "holdout_gelu-00.json": "8c698345ae147ecee584f2d6c49dbc3e9626b2f640efba020ba732f28d076ec9",
+    "holdout_gelu-01.json": "22046840cf6bc2b95a0712103a589b1544d5d82d14f9063b2f3b998fef441ffe",
+    "holdout_gelu-02.json": "7d72c585ce9e8399e271ea3432ae1a79de3c7cf2b09d527587a7479057e6a8db",
+    "holdout_gelu-03.json": "2b553426e17c5021c799cd939739ebebe7eddefb3eeca37b99641ecc5cb58eac",
+    "holdout_gelu-04.json": "1afb5168f80487f1d478ced73e43b172cb515bcca6c1545065239c75a57e6a89",
+    "holdout_gelu-05.json": "e7598dea6acab880143c8f21b7d0b8609c8674c6df063ab381cbb0711d6dd7de",
+    "holdout_gelu-06.json": "1cb50231243515e588a7782532f1b6c8ed70f50fc3815daea040f2436aaff295",
+    "holdout_gelu-07.json": "a0db06cf15e0d007fab2305fa6be815fb81774ff1b25654ada8ae4ec4a4d8d55",
+    "holdout_gelu-08.json": "18a6efc003a8d66f5f201e3a623f30a654087136080a520c910663a0fe1cce95",
+    "holdout_gelu-09.json": "6e32189a33d4cd64a1ca136f62fe24aa4aed39be50afec356af5d9d8d1487526"
+  }
+}

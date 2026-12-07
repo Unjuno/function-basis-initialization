@@ -1,0 +1,33 @@
+{
+  "start": 0,
+  "count": 20,
+  "seconds": 12.192747284978395,
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "task_sha256": {
+    "holdout_relu-00.json": "4741eb9e21a197ea3a454b7889b4ddc3a60d4048893494e09f35e68993dc44dc",
+    "holdout_relu-01.json": "25dc9e09e8902ef55196dc4019515cba03533622b89988cd5754da3358ddeeac",
+    "holdout_relu-02.json": "51cc7fab04ea86d2204d466f5b3e127a18968c545c7b23a90be3c9299e4e9502",
+    "holdout_relu-03.json": "cf702caa863d9e1d3e0807ffaba23f4b128e555fc88806ceccc7319c247146e3",
+    "holdout_relu-04.json": "780dd03054310e76ce2dc2117402e27984e6111ea5ddc41466cc188287803d06",
+    "holdout_relu-05.json": "e3370810198393170e39be633cb88c239a3f8c6d63033117b60e463309ac70bc",
+    "holdout_relu-06.json": "7f6a63752e91e723e168f550e42bea0c0cfb8c4b0e091d5e0d57a0d2034f9ba1",
+    "holdout_relu-07.json": "9b20fdd1f75289d8b1dfa87f17b798a72bcfa35a00e330052c00bc920497d2d9",
+    "holdout_relu-08.json": "a1b45888d634260b91f21d7532706ee4eac03cfadb9e6d63fba506a5584f67ba",
+    "holdout_relu-09.json": "07924a7e057e47601a1f64be6c4dd050efddbf21a636025ac398b928660c1607",
+    "holdout_sin-00.json": "82ff73d5c29e5f1eec003837844b6fc72fd957438ad88cc9002359e45ec4fb54",
+    "holdout_sin-01.json": "400fcbe8cf7123b418a5909f31146a033474a3b60a660e3b34db0085448e5e5a",
+    "holdout_sin-02.json": "fc228a3abd6f6c5abd974815207360bf2690cb1c0bb864512e4ef495af43f7de",
+    "holdout_sin-03.json": "56bd03adf78e44f9fd336de3c9d6cef0c11d2590627fe0b91d49fe98447e0e54",
+    "holdout_sin-04.json": "01ce838d4e1e4f56d42f2af4426ab8d7e6ea6630805f10d14800673f1762c12a",
+    "holdout_sin-05.json": "2bd8dae1d2100e3de56f55dc332c13efc4b882334b7e97482256bd64f4bf537b",
+    "holdout_sin-06.json": "beb4297f383141f56056edc30c349b4bcda0a19f297519d8ad5ad54ad0980c80",
+    "holdout_sin-07.json": "ee6c23ac344cdfc6469bef78ec546b2cb2700eb2b28e8fbda9769c8ffa173fa6",
+    "holdout_sin-08.json": "931eb868ea25894d701669050c5052074cb23bd8db78d6771e4059a89586e01a",
+    "holdout_sin-09.json": "75681856fe49d49b6e0b03b66c9614906e897272a9d807a9e5b4063bf2924828"
+  }
+}

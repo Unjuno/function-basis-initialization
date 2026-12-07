@@ -1,0 +1,33 @@
+{
+  "start": 20,
+  "count": 20,
+  "seconds": 13.425168204994407,
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "task_sha256": {
+    "holdout_tanh-00.json": "b75896b5c770fccb317322ff0fefe8eea8b074dbfe2fb0f4db32d5ed4fa716b7",
+    "holdout_tanh-01.json": "ab661dd6b7af5026ca4787c932b68232262ac8f38550bf59f0a5a736bba30b26",
+    "holdout_tanh-02.json": "784b10745ddd14805e9a2cf7537b9c9d19f281b66bacd20c60bba6e0088bd84a",
+    "holdout_tanh-03.json": "a40e99615eae6ef31ba5cb0cd26821385a2eaae35f9e3ba9bd45feac79ea8bf1",
+    "holdout_tanh-04.json": "f61127508bd37594352f3a06d38864f4e58c4f548d6bbfc92d3803c9bd94c6a0",
+    "holdout_tanh-05.json": "b116b8cb185746ec9673929c16368ea5cdf4836686d081cd3807609a3547cff0",
+    "holdout_tanh-06.json": "98716f0582f84c8123107cf705aace28150e5aef7f7f85372a305690fa5de4dd",
+    "holdout_tanh-07.json": "a94771ff7e822e81650bd55cb8770b0b7419c65e2dfab1f3307cf0456bbbae03",
+    "holdout_tanh-08.json": "655ae9fefbf0281e7c5d81513f1b22673bdb1614dae3569e1babbf1eaae2a72f",
+    "holdout_tanh-09.json": "3b208d832113f0a5aa06117f2d02883430477beb62832ee2ae7f94d581e66b00",
+    "holdout_gaussian-00.json": "ce8dfb1ea4660b9b1070202b9a002c366b0aa8495739371e1ff3c49a685145e7",
+    "holdout_gaussian-01.json": "adce9f0c9a1856887098b78fc2871063832cecb5e96ed9419b67a57f523719c1",
+    "holdout_gaussian-02.json": "e62417377172c4fc1a5ba1d62564a6db35e131aa2ea5ccf9e45dccaf19902cc9",
+    "holdout_gaussian-03.json": "9869b38517e7f8c023ab69201e268b5c404f924e6339deaa9fcd4bfca737b45d",
+    "holdout_gaussian-04.json": "055db71f22b8b97d9ee612039b0fcf9f8249d6422388ff34ac3ac2e076d2d3b4",
+    "holdout_gaussian-05.json": "2b78fc52aa4575dc670a0388e2e5d8b83cbd473803a01ab80acd6447d3b8b563",
+    "holdout_gaussian-06.json": "690d6b3ff8c3630918b360c859e75631a8339459b62ef4f9dbdca0bc0973e40e",
+    "holdout_gaussian-07.json": "6bb27bba7af6987f387c20b45bc4c86b929895634a7eea0fee78f891efdc1335",
+    "holdout_gaussian-08.json": "4538d286405698ee199cd6f6a70bd39b6174c5f310d12b3ac6fabf09b553ffc2",
+    "holdout_gaussian-09.json": "44be221da32a9ae5f86560b83e9842c0c25d93580a2c5aa9aac7d9d77352bb98"
+  }
+}
