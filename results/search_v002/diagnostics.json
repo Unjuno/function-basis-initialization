@@ -1,0 +1,360 @@
+{
+  "candidate_counts": {
+    "all:strat_adaptive": {
+      "nodes": {
+        "4": 1280,
+        "3": 1120,
+        "2": 1120
+      },
+      "local": 2563,
+      "global": 957,
+      "statuses": {
+        "2": 1374,
+        "0": 2033,
+        "3": 35,
+        "1": 42,
+        "4": 36
+      },
+      "validation_feasible": 206
+    },
+    "all:strat_random": {
+      "nodes": {
+        "4": 1280,
+        "3": 1120,
+        "2": 1120
+      },
+      "local": 0,
+      "global": 3520,
+      "statuses": {
+        "0": 1973,
+        "3": 52,
+        "1": 73,
+        "2": 1393,
+        "4": 29
+      },
+      "validation_feasible": 172
+    },
+    "all:template": {
+      "nodes": {
+        "4": 1280,
+        "3": 1120,
+        "2": 1120
+      },
+      "local": 0,
+      "global": 3520,
+      "statuses": {
+        "0": 1705,
+        "1": 249,
+        "2": 1516,
+        "4": 22,
+        "3": 28
+      },
+      "validation_feasible": 261
+    },
+    "all:unstrat_adaptive": {
+      "nodes": {
+        "2": 1654,
+        "3": 1502,
+        "4": 364
+      },
+      "local": 2880,
+      "global": 640,
+      "statuses": {
+        "2": 1684,
+        "0": 1718,
+        "4": 32,
+        "3": 34,
+        "1": 52
+      },
+      "validation_feasible": 177
+    },
+    "gated:strat_adaptive": {
+      "nodes": {
+        "2": 280,
+        "4": 320,
+        "3": 280
+      },
+      "local": 633,
+      "global": 247,
+      "statuses": {
+        "0": 475,
+        "2": 372,
+        "4": 11,
+        "3": 9,
+        "1": 13
+      },
+      "validation_feasible": 1
+    },
+    "gated:strat_random": {
+      "nodes": {
+        "2": 280,
+        "4": 320,
+        "3": 280
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "2": 383,
+        "0": 465,
+        "3": 10,
+        "4": 6,
+        "1": 16
+      },
+      "validation_feasible": 11
+    },
+    "gated:template": {
+      "nodes": {
+        "2": 280,
+        "4": 320,
+        "3": 280
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "2": 427,
+        "0": 402,
+        "1": 35,
+        "3": 9,
+        "4": 7
+      },
+      "validation_feasible": 0
+    },
+    "gated:unstrat_adaptive": {
+      "nodes": {
+        "2": 403,
+        "3": 378,
+        "4": 99
+      },
+      "local": 720,
+      "global": 160,
+      "statuses": {
+        "0": 410,
+        "2": 446,
+        "3": 6,
+        "1": 8,
+        "4": 10
+      },
+      "validation_feasible": 7
+    },
+    "nested_phase:strat_adaptive": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 655,
+      "global": 225,
+      "statuses": {
+        "2": 318,
+        "0": 545,
+        "4": 5,
+        "3": 8,
+        "1": 4
+      },
+      "validation_feasible": 43
+    },
+    "nested_phase:strat_random": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "0": 501,
+        "1": 19,
+        "2": 340,
+        "3": 12,
+        "4": 8
+      },
+      "validation_feasible": 36
+    },
+    "nested_phase:template": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "1": 77,
+        "0": 446,
+        "2": 339,
+        "3": 13,
+        "4": 5
+      },
+      "validation_feasible": 53
+    },
+    "nested_phase:unstrat_adaptive": {
+      "nodes": {
+        "2": 426,
+        "3": 375,
+        "4": 79
+      },
+      "local": 720,
+      "global": 160,
+      "statuses": {
+        "2": 397,
+        "0": 456,
+        "1": 14,
+        "3": 7,
+        "4": 6
+      },
+      "validation_feasible": 35
+    },
+    "phase_modulated:strat_adaptive": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 650,
+      "global": 230,
+      "statuses": {
+        "2": 341,
+        "0": 499,
+        "1": 17,
+        "4": 12,
+        "3": 11
+      },
+      "validation_feasible": 134
+    },
+    "phase_modulated:strat_random": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "2": 326,
+        "1": 25,
+        "0": 504,
+        "3": 17,
+        "4": 8
+      },
+      "validation_feasible": 98
+    },
+    "phase_modulated:template": {
+      "nodes": {
+        "3": 280,
+        "2": 280,
+        "4": 320
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "2": 316,
+        "0": 460,
+        "4": 8,
+        "1": 90,
+        "3": 6
+      },
+      "validation_feasible": 143
+    },
+    "phase_modulated:unstrat_adaptive": {
+      "nodes": {
+        "2": 412,
+        "4": 91,
+        "3": 377
+      },
+      "local": 720,
+      "global": 160,
+      "statuses": {
+        "2": 415,
+        "0": 425,
+        "1": 21,
+        "4": 6,
+        "3": 13
+      },
+      "validation_feasible": 100
+    },
+    "windowed:strat_adaptive": {
+      "nodes": {
+        "4": 320,
+        "3": 280,
+        "2": 280
+      },
+      "local": 625,
+      "global": 255,
+      "statuses": {
+        "2": 343,
+        "0": 514,
+        "3": 7,
+        "1": 8,
+        "4": 8
+      },
+      "validation_feasible": 28
+    },
+    "windowed:strat_random": {
+      "nodes": {
+        "4": 320,
+        "3": 280,
+        "2": 280
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "0": 503,
+        "3": 13,
+        "1": 13,
+        "2": 344,
+        "4": 7
+      },
+      "validation_feasible": 27
+    },
+    "windowed:template": {
+      "nodes": {
+        "4": 320,
+        "3": 280,
+        "2": 280
+      },
+      "local": 0,
+      "global": 880,
+      "statuses": {
+        "0": 397,
+        "1": 47,
+        "2": 434,
+        "4": 2
+      },
+      "validation_feasible": 65
+    },
+    "windowed:unstrat_adaptive": {
+      "nodes": {
+        "2": 413,
+        "3": 372,
+        "4": 95
+      },
+      "local": 720,
+      "global": 160,
+      "statuses": {
+        "2": 426,
+        "0": 427,
+        "4": 10,
+        "3": 8,
+        "1": 9
+      },
+      "validation_feasible": 35
+    }
+  },
+  "both_pass_size": {
+    "n": 47,
+    "median_difference": 1,
+    "smaller": 10,
+    "equal": 9,
+    "larger": 28
+  },
+  "gated_success_counts": {
+    "strat_random": 9,
+    "unstrat_adaptive": 3,
+    "strat_adaptive": 1
+  },
+  "gated_outside_template_pool": {
+    "strat_random": 9,
+    "unstrat_adaptive": 3,
+    "strat_adaptive": 1
+  }
+}

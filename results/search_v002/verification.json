@@ -1,0 +1,19 @@
+{
+  "logical_fits": 30720,
+  "physical_fits": 23520,
+  "linear_fits": 6720,
+  "selected_records": 4320,
+  "test_rows": 2880,
+  "distinct_functions": 120,
+  "all_neural_train_validation_recomputed": true,
+  "all_linear_validation_recomputed": true,
+  "all_selected_predictions_recomputed": true,
+  "quotas_verified": true,
+  "hashes_and_choices_verified": true,
+  "primary_bootstrap_recomputed": true,
+  "primary_difference": -0.19375,
+  "ci95": [
+    -0.25,
+    -0.13749999999999998
+  ]
+}

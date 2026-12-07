@@ -1,0 +1,372 @@
+{
+  "control": "template",
+  "primary_threshold": 1,
+  "primary": {
+    "difference": -0.19375,
+    "ci95": [
+      -0.25,
+      -0.13749999999999998
+    ],
+    "decision": "FAIL"
+  },
+  "exploratory": {
+    "strat_random": {
+      "difference": -0.07500000000000001,
+      "ci95": [
+        -0.15000000000000002,
+        0.006249999999999992
+      ],
+      "decision": "FAIL"
+    },
+    "template": {
+      "difference": -0.19375,
+      "ci95": [
+        -0.25,
+        -0.13749999999999998
+      ],
+      "decision": "FAIL"
+    },
+    "unstrat_adaptive": {
+      "difference": -0.056249999999999994,
+      "ci95": [
+        -0.11875000000000002,
+        0.006250000000000004
+      ],
+      "decision": "FAIL"
+    }
+  },
+  "development": {
+    "validation_success": {
+      "0": {
+        "strat_adaptive": 0.6625,
+        "strat_random": 0.65,
+        "template": 0.7125,
+        "unstrat_adaptive": 0.525,
+        "chebyshev": 0.25,
+        "fourier": 0.725,
+        "rbf": 0.65,
+        "spline": 0.175
+      },
+      "1": {
+        "strat_adaptive": 0.375,
+        "strat_random": 0.3375,
+        "template": 0.5,
+        "unstrat_adaptive": 0.25,
+        "chebyshev": 0.15,
+        "fourier": 0.375,
+        "rbf": 0.35,
+        "spline": 0.025
+      },
+      "2": {
+        "strat_adaptive": 0.2125,
+        "strat_random": 0.1625,
+        "template": 0.2625,
+        "unstrat_adaptive": 0.1125,
+        "chebyshev": 0.125,
+        "fourier": 0.2,
+        "rbf": 0.225,
+        "spline": 0.0
+      }
+    },
+    "logical_fits": 10240,
+    "physical_fits": 7840,
+    "linear_fits": 2240,
+    "batch_seconds": 44.65558860398596
+  },
+  "holdout": {
+    "logical_fits": 20480,
+    "physical_fits": 15680,
+    "linear_fits": 4480,
+    "batch_seconds": 78.49550029600505
+  },
+  "thresholds": [
+    [
+      0.03,
+      0.15
+    ],
+    [
+      0.01,
+      0.05
+    ],
+    [
+      0.003,
+      0.015
+    ]
+  ],
+  "methods": {
+    "0:strat_adaptive": {
+      "n": 160,
+      "confirmed": 97,
+      "outer_confirmed": 4,
+      "median_slots_pass": 11.0,
+      "median_rmse": 0.025617753717207894,
+      "median_nfev": 1282.0,
+      "median_seconds": 0.27666251693153754
+    },
+    "0:strat_random": {
+      "n": 160,
+      "confirmed": 102,
+      "outer_confirmed": 2,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.022778391602182278,
+      "median_nfev": 1257.0,
+      "median_seconds": 0.27447229850804433
+    },
+    "0:template": {
+      "n": 160,
+      "confirmed": 104,
+      "outer_confirmed": 10,
+      "median_slots_pass": 10.0,
+      "median_rmse": 0.020923875833500236,
+      "median_nfev": 1151.5,
+      "median_seconds": 0.2403127114957897
+    },
+    "0:unstrat_adaptive": {
+      "n": 160,
+      "confirmed": 97,
+      "outer_confirmed": 7,
+      "median_slots_pass": 11.0,
+      "median_rmse": 0.023578656484906,
+      "median_nfev": 1215.0,
+      "median_seconds": 0.24286550853867084
+    },
+    "0:chebyshev": {
+      "n": 80,
+      "confirmed": 29,
+      "outer_confirmed": 0,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.04860444475975072,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0011847814894281328
+    },
+    "0:fourier": {
+      "n": 80,
+      "confirmed": 51,
+      "outer_confirmed": 0,
+      "median_slots_pass": 10.0,
+      "median_rmse": 0.025638103245775236,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013910665147705004
+    },
+    "0:rbf": {
+      "n": 80,
+      "confirmed": 51,
+      "outer_confirmed": 0,
+      "median_slots_pass": 11.0,
+      "median_rmse": 0.026283741279327512,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013951169967185706
+    },
+    "0:spline": {
+      "n": 80,
+      "confirmed": 12,
+      "outer_confirmed": 0,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.049628928278206766,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0012279619986657053
+    },
+    "1:strat_adaptive": {
+      "n": 160,
+      "confirmed": 53,
+      "outer_confirmed": 4,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.01559715207967919,
+      "median_nfev": 1282.0,
+      "median_seconds": 0.27666251693153754
+    },
+    "1:strat_random": {
+      "n": 160,
+      "confirmed": 65,
+      "outer_confirmed": 1,
+      "median_slots_pass": 13.0,
+      "median_rmse": 0.01327038385139381,
+      "median_nfev": 1257.0,
+      "median_seconds": 0.27447229850804433
+    },
+    "1:template": {
+      "n": 160,
+      "confirmed": 84,
+      "outer_confirmed": 10,
+      "median_slots_pass": 11.0,
+      "median_rmse": 0.009526408072062967,
+      "median_nfev": 1151.5,
+      "median_seconds": 0.2403127114957897
+    },
+    "1:unstrat_adaptive": {
+      "n": 160,
+      "confirmed": 62,
+      "outer_confirmed": 7,
+      "median_slots_pass": 11.5,
+      "median_rmse": 0.01448466253434719,
+      "median_nfev": 1215.0,
+      "median_seconds": 0.24286550853867084
+    },
+    "1:chebyshev": {
+      "n": 80,
+      "confirmed": 15,
+      "outer_confirmed": 0,
+      "median_slots_pass": 13.0,
+      "median_rmse": 0.04860444475975072,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0011847814894281328
+    },
+    "1:fourier": {
+      "n": 80,
+      "confirmed": 37,
+      "outer_confirmed": 0,
+      "median_slots_pass": 11.0,
+      "median_rmse": 0.00946976265884883,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013910665147705004
+    },
+    "1:rbf": {
+      "n": 80,
+      "confirmed": 43,
+      "outer_confirmed": 0,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.009088128106532754,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013951169967185706
+    },
+    "1:spline": {
+      "n": 80,
+      "confirmed": 2,
+      "outer_confirmed": 0,
+      "median_slots_pass": 12.5,
+      "median_rmse": 0.049628928278206766,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0012279619986657053
+    },
+    "2:strat_adaptive": {
+      "n": 160,
+      "confirmed": 27,
+      "outer_confirmed": 3,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.01559715207967919,
+      "median_nfev": 1282.0,
+      "median_seconds": 0.27666251693153754
+    },
+    "2:strat_random": {
+      "n": 160,
+      "confirmed": 30,
+      "outer_confirmed": 3,
+      "median_slots_pass": 13.0,
+      "median_rmse": 0.01327038385139381,
+      "median_nfev": 1257.0,
+      "median_seconds": 0.27447229850804433
+    },
+    "2:template": {
+      "n": 160,
+      "confirmed": 50,
+      "outer_confirmed": 11,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.008754445428985284,
+      "median_nfev": 1151.5,
+      "median_seconds": 0.2403127114957897
+    },
+    "2:unstrat_adaptive": {
+      "n": 160,
+      "confirmed": 27,
+      "outer_confirmed": 7,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.01448466253434719,
+      "median_nfev": 1215.0,
+      "median_seconds": 0.24286550853867084
+    },
+    "2:chebyshev": {
+      "n": 80,
+      "confirmed": 7,
+      "outer_confirmed": 0,
+      "median_slots_pass": 14.0,
+      "median_rmse": 0.04860444475975072,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0011847814894281328
+    },
+    "2:fourier": {
+      "n": 80,
+      "confirmed": 12,
+      "outer_confirmed": 0,
+      "median_slots_pass": 11.5,
+      "median_rmse": 0.008569171697409735,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013910665147705004
+    },
+    "2:rbf": {
+      "n": 80,
+      "confirmed": 29,
+      "outer_confirmed": 0,
+      "median_slots_pass": 12.0,
+      "median_rmse": 0.008583797931593778,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0013951169967185706
+    },
+    "2:spline": {
+      "n": 80,
+      "confirmed": 0,
+      "outer_confirmed": 0,
+      "median_slots_pass": null,
+      "median_rmse": 0.049628928278206766,
+      "median_nfev": 0.0,
+      "median_seconds": 0.0012279619986657053
+    }
+  },
+  "family": {
+    "windowed": {
+      "strat_adaptive": 13,
+      "strat_random": 11,
+      "template": 27,
+      "unstrat_adaptive": 12,
+      "chebyshev": 3,
+      "fourier": 14,
+      "rbf": 15,
+      "spline": 0
+    },
+    "phase_modulated": {
+      "strat_adaptive": 26,
+      "strat_random": 34,
+      "template": 34,
+      "unstrat_adaptive": 33,
+      "chebyshev": 11,
+      "fourier": 15,
+      "rbf": 19,
+      "spline": 2
+    },
+    "nested_phase": {
+      "strat_adaptive": 13,
+      "strat_random": 11,
+      "template": 23,
+      "unstrat_adaptive": 14,
+      "chebyshev": 1,
+      "fourier": 8,
+      "rbf": 8,
+      "spline": 0
+    },
+    "gated": {
+      "strat_adaptive": 1,
+      "strat_random": 9,
+      "template": 0,
+      "unstrat_adaptive": 3,
+      "chebyshev": 0,
+      "fourier": 0,
+      "rbf": 1,
+      "spline": 0
+    }
+  },
+  "optimizer_status": {
+    "development": {
+      "1": 1033,
+      "2": 5143,
+      "0": 3894,
+      "3": 102,
+      "4": 68
+    },
+    "holdout": {
+      "1": 1948,
+      "2": 10483,
+      "0": 7681,
+      "3": 221,
+      "4": 147
+    }
+  }
+}
