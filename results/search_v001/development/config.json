@@ -1,0 +1,49 @@
+{
+  "experiment_id": "search-v001",
+  "root_seed": 2026121101,
+  "families": [
+    "relu",
+    "sin",
+    "tanh",
+    "gaussian",
+    "softplus",
+    "gelu",
+    "windowed",
+    "phase_modulated"
+  ],
+  "development_per_family": 5,
+  "holdout_per_family": 10,
+  "replicates": [
+    311,
+    719
+  ],
+  "fit_budget": 32,
+  "max_nfev": 60,
+  "max_nodes": 4,
+  "max_slots": 14,
+  "n_train": 96,
+  "n_validation": 96,
+  "n_test": 512,
+  "domain": 2.0,
+  "outer": 4.0,
+  "bound": 20.0,
+  "thresholds": [
+    [
+      0.03,
+      0.15
+    ],
+    [
+      0.01,
+      0.05
+    ],
+    [
+      0.003,
+      0.015
+    ]
+  ],
+  "primary_threshold_index": 1,
+  "bootstrap_seed": 80023,
+  "bootstrap_replicates": 20000,
+  "improvement_threshold": 0.1,
+  "workers": 2
+}

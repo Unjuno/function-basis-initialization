@@ -1,0 +1,33 @@
+{
+  "start": 20,
+  "count": 20,
+  "seconds": 14.254890619020443,
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "task_sha256": {
+    "development_softplus-00.json": "657b27e87b6a074de453fdf55c70942120b078b2f82bd35f9760ed503739ee97",
+    "development_softplus-01.json": "70c8bb172e5e06bb3c8e3ab6ae8cea6df3cde62d58562fedbfe2e2de06c8aca3",
+    "development_softplus-02.json": "1487b42052d4d9110101ca25d67dfa76e825dc969305db1408ef3112e2349ffa",
+    "development_softplus-03.json": "4ee0a434eef7b40168386e7f00f1f5170a9bc6ec60ea12ba78fbcf69d6f83717",
+    "development_softplus-04.json": "fd27dcab9a57f3ba187079175b84ec5cfd407a8f2036c6a09eeac070484f961b",
+    "development_gelu-00.json": "acad3d3db2116903903053239f2aec8a8c2b9cf7011d5d0b85266d24cea1f858",
+    "development_gelu-01.json": "ad9c282383e930782c1c046b77c9cbc0c96ec82e4a57bc1a4d80cd7f47f7a448",
+    "development_gelu-02.json": "bf1c38b6582b0f78d09bd3a7852bc30a0f758211a0a4de915bc49f8a2de2fa40",
+    "development_gelu-03.json": "57971457f38e9294e0c6a2b94306f7d7059677c11f867847c756b7a3a6036359",
+    "development_gelu-04.json": "654ffe2fbc006d3c4230f243962bdca0ebab987089e6705249e64ea1a8b990bd",
+    "development_windowed-00.json": "cf8f7e973d09638d90e3de999f8b57e11cfe19e839afa1e06c63c3b5464bf63a",
+    "development_windowed-01.json": "3fe57133436f118c03c1b186c4ddb73ccbff07ea24fa1bfbd302f264a52b2ad1",
+    "development_windowed-02.json": "de8335ad0d586db6e6e84bf40bc0780e99272d5ac8ff8f0297df5f8f96043f10",
+    "development_windowed-03.json": "09982b228d08c0d949371165bd6e728cdf395a70c7545c33851bb234d40042fe",
+    "development_windowed-04.json": "7201a89f2b5d804f45a0791409c9ccf368278edc2733c6b85dd030da73a09c97",
+    "development_phase_modulated-00.json": "354085c94cc8060c9058e27836392260da5d05dd59a37d9f06c02a47cb647f7a",
+    "development_phase_modulated-01.json": "ff95409a2988fcadb2aa649793a686bc9e7ac391e3d70a1b9c7ebe96a1ce8048",
+    "development_phase_modulated-02.json": "dcf8cbcf7a6687fd92935723b7adfd6369237396bb2127455be486a0681c70f7",
+    "development_phase_modulated-03.json": "b689799302a875f3de679f4f401a851f88729c6e29c7f9ab96318757deae40da",
+    "development_phase_modulated-04.json": "bf4d7149fabc75f86a71da82aca1228d05e84e70292393b5b44436538e54d784"
+  }
+}

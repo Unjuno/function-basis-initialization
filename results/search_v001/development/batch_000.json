@@ -1,0 +1,33 @@
+{
+  "start": 0,
+  "count": 20,
+  "seconds": 14.077433134021703,
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "task_sha256": {
+    "development_relu-00.json": "bc7ce80b47d4415444f2510273e9e5e6b6ecfde438168da851883db7b2e09b29",
+    "development_relu-01.json": "634cef57232502c6589cf507b8db3654525aaaf3627a9ceda6b5c7e1a2568f37",
+    "development_relu-02.json": "255c0088dfc705abaa4fdba1cda827f133ccdbff4dbd596e5a7b8c73a5438d6b",
+    "development_relu-03.json": "bb4214bbb198dcbc64e8d0d281c98a58cb6686371c565a919898b794bbbf0c3d",
+    "development_relu-04.json": "463baba432b0372dd4c77196fdab4035b819ef161c14d9573d97f93ad5eddc43",
+    "development_sin-00.json": "6a02d0a00cbc3bd8b6c63e42536b36a88a9263b30a9e9a25b56b572b8cc2eaa4",
+    "development_sin-01.json": "a67377eee44c1cc3849cd4478f180ffd5d4d6c649b3526e7548f4964f946f4d9",
+    "development_sin-02.json": "3c5d248f051c84ddb41475ea335011f313989e48e38095108c8141a86afa9f23",
+    "development_sin-03.json": "fb89eec6fe83d5eb5b03ee8f5f3cc113fafe1a3e1939da9803f2a4b5904bf165",
+    "development_sin-04.json": "5e9f87b8ef4a2b1ab04d1cb84ea7bf3c1bd806586fa216c276f552f57d33f3f4",
+    "development_tanh-00.json": "0b8f1f26584a79f422f87333b5be428f1b0df0390a89b073ee67fcac24d1e2c0",
+    "development_tanh-01.json": "9ec43a66a24b6575858b2bc477fe5553c61aea97484a5f0ce6c780293aff8518",
+    "development_tanh-02.json": "98ce3def7f879c99344ddf88aff517c3059dfcf1c94548f1179fff039902c32b",
+    "development_tanh-03.json": "51732a8cbe28cf3de47c9c6dbb6f2d909fdf70f3aec1d5b1a32fe685a3e53c30",
+    "development_tanh-04.json": "1112704792937f43f9540991f3f7cdb7147349a742c9579a1ab52276f8c3e3ca",
+    "development_gaussian-00.json": "893bb2973a7ffed26602693c94fed69965b73453b5aa2a22c423d3bc3ca85461",
+    "development_gaussian-01.json": "91d4ddc90e11d6e30b8f26e1530272d082b6268b86b46ac92721601c4e1fada8",
+    "development_gaussian-02.json": "01dacd1678ef903ae572d1e84304b64371567c323030bb69c688a9e7b12d961d",
+    "development_gaussian-03.json": "c01378fba9f72c337ee1d99d4d6364dad56dd480d1d3fc8ce8d374500fbfd8af",
+    "development_gaussian-04.json": "ee4aeffa9dca0dcd8f1f1a52ed96355b8fceff57921f8f46888c17e230163834"
+  }
+}

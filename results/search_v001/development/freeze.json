@@ -1,0 +1,79 @@
+{
+  "batch_seconds": 28.332323753042147,
+  "batch_hashes": {
+    "batch_000.json": "1852cb097d21b744d300517f3e25a4fca499599e87e8f7a73f1fad68801d9498",
+    "batch_020.json": "746cdf2344510830313b282f597d69710abcbb3fff46b666fa820e7c490b3597"
+  },
+  "environment_sha256": "9f523e02b001e2bacf9d88df528b993a016ce603eb1f3c66cd6b0919d5a78541",
+  "source": {
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "configs/search_v001.json": "516b1f2a15889b548b1506df440d8b9a59fa4e04f6d7185f40f0754e64bd906e",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "config_digest": "6b12bac5be6626d09a3f5d2e42683a1307fe46b6ded3a52e50626e4b8c2b92d1",
+  "manifest_digest": "a1d3428393f58b9a9808fab48dc5553b36ea417c88b7f92c89661d1efd4628a7",
+  "files": {
+    "development_relu-00.json": "bc7ce80b47d4415444f2510273e9e5e6b6ecfde438168da851883db7b2e09b29",
+    "development_relu-01.json": "634cef57232502c6589cf507b8db3654525aaaf3627a9ceda6b5c7e1a2568f37",
+    "development_relu-02.json": "255c0088dfc705abaa4fdba1cda827f133ccdbff4dbd596e5a7b8c73a5438d6b",
+    "development_relu-03.json": "bb4214bbb198dcbc64e8d0d281c98a58cb6686371c565a919898b794bbbf0c3d",
+    "development_relu-04.json": "463baba432b0372dd4c77196fdab4035b819ef161c14d9573d97f93ad5eddc43",
+    "development_sin-00.json": "6a02d0a00cbc3bd8b6c63e42536b36a88a9263b30a9e9a25b56b572b8cc2eaa4",
+    "development_sin-01.json": "a67377eee44c1cc3849cd4478f180ffd5d4d6c649b3526e7548f4964f946f4d9",
+    "development_sin-02.json": "3c5d248f051c84ddb41475ea335011f313989e48e38095108c8141a86afa9f23",
+    "development_sin-03.json": "fb89eec6fe83d5eb5b03ee8f5f3cc113fafe1a3e1939da9803f2a4b5904bf165",
+    "development_sin-04.json": "5e9f87b8ef4a2b1ab04d1cb84ea7bf3c1bd806586fa216c276f552f57d33f3f4",
+    "development_tanh-00.json": "0b8f1f26584a79f422f87333b5be428f1b0df0390a89b073ee67fcac24d1e2c0",
+    "development_tanh-01.json": "9ec43a66a24b6575858b2bc477fe5553c61aea97484a5f0ce6c780293aff8518",
+    "development_tanh-02.json": "98ce3def7f879c99344ddf88aff517c3059dfcf1c94548f1179fff039902c32b",
+    "development_tanh-03.json": "51732a8cbe28cf3de47c9c6dbb6f2d909fdf70f3aec1d5b1a32fe685a3e53c30",
+    "development_tanh-04.json": "1112704792937f43f9540991f3f7cdb7147349a742c9579a1ab52276f8c3e3ca",
+    "development_gaussian-00.json": "893bb2973a7ffed26602693c94fed69965b73453b5aa2a22c423d3bc3ca85461",
+    "development_gaussian-01.json": "91d4ddc90e11d6e30b8f26e1530272d082b6268b86b46ac92721601c4e1fada8",
+    "development_gaussian-02.json": "01dacd1678ef903ae572d1e84304b64371567c323030bb69c688a9e7b12d961d",
+    "development_gaussian-03.json": "c01378fba9f72c337ee1d99d4d6364dad56dd480d1d3fc8ce8d374500fbfd8af",
+    "development_gaussian-04.json": "ee4aeffa9dca0dcd8f1f1a52ed96355b8fceff57921f8f46888c17e230163834",
+    "development_softplus-00.json": "657b27e87b6a074de453fdf55c70942120b078b2f82bd35f9760ed503739ee97",
+    "development_softplus-01.json": "70c8bb172e5e06bb3c8e3ab6ae8cea6df3cde62d58562fedbfe2e2de06c8aca3",
+    "development_softplus-02.json": "1487b42052d4d9110101ca25d67dfa76e825dc969305db1408ef3112e2349ffa",
+    "development_softplus-03.json": "4ee0a434eef7b40168386e7f00f1f5170a9bc6ec60ea12ba78fbcf69d6f83717",
+    "development_softplus-04.json": "fd27dcab9a57f3ba187079175b84ec5cfd407a8f2036c6a09eeac070484f961b",
+    "development_gelu-00.json": "acad3d3db2116903903053239f2aec8a8c2b9cf7011d5d0b85266d24cea1f858",
+    "development_gelu-01.json": "ad9c282383e930782c1c046b77c9cbc0c96ec82e4a57bc1a4d80cd7f47f7a448",
+    "development_gelu-02.json": "bf1c38b6582b0f78d09bd3a7852bc30a0f758211a0a4de915bc49f8a2de2fa40",
+    "development_gelu-03.json": "57971457f38e9294e0c6a2b94306f7d7059677c11f867847c756b7a3a6036359",
+    "development_gelu-04.json": "654ffe2fbc006d3c4230f243962bdca0ebab987089e6705249e64ea1a8b990bd",
+    "development_windowed-00.json": "cf8f7e973d09638d90e3de999f8b57e11cfe19e839afa1e06c63c3b5464bf63a",
+    "development_windowed-01.json": "3fe57133436f118c03c1b186c4ddb73ccbff07ea24fa1bfbd302f264a52b2ad1",
+    "development_windowed-02.json": "de8335ad0d586db6e6e84bf40bc0780e99272d5ac8ff8f0297df5f8f96043f10",
+    "development_windowed-03.json": "09982b228d08c0d949371165bd6e728cdf395a70c7545c33851bb234d40042fe",
+    "development_windowed-04.json": "7201a89f2b5d804f45a0791409c9ccf368278edc2733c6b85dd030da73a09c97",
+    "development_phase_modulated-00.json": "354085c94cc8060c9058e27836392260da5d05dd59a37d9f06c02a47cb647f7a",
+    "development_phase_modulated-01.json": "ff95409a2988fcadb2aa649793a686bc9e7ac391e3d70a1b9c7ebe96a1ce8048",
+    "development_phase_modulated-02.json": "dcf8cbcf7a6687fd92935723b7adfd6369237396bb2127455be486a0681c70f7",
+    "development_phase_modulated-03.json": "b689799302a875f3de679f4f401a851f88729c6e29c7f9ab96318757deae40da",
+    "development_phase_modulated-04.json": "bf4d7149fabc75f86a71da82aca1228d05e84e70292393b5b44436538e54d784"
+  },
+  "logical_fits": 7680,
+  "physical_fits": 6080,
+  "selected_digest": "eb06d8724d07984367de4c86d01561bdf672af331acfe2287dbb44f59be2e22b",
+  "control": "template",
+  "validation_success": {
+    "adaptive": 0.8125,
+    "random": 0.8125,
+    "template": 0.875
+  },
+  "unary_ablation": {
+    "False": {
+      "n": 80,
+      "val_success": 0.4375,
+      "median_rmse": 0.02099466103392924
+    },
+    "True": {
+      "n": 80,
+      "val_success": 0.525,
+      "median_rmse": 0.006427389632673164
+    }
+  }
+}
