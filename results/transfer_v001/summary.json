@@ -1,0 +1,483 @@
+{
+  "primary": {
+    "difference": 0.1,
+    "ci95": [
+      -0.075,
+      0.275
+    ],
+    "decision": "UNCERTAIN"
+  },
+  "primary_families": [
+    "gated"
+  ],
+  "fits": 15900,
+  "selected": 5900,
+  "functions": 100,
+  "library": {
+    "activation_control": {
+      "n": 100,
+      "confirmed": 76,
+      "outer_confirmed": 5
+    },
+    "additive": {
+      "n": 100,
+      "confirmed": 7,
+      "outer_confirmed": 2
+    },
+    "original": {
+      "n": 100,
+      "confirmed": 78,
+      "outer_confirmed": 5
+    },
+    "original_wire_subset": {
+      "n": 100,
+      "confirmed": 72,
+      "outer_confirmed": 1
+    },
+    "product": {
+      "n": 100,
+      "confirmed": 50,
+      "outer_confirmed": 46
+    },
+    "wire_control": {
+      "n": 100,
+      "confirmed": 75,
+      "outer_confirmed": 2
+    }
+  },
+  "wire_secondary": {
+    "difference": 0.05,
+    "ci95": [
+      -0.1,
+      0.2
+    ],
+    "decision": "UNCERTAIN"
+  },
+  "product_secondary": {
+    "difference": 0.75,
+    "ci95": [
+      0.6375,
+      0.85
+    ],
+    "decision": "PASS"
+  },
+  "family": {
+    "gated": {
+      "activation_control": {
+        "n": 40,
+        "confirmed": 24,
+        "outer_confirmed": 0,
+        "median_rmse": 0.005062180808114612,
+        "median_slots_pass": 14.0
+      },
+      "additive": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.16597773622441342,
+        "median_slots_pass": null
+      },
+      "original": {
+        "n": 40,
+        "confirmed": 28,
+        "outer_confirmed": 3,
+        "median_rmse": 0.005714506719022229,
+        "median_slots_pass": 12.0
+      },
+      "original_wire_subset": {
+        "n": 40,
+        "confirmed": 29,
+        "outer_confirmed": 1,
+        "median_rmse": 0.0057721063724026096,
+        "median_slots_pass": 14.0
+      },
+      "product": {
+        "n": 40,
+        "confirmed": 26,
+        "outer_confirmed": 26,
+        "median_rmse": 1.1737446379457304e-15,
+        "median_slots_pass": 7.0
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 27,
+        "outer_confirmed": 0,
+        "median_rmse": 0.0071612711574551395,
+        "median_slots_pass": 14.0
+      }
+    },
+    "windowed": {
+      "activation_control": {
+        "n": 20,
+        "confirmed": 17,
+        "outer_confirmed": 2,
+        "median_rmse": 0.005078643837273311,
+        "median_slots_pass": 13.0
+      },
+      "additive": {
+        "n": 20,
+        "confirmed": 3,
+        "outer_confirmed": 2,
+        "median_rmse": 0.07020063080361638,
+        "median_slots_pass": 7.0
+      },
+      "original": {
+        "n": 20,
+        "confirmed": 18,
+        "outer_confirmed": 2,
+        "median_rmse": 0.004056502508644902,
+        "median_slots_pass": 13.5
+      },
+      "original_wire_subset": {
+        "n": 20,
+        "confirmed": 12,
+        "outer_confirmed": 0,
+        "median_rmse": 0.007174010725107257,
+        "median_slots_pass": 13.0
+      },
+      "product": {
+        "n": 20,
+        "confirmed": 20,
+        "outer_confirmed": 20,
+        "median_rmse": 2.0161806058208191e-16,
+        "median_slots_pass": 7.0
+      },
+      "wire_control": {
+        "n": 20,
+        "confirmed": 16,
+        "outer_confirmed": 1,
+        "median_rmse": 0.006116900208925178,
+        "median_slots_pass": 13.0
+      }
+    },
+    "phase_modulated": {
+      "activation_control": {
+        "n": 20,
+        "confirmed": 20,
+        "outer_confirmed": 1,
+        "median_rmse": 0.0031357603294725877,
+        "median_slots_pass": 11.0
+      },
+      "additive": {
+        "n": 20,
+        "confirmed": 4,
+        "outer_confirmed": 0,
+        "median_rmse": 0.037352669192988144,
+        "median_slots_pass": 7.0
+      },
+      "original": {
+        "n": 20,
+        "confirmed": 19,
+        "outer_confirmed": 0,
+        "median_rmse": 0.0007653529845836862,
+        "median_slots_pass": 11.0
+      },
+      "original_wire_subset": {
+        "n": 20,
+        "confirmed": 19,
+        "outer_confirmed": 0,
+        "median_rmse": 0.0033997093997780617,
+        "median_slots_pass": 12.0
+      },
+      "product": {
+        "n": 20,
+        "confirmed": 4,
+        "outer_confirmed": 0,
+        "median_rmse": 0.028348500339875245,
+        "median_slots_pass": 7.0
+      },
+      "wire_control": {
+        "n": 20,
+        "confirmed": 20,
+        "outer_confirmed": 1,
+        "median_rmse": 0.0026019418360725367,
+        "median_slots_pass": 12.0
+      }
+    },
+    "nested_phase": {
+      "activation_control": {
+        "n": 20,
+        "confirmed": 15,
+        "outer_confirmed": 2,
+        "median_rmse": 0.005531328425132801,
+        "median_slots_pass": 14.0
+      },
+      "additive": {
+        "n": 20,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.10865337762922136,
+        "median_slots_pass": null
+      },
+      "original": {
+        "n": 20,
+        "confirmed": 13,
+        "outer_confirmed": 0,
+        "median_rmse": 0.007829119693254746,
+        "median_slots_pass": 12.0
+      },
+      "original_wire_subset": {
+        "n": 20,
+        "confirmed": 12,
+        "outer_confirmed": 0,
+        "median_rmse": 0.008775941355432698,
+        "median_slots_pass": 14.0
+      },
+      "product": {
+        "n": 20,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.10627145164810653,
+        "median_slots_pass": null
+      },
+      "wire_control": {
+        "n": 20,
+        "confirmed": 12,
+        "outer_confirmed": 0,
+        "median_rmse": 0.007904663808715101,
+        "median_slots_pass": 14.0
+      }
+    }
+  },
+  "per_graph": {
+    "0": {
+      "original": {
+        "n": 40,
+        "confirmed": 21,
+        "outer_confirmed": 1,
+        "median_rmse": 0.008150287660378265
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 15,
+        "outer_confirmed": 0,
+        "median_rmse": 0.013871687094639821
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 17,
+        "outer_confirmed": 0,
+        "median_rmse": 0.012671968146501324
+      }
+    },
+    "1": {
+      "original": {
+        "n": 40,
+        "confirmed": 3,
+        "outer_confirmed": 0,
+        "median_rmse": 0.05240747142399721
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.04852384476376571
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.05583258319940115
+      }
+    },
+    "2": {
+      "original": {
+        "n": 40,
+        "confirmed": 8,
+        "outer_confirmed": 0,
+        "median_rmse": 0.028153465774713768
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 1,
+        "outer_confirmed": 0,
+        "median_rmse": 0.03784858890579231
+      }
+    },
+    "3": {
+      "original": {
+        "n": 40,
+        "confirmed": 6,
+        "outer_confirmed": 0,
+        "median_rmse": 0.03768455850106121
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 2,
+        "outer_confirmed": 0,
+        "median_rmse": 0.1162554742642229
+      }
+    },
+    "4": {
+      "original": {
+        "n": 40,
+        "confirmed": 11,
+        "outer_confirmed": 0,
+        "median_rmse": 0.025112601100336605
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 8,
+        "outer_confirmed": 0,
+        "median_rmse": 0.048296357057102474
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 13,
+        "outer_confirmed": 0,
+        "median_rmse": 0.019569889136639998
+      }
+    },
+    "5": {
+      "original": {
+        "n": 40,
+        "confirmed": 5,
+        "outer_confirmed": 0,
+        "median_rmse": 0.03390941547960477
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 3,
+        "outer_confirmed": 0,
+        "median_rmse": 0.03539328779710797
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 2,
+        "outer_confirmed": 0,
+        "median_rmse": 0.03952874458824265
+      }
+    },
+    "6": {
+      "original": {
+        "n": 40,
+        "confirmed": 7,
+        "outer_confirmed": 0,
+        "median_rmse": 0.030353220959615373
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 6,
+        "outer_confirmed": 0,
+        "median_rmse": 0.0520665892932137
+      }
+    },
+    "7": {
+      "original": {
+        "n": 40,
+        "confirmed": 13,
+        "outer_confirmed": 0,
+        "median_rmse": 0.01892538319191059
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 17,
+        "outer_confirmed": 0,
+        "median_rmse": 0.014272288822018246
+      }
+    },
+    "8": {
+      "original": {
+        "n": 40,
+        "confirmed": 7,
+        "outer_confirmed": 0,
+        "median_rmse": 0.030539455010529445
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 1,
+        "outer_confirmed": 0,
+        "median_rmse": 0.05693732489376815
+      }
+    },
+    "9": {
+      "original": {
+        "n": 40,
+        "confirmed": 1,
+        "outer_confirmed": 0,
+        "median_rmse": 0.061268161347571105
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.09385841517269936
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 1,
+        "outer_confirmed": 0,
+        "median_rmse": 0.09453854609892222
+      }
+    },
+    "10": {
+      "original": {
+        "n": 40,
+        "confirmed": 12,
+        "outer_confirmed": 0,
+        "median_rmse": 0.021969266239093798
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 3,
+        "outer_confirmed": 0,
+        "median_rmse": 0.04450936769375236
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.05773107862956169
+      }
+    },
+    "11": {
+      "original": {
+        "n": 40,
+        "confirmed": 8,
+        "outer_confirmed": 3,
+        "median_rmse": 0.050912904037590065
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 0,
+        "outer_confirmed": 0,
+        "median_rmse": 0.17649020972211515
+      }
+    },
+    "12": {
+      "original": {
+        "n": 40,
+        "confirmed": 23,
+        "outer_confirmed": 0,
+        "median_rmse": 0.006432210676761616
+      },
+      "activation_control": {
+        "n": 40,
+        "confirmed": 15,
+        "outer_confirmed": 0,
+        "median_rmse": 0.01627379246457039
+      },
+      "wire_control": {
+        "n": 40,
+        "confirmed": 13,
+        "outer_confirmed": 0,
+        "median_rmse": 0.031928707281675094
+      }
+    }
+  },
+  "optimizer_status": {
+    "0": 8484,
+    "2": 6891,
+    "1": 377,
+    "4": 89,
+    "3": 59
+  },
+  "fit_seconds": 108.82107550496585,
+  "median_fit_seconds_per_task": {
+    "original": 0.6773846999712987,
+    "activation_control": 0.6785775549797108,
+    "wire_control": 0.368145635467954,
+    "product": 0.1777667289134115,
+    "additive": 0.17804307145706844
+  }
+}

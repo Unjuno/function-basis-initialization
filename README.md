@@ -105,3 +105,8 @@ python -m fbi.analysis --input results/reproduction
 ## search-v002：サイズ割当を統制したDAG探索
 
 [プロトコル](docs/protocol_search_v002.md) · [報告](results/search_v002/report_ja.md) · [集計](results/search_v002/summary.json) · [検算](results/search_v002/verification.json) · [ゲート成功グラフ](results/search_v002/gated_successes.json)。120関数、30720論理適合・23520物理適合、6720線形適合。割当適応は固定テンプレートに-19.375ポイント、一次FAIL。ゲート付きsinの13成功反復は全て固定テンプレート集合外（事後診断）。元素認定0。
+
+
+## transfer-v001：成功構造の再利用と積による合成
+
+[プロトコル](docs/protocol_transfer_v001.md) · [報告](results/transfer_v001/report_ja.md) · [集計](results/transfer_v001/summary.json) · [検算](results/transfer_v001/verification.json)。新規100関数・15900適合。元13対活性化配置換え13は+10pt、一次UNCERTAIN。既知の積生成群で積方式が加算より群等重み+75pt（副次探索）。元素認定0。

@@ -1,0 +1,118 @@
+{
+  "public_files": [
+    {
+      "path": "config.json",
+      "bytes": 651,
+      "sha256": "60fae298223da1a4b5cf8fde087cca91a59c44892b05ed169d550bf89135ec8f"
+    },
+    {
+      "path": "library.json",
+      "bytes": 15688,
+      "sha256": "0091cdda8ceef9464a162cc7cc68051ee1b22878a29de3ce3f1c5ca9b7b1a6eb"
+    },
+    {
+      "path": "manifest.json.gz",
+      "bytes": 11926,
+      "sha256": "2a680b9696eb41ecaf59d149aafe3ab87f7f02dbe49d1178fce29f5d37c113af"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 3662,
+      "sha256": "41130da35f764d60c3ab131d32b07a22d224d4b3e12331db5a1d4fb55fb56f3a"
+    },
+    {
+      "path": "freeze.json",
+      "bytes": 11035,
+      "sha256": "63e4ed18767b878fbc53f6ef2de09fc8e4cd9ccd8ed5cd145c2897726809efcf"
+    },
+    {
+      "path": "library_selected.json.gz",
+      "bytes": 97881,
+      "sha256": "5286046a0fc7b1fccbaf143c3bf3bad7e7108fd911a749bb35cd384e4f2557b1"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 11106,
+      "sha256": "9d5be21bcf476c693372840ac2bc19fc4c36ae21c9f4190dc4734fc02ea2c4cb"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 1261,
+      "sha256": "29a3ed65fb51df83ebcfda45722e96a5ea7009a72d19e8e6f96a413f1d939728"
+    },
+    {
+      "path": "report_ja.md",
+      "bytes": 6750,
+      "sha256": "b2e85af0f4eb82fa7b86248082730334817fb7b9e649a5d47818c94fafb6a8f8"
+    },
+    {
+      "path": "batch_000.json",
+      "bytes": 2582,
+      "sha256": "3e556023aa58281188c3e635149918861479281878ba1a7422d71166063456a2"
+    },
+    {
+      "path": "batch_020.json",
+      "bytes": 2583,
+      "sha256": "61c31f9dc7a0df8b8722ab7694f29ba216415caae587ef679b4673a95114f7c7"
+    },
+    {
+      "path": "batch_040.json",
+      "bytes": 2642,
+      "sha256": "1ed8d8305cf3da5fe3fcc77f284a31d69c33c9599d818b4292e1c1b048beb4fe"
+    },
+    {
+      "path": "batch_060.json",
+      "bytes": 2783,
+      "sha256": "ebf1a52266c330d0c28f035db154d58a890ac672989b0f38997b471bb865c4d4"
+    },
+    {
+      "path": "batch_080.json",
+      "bytes": 2723,
+      "sha256": "408b9464f12445e9044ece754d4c9dbac596d17beb0596631818c918080a9b23"
+    },
+    {
+      "path": "selected_metrics.csv.gz.part00",
+      "bytes": 120000,
+      "sha256": "7cf117856d4f77c1fb7007ee01f8f938f4d44bbe12c0175abad92f2bc2a9e228"
+    },
+    {
+      "path": "selected_metrics.csv.gz.part01",
+      "bytes": 120000,
+      "sha256": "a72cabb729ea4717d24048e258e541ed7596cd72ef81dd8c8fe835eacf69fa88"
+    },
+    {
+      "path": "selected_metrics.csv.gz.part02",
+      "bytes": 120000,
+      "sha256": "24586ee2248fb050641f3febc6f910b791783e5874cb9edecb8c99853630892e"
+    },
+    {
+      "path": "selected_metrics.csv.gz.part03",
+      "bytes": 60228,
+      "sha256": "d7781b4472187dfd1859b155adb2b23fa60aefab413735bac530d4b96a369892"
+    }
+  ],
+  "workspace_only": [
+    {
+      "path": "candidate_records.tar.gz",
+      "bytes": 2607022,
+      "sha256": "84fb53386552234cd36ddd342461ededd0d18ca15bda60aedd0c46ec6476c400"
+    },
+    {
+      "path": "selected.json.gz",
+      "bytes": 925207,
+      "sha256": "7d1cf9a5ce86f0e031f781caace8f4a646537641e1ce9caf643f10e6d0c5fc1d"
+    },
+    {
+      "path": "selected_metrics.csv.gz",
+      "bytes": 420228,
+      "sha256": "96011c6daffa02c68658175bc8f6543f4ba03fc043bcadf522d2d19a235f44be"
+    },
+    {
+      "path": "per_graph_metrics.csv.gz",
+      "bytes": 327098,
+      "sha256": "1363a8b1777ed4cb5b0db03b68dee073f1d6abf945c324d9b155010518674cb4"
+    }
+  ],
+  "workspace_path": "/workspace/fbi-layer-FGqfdd/results/transfer_v001",
+  "notes": "Candidate archive contains byte-exact 100 task JSONs; individual hashes in freeze.json. Selected metrics gzip parts concatenate in filename order."
+}

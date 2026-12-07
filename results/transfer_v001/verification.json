@@ -1,0 +1,54 @@
+{
+  "fits": 15900,
+  "selected": 5900,
+  "library_selections": 600,
+  "functions": 100,
+  "all_train_validation_predictions_recomputed": true,
+  "all_selected_test_outer_predictions_recomputed": true,
+  "matched_controls_verified": true,
+  "hashes_and_choices_verified": true,
+  "bootstrap_recomputed": true,
+  "primary": {
+    "difference": 0.1,
+    "ci95": [
+      -0.075,
+      0.275
+    ]
+  },
+  "wire": {
+    "difference": 0.05,
+    "ci95": [
+      -0.1,
+      0.2
+    ]
+  },
+  "product": {
+    "difference": 0.75,
+    "ci95": [
+      0.6375,
+      0.85
+    ]
+  },
+  "product_diagnostic": {
+    "gated": {
+      "n_tasks": 40,
+      "correct_pair_val_feasible_tasks": 26,
+      "correct_pair_all_starts_failed_tasks": 14,
+      "correct_pair_feasible_starts": 39,
+      "correct_pair_total_starts": 120,
+      "correct_pair_nfev_limit": 25,
+      "selected_correct_pair": 31,
+      "product_library_confirmed": 26
+    },
+    "windowed": {
+      "n_tasks": 20,
+      "correct_pair_val_feasible_tasks": 20,
+      "correct_pair_all_starts_failed_tasks": 0,
+      "correct_pair_feasible_starts": 60,
+      "correct_pair_total_starts": 60,
+      "correct_pair_nfev_limit": 0,
+      "selected_correct_pair": 20,
+      "product_library_confirmed": 20
+    }
+  }
+}
