@@ -1,0 +1,133 @@
+{
+  "public_files": [
+    {
+      "path": "summary.json",
+      "bytes": 4744,
+      "sha256": "7d1305ba21422afd260658e857b506d55daa7b45afc7ef0169fd524bfeb7d2d7"
+    },
+    {
+      "path": "report_ja.md",
+      "bytes": 6540,
+      "sha256": "f8c0df1a398a34783358c337554663ecc0cd6c0196c57272077490065ed4c5ef"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 413,
+      "sha256": "7c36955fc44f67cb0aa8d47a1f307104199c619e83bc92966e3aaaab81f281d8"
+    },
+    {
+      "path": "diagnostics.json.gz",
+      "bytes": 3071,
+      "sha256": "e51300d521bcd49179b31e7880c7be2c0addc181fc1115d1719528663560cb5a"
+    },
+    {
+      "path": "selected_metrics.csv.gz",
+      "bytes": 47112,
+      "sha256": "be92ea495d08aebb8fad5957ab5c472f1ba3a1aaf82574b8093024bad66c25a4"
+    },
+    {
+      "path": "development/freeze.json",
+      "bytes": 5551,
+      "sha256": "6124478f3654d981b1e830c3d1ccf46380329c0a9c4d4b417e7b3f43d32b1052"
+    },
+    {
+      "path": "development/config.json",
+      "bytes": 754,
+      "sha256": "a171d4a93969f7859eec68113b8afe803c5193183f4d88a2928525577dffa7ef"
+    },
+    {
+      "path": "development/environment.json",
+      "bytes": 3662,
+      "sha256": "9f523e02b001e2bacf9d88df528b993a016ce603eb1f3c66cd6b0919d5a78541"
+    },
+    {
+      "path": "development/manifest.json.gz",
+      "bytes": 3222,
+      "sha256": "9ed9d3b2073c6523199d74af56f88d218d00b47bbdf93943cb2ffafd5b5d24f6"
+    },
+    {
+      "path": "development/selected.json.gz",
+      "bytes": 32946,
+      "sha256": "7305ca25934ae84042a1a9fa186573b034678f0de795f1c5ce8cbb89884051ee"
+    },
+    {
+      "path": "development/batch_000.json",
+      "bytes": 2512,
+      "sha256": "1852cb097d21b744d300517f3e25a4fca499599e87e8f7a73f1fad68801d9498"
+    },
+    {
+      "path": "development/batch_020.json",
+      "bytes": 2593,
+      "sha256": "746cdf2344510830313b282f597d69710abcbb3fff46b666fa820e7c490b3597"
+    },
+    {
+      "path": "holdout/freeze.json",
+      "bytes": 9284,
+      "sha256": "ca759a34254ceccb42542743c1e6a5c2ab85a124f4b984e66d19d3122c159710"
+    },
+    {
+      "path": "holdout/config.json",
+      "bytes": 754,
+      "sha256": "a171d4a93969f7859eec68113b8afe803c5193183f4d88a2928525577dffa7ef"
+    },
+    {
+      "path": "holdout/environment.json",
+      "bytes": 3662,
+      "sha256": "3fefa108ec990fa59338d3d102f204099cc702adbb89ebd38cf43b558295f4cd"
+    },
+    {
+      "path": "holdout/manifest.json.gz",
+      "bytes": 6142,
+      "sha256": "18506a00cff49c9cf2e7ee7e8c04e1f9d523781fe331ae405107941b94a7e3e7"
+    },
+    {
+      "path": "holdout/selected.json.gz",
+      "bytes": 68889,
+      "sha256": "1db948b3ec9f3b6bde0c369783c43a107db587d523c27e4ac4eeb216d9ef5e54"
+    },
+    {
+      "path": "holdout/batch_000.json",
+      "bytes": 2407,
+      "sha256": "429a2f48e3cb0ecbde5417d1ceabed546fc8b7c592565da65cb2d4f7f8e44fc3"
+    },
+    {
+      "path": "holdout/batch_020.json",
+      "bytes": 2458,
+      "sha256": "0cc49edb2a2245c4cbf81e0461d0d4fbf2f4222440b1fcd19b736bc70d848ce4"
+    },
+    {
+      "path": "holdout/batch_040.json",
+      "bytes": 2458,
+      "sha256": "fec12310f7215bd836c5c47bb47b68b4896a816f65b491f3d38ac8a10b11c9f8"
+    },
+    {
+      "path": "holdout/batch_060.json",
+      "bytes": 2568,
+      "sha256": "985efa888884ba0927b256254eccd59c17e9377281673271dbe62592e029da33"
+    },
+    {
+      "path": "development/unary_ablation.json.gz",
+      "bytes": 2359,
+      "sha256": "3917c039f7274ef2cc2c544590253f1c88d87840b061dda19ee82892117938f7"
+    }
+  ],
+  "workspace_only": [
+    {
+      "path": "development/candidate_records.tar.gz",
+      "bytes": 897595,
+      "sha256": "b1351c68879085ca51360f2c50fb44329d90952eddc431d81ad3b3ccb3676642"
+    },
+    {
+      "path": "holdout/candidate_records.tar.gz",
+      "bytes": 1786427,
+      "sha256": "a82a068c5da78f08d9ddfd7b70f926e2e8eac12ca31f22df39399d30bebe236a"
+    },
+    {
+      "path": "candidate_metrics.csv.gz",
+      "bytes": 1069333,
+      "sha256": "ae85abab98dcaf4e3bc90b8a0f335f16f7fee408ad1dcd39d85f52f8d8b39aaa"
+    }
+  ],
+  "workspace_path": "/workspace/fbi-layer-FGqfdd/results/search_v001",
+  "notes": "Per-task source JSON hashes are in each phase freeze.json. Local tar.gz archives restore the original task JSONs byte-for-byte. Evaluation CSV covers selected structures only; candidate CSV contains all logical train/validation fits."
+}

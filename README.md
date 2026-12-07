@@ -95,3 +95,8 @@ python -m fbi.analysis --input results/reproduction
 ## translation-v001：活性化変換の逆設計
 
 [プロトコル](docs/protocol_translation_v001.md) · [結果](results/translation_v001/report_ja.md) · [変換表](results/translation_v001/summary.json) · [選択構造](results/translation_v001/selected_parameters.json.gz)。52グラフ、21目標、3276回の連続最適化。8パラメータ以内で19/21近似基準達成（固定内部重み対照2/21）。有限区間・有限標本の結果であり、万能変換・数学的最小性・元素発見を保証しない。
+
+
+## search-v001：DAG構造探索
+
+[プロトコル](docs/protocol_search_v001.md) · [結果](results/search_v001/report_ja.md) · [集計](results/search_v001/summary.json) · [検算](results/search_v001/verification.json)。120関数、23040論理適合（18240物理適合）。適応探索は固定テンプレートに-8.75ポイント、一次FAIL。複合関数と4ノード候補の不足を次版で検証する。認定元素0。

@@ -1,0 +1,16 @@
+{
+  "logical_fits": 23040,
+  "physical_fits": 18240,
+  "independent_functions": 120,
+  "selected_records": 2160,
+  "holdout_test_rows": 1440,
+  "all_fit_train_validation_recomputed": true,
+  "all_selected_test_outer_derivative_recomputed": true,
+  "hashes_and_selection_verified": true,
+  "primary_bootstrap_recomputed": true,
+  "primary_difference": -0.08750000000000001,
+  "ci95": [
+    -0.125,
+    -0.05
+  ]
+}
