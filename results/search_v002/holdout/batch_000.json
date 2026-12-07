@@ -1,0 +1,34 @@
+{
+  "source": {
+    "configs/search_v002.json": "3a8648d50b4c2e2b0bd0f695f8a79d0df27c4629e879cea4c261ca9437a91162",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 0,
+  "count": 20,
+  "seconds": 19.685891279019415,
+  "files": {
+    "holdout_windowed-00.json": "671a5b02231a7d5e772919c27b695ca3b733a603b42dace37e7dbab7aa2c82fd",
+    "holdout_windowed-01.json": "87b277762d8e1de9f5c3035db030f377413bdf074339ba1107f73580e8d3291b",
+    "holdout_windowed-02.json": "89ce4059accc0f1919335d641c9b3c16e9391195e0746e98e17e8192c2fd0a56",
+    "holdout_windowed-03.json": "e610321baf0e8ca5a95b0fae576de04e8e8acb75ed8fd630ce01a7ebb969dac3",
+    "holdout_windowed-04.json": "c37536803c464c76b9861075e38ea5fe43976d3a434a65bca99d46f8d2f18b46",
+    "holdout_windowed-05.json": "90ca1b9cf01dd8b6aaf9e7ae6ca1485d28c1abd0c1d5eacc33c0f728f1898566",
+    "holdout_windowed-06.json": "5410af4046645d1dd03f8db9ca0c18d1fda040a158a514e7063fe6652fe1bc49",
+    "holdout_windowed-07.json": "e714aefb8b1127b2859e3c0633d9b07e44c79bc6d6495b281c5b51e8fd2e0e4b",
+    "holdout_windowed-08.json": "b6e12ee48824bb18db0f153434d7213d8b9ce719b618606c7a1c424e96b5e750",
+    "holdout_windowed-09.json": "80268a0112afba03a0a881e612e8f4dccc08d210982cc10ae8c0ad9dc5211633",
+    "holdout_windowed-10.json": "a32a2b4a198bbc6fc12e72c6386aaf5c0b869cc02e8f18be239312b3166da5eb",
+    "holdout_windowed-11.json": "dc2ecb9c6100035227d5faa424786cc9fc1662202a96aabb4b6b4f91db061613",
+    "holdout_windowed-12.json": "0bc5ab3557f9e1cf3c2e362ddbece42e971315e46509a0f99ceab6a469d3a5c3",
+    "holdout_windowed-13.json": "483af761880edd2bf7de87ee4fca2f722e04cccac9b8a7ce1930e2c52e0883a4",
+    "holdout_windowed-14.json": "b71c65937c150418392a75c4227488b01edffff0458d0d476cdb4156537f92f4",
+    "holdout_windowed-15.json": "6c779ba4aefadb3ab48eb393eba99d4250dc7a258b8d69136545be062ab9ae84",
+    "holdout_windowed-16.json": "b11f88daef6cc955e0224ca497e960a9e6821ddb218e959eaf30afbddaafa7b6",
+    "holdout_windowed-17.json": "5c47bfc0e5f09d5e72865141794a7a0a5a35d6e980afde1c5a666249d790a5e4",
+    "holdout_windowed-18.json": "45eac9341181b1996b89d04cc61cbba240b03a9b3ff1c7e4de919e76166040ce",
+    "holdout_windowed-19.json": "2f57418823ad7f92303c85ff6e7b5def6d15be8674a3646481f76e42a4e96ecd"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "source": {
+    "configs/search_v002.json": "3a8648d50b4c2e2b0bd0f695f8a79d0df27c4629e879cea4c261ca9437a91162",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 60,
+  "count": 20,
+  "seconds": 21.043837051984156,
+  "files": {
+    "holdout_gated-00.json": "aae782228ad84ebeaf7cf3e4c004496e88d1b7f5e4643869fbae478cccf320a5",
+    "holdout_gated-01.json": "ab3f8386ab568d6e33f4efc0891a3dc26ab0dbb5cff7a1b7924e636a6c1970b4",
+    "holdout_gated-02.json": "18746972beb3418e4695f27f0f35c2ef6419b3c3521348da9300ec10fba100e1",
+    "holdout_gated-03.json": "bf0a04ac093b8034a428865bd89ca6bfbac86bfd626c47ed707f1841cc0acefb",
+    "holdout_gated-04.json": "4d4462d318e6ac4e95eb02b5f7ef949fc0931bb7d33e911c58432d0d96d8ac00",
+    "holdout_gated-05.json": "98392aef8e2ad4501183c25c767801c433e5ecaf99baa673b3e1dcfed45e95fd",
+    "holdout_gated-06.json": "438daa3f593912d4f88022b9aa1dfe1acd1a1922bc48d97a096eefb6486a3dab",
+    "holdout_gated-07.json": "098d968896607bb555e3426a10419e40d2aacadaa249489a02e32721a1a43ced",
+    "holdout_gated-08.json": "6b492bbf194a71cd73bd82e0acfbaa165e3adf4d2287f3d7b3fe68fae2736a72",
+    "holdout_gated-09.json": "f2860b219b1996988b906c1f7a9e23dba6651ec0b10b2fcf28931a5e91f56c3c",
+    "holdout_gated-10.json": "120288f99fe4259c6b38f3507e731f32ebd3b232273ca8b3bdbdf9335feb191e",
+    "holdout_gated-11.json": "456a1ef7b5b5e053fc364eeae55516383ee19a1ecb2cc5bd6eb1fc05afdab593",
+    "holdout_gated-12.json": "5f405530a34fc4a311170dc649c9b22ae5f6dc1fedb95092f74ba01c6fff1d51",
+    "holdout_gated-13.json": "3fb959c9c66e5381169b9aafaae9d1b700be6033562d1e7f46e66f7a51a07728",
+    "holdout_gated-14.json": "c7c4d1514e6af317aeb3fec77743d14fb152c37e3836162b853cfa651241d052",
+    "holdout_gated-15.json": "50c23fbdf1ef6a5918bd57bb40a8fe530056db187ca2119fff2fc2a3f0b19e65",
+    "holdout_gated-16.json": "70c6af7972762fab3893a5319260a056f1705636cc059ca17ce238bc22aeb47f",
+    "holdout_gated-17.json": "e475698511c13bafb800648f2cb4d80f8fe0d3be314a4585cd2bba6702925740",
+    "holdout_gated-18.json": "1585b559cf753b5a426d1be45a89ccf8b80636bb3a577a37836393e980db27ae",
+    "holdout_gated-19.json": "25c57fbcac394b7eeff7bf2e3a80b6ad58f0b7519e883630ef3f06d891fa3142"
+  }
+}

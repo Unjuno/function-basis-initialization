@@ -1,0 +1,34 @@
+{
+  "source": {
+    "configs/search_v002.json": "3a8648d50b4c2e2b0bd0f695f8a79d0df27c4629e879cea4c261ca9437a91162",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 40,
+  "count": 20,
+  "seconds": 18.374192610994214,
+  "files": {
+    "holdout_nested_phase-00.json": "d60e8ef8a9d055bc92d8a47bc59a1a9c044af7a8d22433678130316ba1963d78",
+    "holdout_nested_phase-01.json": "29a10592e227b95a3de5935fb64019c6c5fba55cff0e5ab7ed7088533c82b633",
+    "holdout_nested_phase-02.json": "e0ac39cca9b7a0d6ad48720d8a598d5def7fec9c1d7194e3e5966f5237cd6329",
+    "holdout_nested_phase-03.json": "d9cd9c28620a49204f1d9da8b3e9c024d30988278b77683cbd158bca8731da16",
+    "holdout_nested_phase-04.json": "d061f624c0cebdba8e0dff47325a6f52ddce1b205cbcbd29f22408bf6c615fea",
+    "holdout_nested_phase-05.json": "66b1a6c8abd62ec18927fe9a62120fc03b08cbda0a4bdc56088a64dfe9c8a35e",
+    "holdout_nested_phase-06.json": "5c38bcbf4eb14b22c06a4444eef65986a7823fc08866585dea5a7b63721ee614",
+    "holdout_nested_phase-07.json": "25a01cc6da9391e475dda91232a48b38fbb84b51d363e00bc1789ff877931d81",
+    "holdout_nested_phase-08.json": "977565e38c7d14d66be255e1c132b3c1a2197a5bc6bfa5dd266cad825d9f9949",
+    "holdout_nested_phase-09.json": "2a14547a5fd7b84bc4b0e85ed81a07b732789818ebbe0228d0d1f510f287f453",
+    "holdout_nested_phase-10.json": "575a9bf932b4ad1833efe0d8dd3a11190a1879876a946e1b5589b9d1980bcbea",
+    "holdout_nested_phase-11.json": "73ab6f658d67e3df2a8380987d132b68e65ecf4475a1f47924314029e7c4c580",
+    "holdout_nested_phase-12.json": "e2d6c4b46a528724999e7c17993f3c378ac6f261e71608f9734e70e01f5f8594",
+    "holdout_nested_phase-13.json": "0687e9de014a44b6db99fca8680d7e146e08ad44af3db4aa05d1b1bbb64fef4f",
+    "holdout_nested_phase-14.json": "0f372d2646e216dc67de0f3d18baa6c1a5665e4455fe1d9b428efb884f993c50",
+    "holdout_nested_phase-15.json": "1e0441b531924bae68d6b5b4c7d5d59c519d581e11692650f3b096e6f13c408c",
+    "holdout_nested_phase-16.json": "6126e81cb4321347d32b073279c027823d3374e9c3f58100367f5b22d921871e",
+    "holdout_nested_phase-17.json": "1655a9d4a715e5f3ed11552ef76fff1359e53baef48efa0d84062d0efbed5dd6",
+    "holdout_nested_phase-18.json": "b1b7ce521231e015f88a9b76b384a5661f1278c4cb7dd4e1e8131d3df97cbfe9",
+    "holdout_nested_phase-19.json": "1ecc037df5d1ec519d7233b34c69a7aec6b4f56d4763ba384227c379735ef128"
+  }
+}
