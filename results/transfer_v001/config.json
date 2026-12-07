@@ -1,0 +1,39 @@
+{
+  "experiment_id": "transfer-v001",
+  "root_seed": 2026121301,
+  "families": [
+    "gated",
+    "windowed",
+    "phase_modulated",
+    "nested_phase"
+  ],
+  "counts": {
+    "gated": 40,
+    "windowed": 20,
+    "phase_modulated": 20,
+    "nested_phase": 20
+  },
+  "replicates": [
+    1301,
+    1303,
+    1307
+  ],
+  "control_seed": 88113,
+  "n_train": 96,
+  "n_validation": 96,
+  "n_test": 512,
+  "domain": 2.0,
+  "outer": 4.0,
+  "max_nodes": 4,
+  "max_slots": 14,
+  "bound": 20.0,
+  "max_nfev": 80,
+  "threshold": [
+    0.01,
+    0.05
+  ],
+  "bootstrap_seed": 80025,
+  "bootstrap_replicates": 20000,
+  "improvement_threshold": 0.1,
+  "workers": 2
+}

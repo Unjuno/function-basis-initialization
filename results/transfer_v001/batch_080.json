@@ -1,0 +1,36 @@
+{
+  "source": {
+    "configs/transfer_v001.json": "9616d10df9a41a4c26c0b97047c1c7046813c35d00b2cc44abd801c9088d5e68",
+    "src/fbi/transfer.py": "bfd54ad55bf11dd430353f29f9a517a8d7f5e5a5eb3cb53f940cffa0601b4ce6",
+    "results/search_v002/gated_successes.json": "4bdf8407431c66bc0b59e63ed2902b28354c47edcece4365d8d2e6a2a5b73e38",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 80,
+  "count": 20,
+  "seconds": 23.532021592982346,
+  "files": {
+    "nested_phase-00.json": "8c946196ffd6b3dc846e8688e6b107802a2e6074ea35e4f87178256b7a3f35b9",
+    "nested_phase-01.json": "08d01ade0a62998cdd9117656990a9a530e3e67564a62ce303c6d81394b7dfcf",
+    "nested_phase-02.json": "b42bd0cf5d2bb3dbb45aa382f51ecf4576dc4911afa2f8e795297e502c02e727",
+    "nested_phase-03.json": "e4d7194cb104fb9905f2f729d8967203088d5f33faeb91b066c5e88e7a10c318",
+    "nested_phase-04.json": "082ffaf81c111ffa08bb8835bae19ca8e71c176e4ad2169a67f782c544cadfd6",
+    "nested_phase-05.json": "7cbb5632cd6746dd34494eadecb31b731fcf696169661c81cc23705f33b30d80",
+    "nested_phase-06.json": "b145e6df00ec3724087521416fe8752eb924b854114874c9198e417e3c02940f",
+    "nested_phase-07.json": "78afdb07d72d9f4c6feb5d77d7032350853ee27e47a343f8e96b59d7224b285d",
+    "nested_phase-08.json": "440e62ba638032f03e31cf5d31be6fe18109018b131e24739e5e4935e1536a9d",
+    "nested_phase-09.json": "c5c107fc800a4117a763f39b739e047114520decf20114e03fb1c1d248b0cf29",
+    "nested_phase-10.json": "d0e00434d17bd8d9c4374b5eda0877bbe0f0323caa5ea5dd010732f78a221629",
+    "nested_phase-11.json": "fe8b64dca37c31304cf5bb1af120fd78fb9e11b3eea3c257aa664ab8cedd21bc",
+    "nested_phase-12.json": "e0e4b77cb9591ea76750b20e2c7d41def2f72061f51064bdb1e59060ffada0f3",
+    "nested_phase-13.json": "abeafe09dbdc98a8f8e656bce8b8b9102095eda6638994fa322c34eb340216de",
+    "nested_phase-14.json": "d6330f2fc1ae38090b03bcec17bf4d83b42f4a9af3fa4ecb83dc1e0a77cc3d5e",
+    "nested_phase-15.json": "7fbca3e05c9ba0fc1767b2281b995f088b626a4fc34fb65bc340f61178ef146e",
+    "nested_phase-16.json": "5f2dbb2c8a63ed5bfff36e3fcb12bcd0510698014e060c64984152fa6d9873f2",
+    "nested_phase-17.json": "b3d496d69784cf10925f858670fce92c0bfa2cc81abd206987c8ed1a57b25396",
+    "nested_phase-18.json": "bb7cb3e81cda6e5a58fe97a6bce4dbdcb8aa7840919184ba4229aa7eed6702b8",
+    "nested_phase-19.json": "1063628a8c9a961f8425b94ba84b2064a87c2c16f5f95064dfac32f6150ca11c"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "configs/transfer_v001.json": "9616d10df9a41a4c26c0b97047c1c7046813c35d00b2cc44abd801c9088d5e68",
+    "src/fbi/transfer.py": "bfd54ad55bf11dd430353f29f9a517a8d7f5e5a5eb3cb53f940cffa0601b4ce6",
+    "results/search_v002/gated_successes.json": "4bdf8407431c66bc0b59e63ed2902b28354c47edcece4365d8d2e6a2a5b73e38",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 60,
+  "count": 20,
+  "seconds": 21.445552196004428,
+  "files": {
+    "phase_modulated-00.json": "a44f9bcbbe8134c5c0d5bb7755cd1da523ab1e8dd00e816d3956102c480c569e",
+    "phase_modulated-01.json": "90e4d953979be31293a4fbbfc8689679a813750d5b33df23ed9cd715bf7537ee",
+    "phase_modulated-02.json": "ba111996434f9e9d603581bcb73afc500f12afbde34b6a1152b4183de48d7497",
+    "phase_modulated-03.json": "fba21e3f4dfdcb773b7515aa523d13791ee969a89c1f78e1df687dbd8d5eaa09",
+    "phase_modulated-04.json": "a13e7bfc6cdbd0e93e4b3a15241202ba91b101e241deea8b5ccd2e6a3d51761e",
+    "phase_modulated-05.json": "511fc4d187391571419d76bc4e1f8e00758c1a535f752d01bae5671e5410f17d",
+    "phase_modulated-06.json": "80f5fce3c594def29e7dce78603a189eeac4c20899913200699035066098bc0d",
+    "phase_modulated-07.json": "5499674f767abde185667719e7322c02566d9e121335a69422a1418517b56fe0",
+    "phase_modulated-08.json": "b7ae1080c2ef8a39091ebc1d60dab4044b324f6c4d6cd39792b53e874c292234",
+    "phase_modulated-09.json": "eba7fa9491b8ff239a976d63f6121b630e382570a094847469677b8845739ea6",
+    "phase_modulated-10.json": "5347a14d06ba211aa07ba6b902597e01c92a21c15af39f9ec7d4cf4854e12f32",
+    "phase_modulated-11.json": "ee339ff5affebbff3ffca9949301846b5dee851df0e4da1343b84ae6a372f3c8",
+    "phase_modulated-12.json": "b646ba2e3fbf68a0111b16f14fc814133c6b26c0d1e5322e7c7452e6c70cd033",
+    "phase_modulated-13.json": "313bbbe99684f631c35b34f7ff786446a44e70b7b3e3ae76c339b97e437343d9",
+    "phase_modulated-14.json": "4f4c8fd6d134491ef7725d88d8ef8f505c91239f79d54d65310890b3240b7ee0",
+    "phase_modulated-15.json": "89ea029da90262e265b8b9aeee4b1c67bf46b87e2b387363d130824b939667d4",
+    "phase_modulated-16.json": "a105ed270d8478e38deae6ea5916587e3cd1d070e2be96ebdb61f7d866c11080",
+    "phase_modulated-17.json": "aa277dca3db3ef9cf37abe8e216f131b919786ef35c44508e6c28dd888771490",
+    "phase_modulated-18.json": "545ec9b7fff2622ea424dc4317e03d2856528a2a9f1f1469095961805ab0bbda",
+    "phase_modulated-19.json": "48b428adf0cbfd12ac5b0039d539ce646877b84f7aa4821219a4bc3c54d0755e"
+  }
+}

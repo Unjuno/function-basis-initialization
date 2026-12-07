@@ -1,0 +1,36 @@
+{
+  "source": {
+    "configs/transfer_v001.json": "9616d10df9a41a4c26c0b97047c1c7046813c35d00b2cc44abd801c9088d5e68",
+    "src/fbi/transfer.py": "bfd54ad55bf11dd430353f29f9a517a8d7f5e5a5eb3cb53f940cffa0601b4ce6",
+    "results/search_v002/gated_successes.json": "4bdf8407431c66bc0b59e63ed2902b28354c47edcece4365d8d2e6a2a5b73e38",
+    "src/fbi/dag_search.py": "15a361bac8fe8b0cce9737cd783d1d1a15b40f6dbce4bc79c2f58b0db870a712",
+    "src/fbi/search_v002.py": "c104895c3b5a5c87d92fbe178168cf369ee16f3acec73f046cc665ee88460ec9",
+    "src/fbi/translation.py": "c03251d822a4db2462655f8a60dc583f4b2a77469fb2486cfe05bd1be88d5a30",
+    "src/fbi/benchmark.py": "d5a4257bce7287456235d255c715392796416c9ffa734efd48b7e2ce8ef2aad2"
+  },
+  "start": 40,
+  "count": 20,
+  "seconds": 21.12417071199161,
+  "files": {
+    "windowed-00.json": "f5893c1cb2155dd707bdc57e8f7ac9a0f99b8a58e651c70184e37a24c9908de3",
+    "windowed-01.json": "dd62b5072b31e4e067f3e8b953a6c56ae9e06d1a21ad3438b8a7ae783247bad6",
+    "windowed-02.json": "776b810ee0e72df61fd947abfd417afb56815941adf6ea4617f066133fdec763",
+    "windowed-03.json": "eaca7fed5bfaa791328edbdc04e49bd7198d0ea38956f90128110270f14a0013",
+    "windowed-04.json": "9d89ab4ec5e397382d44feab5292097a91735595914ef4856f481f707920294e",
+    "windowed-05.json": "5a052a43d5d31c9211eeab8492b72689603da1dfb8ab9e8f26601c48bbc884e1",
+    "windowed-06.json": "fb2f2c58b8867e0b308b70c2fbf6fae4f48f3c5b28cbba38769550710714e711",
+    "windowed-07.json": "cfb46dcda682fc3a5ba8b9661283e56751e3431932ab920e9a8c567cf58d111b",
+    "windowed-08.json": "651c797bb58494832cf3ce8621774eb362320af7d0ea8ffe0118aa6dce6363b0",
+    "windowed-09.json": "b1cb92a8cf43da1aeb1a45b3447900f7c717448dd56b01ef60ee36ede7da2e56",
+    "windowed-10.json": "1af7f805e89e524cda47a39da23a1b1f313f0dd4a3822e332f1b082fd0d9e0e7",
+    "windowed-11.json": "57905356f9e0c2970c7419cfa160ef1aaea01878c57f58065eebfc6326ef79ef",
+    "windowed-12.json": "a689c334cec9101e5d55162ce1c1fdb881681ce5badecae9309ddf97d9edddbc",
+    "windowed-13.json": "1f4d17a425fcb7661e2b236e2982214a4cac3c33c5b35cbdb7275f55c45dc5e6",
+    "windowed-14.json": "aa14322614f453908331f0e75c16b35959e440cfd5aaaa12007d2ab416a463b1",
+    "windowed-15.json": "9d269aa971faae63078e89781816720c7e2291cc4f81c72d64b0a8cbafb3fb02",
+    "windowed-16.json": "3d15aba96cae30b26d4cd71e6a6a4b57d1648d8c01d322e38cd10dd31094bd22",
+    "windowed-17.json": "bffb093bf28051d3ff2ca8b3a35414292608114da72cbf02d158897210873851",
+    "windowed-18.json": "83d770bf12930e20e90efac6c4ae6fb82a53f33ea85552b9f3a4926fa6ecd306",
+    "windowed-19.json": "2153aab7d4668d47f34ef4e0932294ae70f04d80df39e2817432174ef0c592d8"
+  }
+}
