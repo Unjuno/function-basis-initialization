@@ -925,7 +925,9 @@ def verify_source_and_seals(root: Path, source: Path, audit: Audit, *, phase: st
     audit.require(pre["source_git"]["dirty"] is False, "Source tree was recorded clean before formal preparation")
     stamps = [pre["created_utc"]]
     seals: dict[str, Any] = {}
-    seal_names = ("library_seal.json",) if phase == "library" else ("library_seal.json", "teacher_seal.json", "fit_seal.json", "results_seal.json")
+    seal_names = ("library_seal.json",) if phase == "library" else ("library_seal.json", "teacher_seal.json", "fit_seal.json")
+    if phase == "complete":
+        seal_names += ("results_seal.json",)
     for name in seal_names:
         seal = read_json(root / name)
         seals[name] = seal
@@ -945,21 +947,27 @@ def verify_source_and_seals(root: Path, source: Path, audit: Audit, *, phase: st
         verify_isolation_source(source, audit)
         audit.notes.append("Development/library-only audit: no confirmation specifications or held-out evaluation inputs are generated.")
         return q
+    online_names = {p.name for p in root.glob("confirmation_fits_*.json.gz")}
+    n_online = sum(q[split]["per_family"] * len(q[split]["families"]) for split in ("confirmation", "out_of_family"))
+    audit.require(online_names == {f"confirmation_fits_{i:03d}.json.gz" for i in range(math.ceil(n_online / 10))}, "All online fit batches preserved")
+    teacher_required = {"confirmation_specs.json", "confirmation_teachers.json.gz", "confirmation_observations.json.gz"}
+    fit_required = teacher_required | online_names | {"library_seal.json", "teacher_seal.json", "deployments.json.gz", "online_costs.json"}
+    audit.require(set(seals["teacher_seal.json"]["files"]) == teacher_required, "Teacher seal coverage")
+    audit.require(set(seals["fit_seal.json"]["files"]) == fit_required, "Candidate/selection/deployment seal coverage")
+    if phase == "fit":
+        times = [datetime.fromisoformat(value) for value in stamps]
+        audit.require(all(a <= b for a, b in zip(times, times[1:])), "Recorded library/teacher/fit seal order")
+        verify_isolation_source(source, audit)
+        audit.notes.append("Fit-only audit: all saved training/validation candidates and deployments checked; held-out evaluation inputs are not generated.")
+        return q
     started = read_json(root / "evaluation_started.json")
     summary = read_json(root / "summary.json")
     fit_digest = hashlib.sha256((root / "fit_seal.json").read_bytes()).hexdigest()
     audit.require(started["fit_seal_sha256"] == fit_digest == summary["fit_seal_sha256"], "Evaluation uses the sealed fits")
     times = [datetime.fromisoformat(value) for value in (stamps[0], stamps[1], stamps[2], stamps[3], started["created_utc"], summary["completed_utc"], stamps[4])]
     audit.require(all(a <= b for a, b in zip(times, times[1:])), "Recorded freeze/evaluation timestamp order")
-    online_names = {p.name for p in root.glob("confirmation_fits_*.json.gz")}
     prediction_names = {p.name for p in root.glob("predictions_*.npz")}
-    n_online = sum(q[split]["per_family"] * len(q[split]["families"]) for split in ("confirmation", "out_of_family"))
-    audit.require(online_names == {f"confirmation_fits_{i:03d}.json.gz" for i in range(math.ceil(n_online / 10))}, "All online fit batches preserved")
     audit.require(prediction_names == {f"predictions_{i:03d}.npz" for i in range(math.ceil(n_online / 40))}, "All evaluation prediction batches preserved")
-    teacher_required = {"confirmation_specs.json", "confirmation_teachers.json.gz", "confirmation_observations.json.gz"}
-    fit_required = teacher_required | online_names | {"library_seal.json", "teacher_seal.json", "deployments.json.gz", "online_costs.json"}
-    audit.require(set(seals["teacher_seal.json"]["files"]) == teacher_required, "Teacher seal coverage")
-    audit.require(set(seals["fit_seal.json"]["files"]) == fit_required, "Candidate/selection/deployment seal coverage")
     evaluation_required = {"evaluation_started.json", "metrics.csv", "teacher_quality.json", "summary.json", "fit_seal.json"} | prediction_names
     audit.require(library_required | fit_required | evaluation_required <= set(seals["results_seal.json"]["files"]), "Result seal covers every scientific record")
     audit.require(summary["source"] == expected_source, "Summary source identity")
@@ -1192,11 +1200,11 @@ def verify_library_phase(directory: str | Path, *, progress: bool = False) -> di
     return report
 
 
-def verify_results(directory: str | Path, *, progress: bool = False) -> dict[str, Any]:
+def verify_results(directory: str | Path, *, progress: bool = False, phase: str = "complete") -> dict[str, Any]:
     root = Path(directory).resolve()
     source = Path(__file__).resolve().parent
     audit = Audit()
-    q = verify_source_and_seals(root, source, audit)
+    q = verify_source_and_seals(root, source, audit, phase=phase)
     dev_specs = specifications(q, "development")
     confirmation_specs = specifications(q, "confirmation") + specifications(q, "out_of_family")
     audit.require(read_json(root / "development_specs.json") == dev_specs, "Exact development specification regeneration")
@@ -1223,11 +1231,13 @@ def verify_results(directory: str | Path, *, progress: bool = False) -> dict[str
     observations = read_json(root / "confirmation_observations.json.gz")
     deployments = read_json(root / "deployments.json.gz")
     online_costs = read_json(root / "online_costs.json")
-    qualities = read_json(root / "teacher_quality.json")
-    audit.require(len(confirmation_specs) == len(teachers) == len(observations) == len(deployments) == len(online_costs) == len(qualities), "Confirmation/stress coverage without exclusions")
+    qualities = read_json(root / "teacher_quality.json") if phase == "complete" else None
+    audit.require(len(confirmation_specs) == len(teachers) == len(observations) == len(deployments) == len(online_costs), "Confirmation/stress coverage without exclusions")
     ids = [spec["id"] for spec in confirmation_specs]
-    for label, values in (("teacher", teachers), ("observations", observations), ("deployments", deployments), ("online costs", online_costs), ("quality", qualities)):
+    for label, values in (("teacher", teachers), ("observations", observations), ("deployments", deployments), ("online costs", online_costs)):
         audit.require([row["id"] for row in values] == ids, "Ordered target identity: " + label)
+    if qualities is not None:
+        audit.require([row["id"] for row in qualities] == ids, "Teacher quality coverage and identity")
     for spec, teacher, obs in zip(confirmation_specs, teachers, observations):
         verify_teacher(teacher, spec, q, audit)
         verify_observations(obs, teacher, q, audit)
@@ -1247,6 +1257,13 @@ def verify_results(directory: str | Path, *, progress: bool = False) -> dict[str
         if progress:
             print(f"Verified {index}/{len(teachers)} online candidate/bank records.", file=sys.stderr, flush=True)
     audit.require(index == len(teachers), "All online targets verified")
+    if phase == "fit":
+        report = audit.report()
+        report["phase"] = "fit"
+        report["experiment"] = q["experiment"]
+        report["fit_seal_sha256"] = hashlib.sha256((root / "fit_seal.json").read_bytes()).hexdigest()
+        report["verifier_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+        return report
     saved = load_metrics(root / "metrics.csv")
     audit.require(len(saved) == len(teachers) * len(EVALUATED_POLICIES), "All metric rows preserved")
     indexed_rows = {(r["id"], r["policy"]): r for r in saved}
@@ -1313,7 +1330,7 @@ def main() -> None:
     choice = parser.add_mutually_exclusive_group(required=True)
     choice.add_argument("--results", type=Path)
     choice.add_argument("--self-test", action="store_true")
-    parser.add_argument("--phase", choices=("library", "complete"), default="complete", help="Library-only audit may run before confirmation fitting.")
+    parser.add_argument("--phase", choices=("library", "fit", "complete"), default="complete", help="Partial audits stop before confirmation fitting or held-out evaluation.")
     parser.add_argument("--progress", action="store_true", help="Print verification progress to stderr.")
     parser.add_argument("--output", type=Path, help="Optionally create a NEW receipt; never overwrite a file.")
     args = parser.parse_args()
@@ -1323,7 +1340,7 @@ def main() -> None:
         elif args.phase == "library":
             report = verify_library_phase(args.results, progress=args.progress)
         else:
-            report = verify_results(args.results, progress=args.progress)
+            report = verify_results(args.results, progress=args.progress, phase=args.phase)
         serialized = json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
         if args.output:
             with args.output.open("x", encoding="utf-8") as stream:
