@@ -1,0 +1,17 @@
+{
+  "arms": [
+    "uniform_cold",
+    "uniform_warm",
+    "rank_cold",
+    "rank_warm",
+    "rank_scrambled"
+  ],
+  "shape": [
+    160,
+    5,
+    32
+  ],
+  "spec_order": "first 128: 4 families × 32, then 2 families × 16",
+  "encoding": "numpy.packbits axis=-1 bitorder=big, flatten in C order, gzip then base64",
+  "data": "H4sIAAAAAAAC/81WW3KFIAwN4wefLoGdNEtLd9qlpAQSb8pAi3rVnhkGxZATQh4yVwDxBsgIOtv7mmfSIYgm69a4eX7pwzJsv+iDRWZi0ZtkbdX1CZhedJw9oXYpqb3GiXqObMxnNo9FAMv7RzmvP7MoJN3nub0vvP+Owvg8j1gu38qz+A37HMaf1PahLc4PMuSyu3JYdS1Or36JPZv5h1wUWSy2xpfNQbnR5Jbqd/IxtRuR9b4DnMTm7xoXPMd+7s6TchVutDvflwukPqUmD0n9vcOcmhOke7PSsO1PpieZ7CjXjmPl0UlBCwdoIMF1YAtsHxp22XAjVr1XdPXor4iwqBjpqxG35XMdWn8T33u+WR+Epvf0UvdthO+KLa15lte/1XtueugXHwM1vekK0KDP9+Ra4A28M3bchSe5Z/x2MsJT6bm4u8c0WK6pOSXn6p+Q1O34cG3z/9nwD+vsE/gGmAPksoAMAAA="
+}
