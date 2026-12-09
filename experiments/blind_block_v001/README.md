@@ -4,6 +4,16 @@
 
 English: A controlled, prespecified compression study of actually trained teacher blocks. The student sees local input/output observations only. Donor, random and coefficient-scrambled initial banks have equal online budgets. Deployed students do not retain the teacher block or donor bank. Finite-point fidelity, storage, transfer and computation costs are reported separately.
 
+## 完了結果
+
+**一次の圧縮仮説はPASS：warm_fit 103/128（80.47%）、4群等平均の保守的片側95%下限62.33%。** 成功例の格納係数は元57から中央値15、範囲12–21。成功例のcanonical model JSON比は中央値0.29844。
+
+**重み転用の優越は未確認：cold_fitも102/128。** 対応差+0.78ポイント、探索的95%区間−5.47〜+7.03ポイント。warm_fixedは30/128、うち27件がsoftplus。未学習群warm_fitは9/32。外側の局所・下流精度は全160教師・8方式で0件合格。元素認定は0。
+
+[日本語の完全報告](report_ja.md) / [English summary](summary_en.md) / [第三者検証手順](reproduce.md) / [独立検算PASS](verification.json) / [公開固定順序](publication_sequence.json)
+
+[全CSV](results/metrics.csv)、[機械可読集計](results/summary.json)、[全係数・全初期候補・保存予測](results/)、[図](figures_reviewed/)、[失敗診断](analysis_notes.md)を同梱する。保存係数の独立検算は最適化の再実行ではない。
+
 ## 固定した実験
 
 - 開発32教師、同分布の確認128教師、開発に含まない2関数群32教師。

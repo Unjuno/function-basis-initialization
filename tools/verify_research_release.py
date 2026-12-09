@@ -2,7 +2,7 @@
 """Verify the research release without modifying any saved experiment.
 
 This command checks integrity, independently recomputes supported historical
-claims, and runs the coefficient verifiers in disposable copies. It does not
+claims, and runs verifiers using disposable copies where needed. It does not
 refit every optimizer or certify claims for which historical inputs are absent.
 """
 from __future__ import annotations
@@ -28,7 +28,8 @@ def read(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--out', type=Path, required=True, help='New output directory, outside this repository.')
-    ap.add_argument('--skip-unit-tests', action='store_true', help='For CI that has already run the same unit tests.')
+    ap.add_argument('--skip-unit-tests', action='store_true',
+                    help='Skip only tests/; experiment-specific unit suites still run.')
     args = ap.parse_args()
     out = args.out.resolve()
     if out == ROOT or ROOT in out.parents:
@@ -108,6 +109,17 @@ def main():
     run('guarded_independent_summary', [sys.executable, str(ROOT / 'tools/audit_guarded_v003.py'),
         '--experiment', str(guard), '--output', str(out / 'guarded_independent.json')])
     report['new_experiment'] = read(guard / 'results/summary.json')
+    blind = archives / 'blind_block_v001'
+    run('blind_block_unit_tests', [
+        sys.executable, '-m', 'unittest', '-v',
+        'test_models.py', 'test_teachers.py', 'test_pipeline.py'], cwd=blind)
+    run('blind_block_complete', [
+        sys.executable, str(blind / 'verify.py'),
+        '--results', str(blind / 'results'), '--phase', 'complete',
+        '--output', str(out / 'blind_block_verification.json')])
+    report['blind_block_v001'] = {
+        'summary': read(blind / 'results/summary.json'),
+        'verification': read(out / 'blind_block_verification.json')}
     symmetry = ROOT / 'tools/symmetry_certificate.py'
     run('symmetry_certificate', [sys.executable, str(symmetry), '--output', str(out / 'symmetry.json')])
     report['status'] = 'PASS_WITH_DOCUMENTED_HISTORICAL_LIMITS'
