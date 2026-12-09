@@ -1,0 +1,43 @@
+{
+  "archive_hashes": {
+    "checked": 30,
+    "all_match": true
+  },
+  "primary": "UNCERTAIN",
+  "primary_values": {
+    "n": 192,
+    "inside": 175,
+    "full": 154,
+    "early": 150,
+    "harm": 6,
+    "gain": 5,
+    "harm_upper": 0.08824713762240327,
+    "harm_lower": 0.0070003679776584615,
+    "cpu_ratio": 0.7295552451490227,
+    "cpu_ratio_p05": 0.6796292642895628,
+    "cpu_ratio_p95": 0.7829994836877069,
+    "cpu_mean": 0.2726893855729166,
+    "cpu_quartiles": [
+      0.1633731440000008,
+      0.19089282400000018,
+      0.28449127275000263
+    ],
+    "delta_full_vs_loose": 0.026041666666666668,
+    "delta_ci95": [
+      0.005208333333333333,
+      0.052083333333333336
+    ]
+  },
+  "technical_repetition": {
+    "independent_functions": 240,
+    "same_functions_used_twice": true,
+    "matched_fit_records": 11520,
+    "maximum_initial_or_final_coefficient_difference": 0.0,
+    "matched_gate_records": 720,
+    "ls_call_count_per_execution": 583680,
+    "residual_calls_per_execution": 372503,
+    "jacobian_calls_per_execution": 328043,
+    "scope": "saved coefficients, choices, gates, evaluation counts; CPU times intentionally differ"
+  },
+  "maximum_summary_numeric_difference": 1.1102230246251565e-16
+}

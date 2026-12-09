@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "primary_scientific_decision": "PASS",
+  "counts": {
+    "fits": 11520,
+    "initializations_ls": 583680,
+    "residual_calls": 370354,
+    "jacobian_calls": 325275,
+    "selections": 960,
+    "gates": 480,
+    "rows": 960,
+    "roundoff_equivalent_selection": 7
+  },
+  "maximum_prediction_metric_difference": 3.552713678800501e-15,
+  "mixed_harm_examples": [],
+  "source_and_data_hashes_verified": true,
+  "full_task_manifest_recreated": true,
+  "validation_test_positions_disjoint": true,
+  "scope": "All stored fit coefficients, initial error, train/validation metrics, selections, gates, evaluation rows, costs, CP and bootstrap. Does not replay optimizer paths or every initialization bank."
+}

@@ -1,0 +1,966 @@
+{
+  "schema": 1,
+  "checks": {
+    "manifest": {
+      "status": "PASS",
+      "files": 387
+    },
+    "unit_tests": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "public_results": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "cascade_v002_archive": {
+      "status": "PASS",
+      "archive_files": 30
+    },
+    "nested_init_v001_archive": {
+      "status": "PASS",
+      "archive_files": 46
+    },
+    "cascade_coefficients": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "cascade_independent_summary": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "development_reanalysis": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "development_input_complete": {
+      "status": "PASS",
+      "independent_old_functions": 192
+    },
+    "guarded_unit_tests": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "guarded_coefficients": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "guarded_independent_summary": {
+      "returncode": 0,
+      "status": "PASS"
+    },
+    "symmetry_certificate": {
+      "returncode": 0,
+      "status": "PASS"
+    }
+  },
+  "scope": "Integrity and recorded-result verification; no complete optimizer refit.",
+  "historical_scope": {
+    "effect_comparisons_recomputed": 11,
+    "selected_models_recomputed": 4107,
+    "original_verifier_statuses": [
+      {
+        "experiment": "layer_v001",
+        "returncode": 0,
+        "status": "PASS",
+        "last_line": "}"
+      },
+      {
+        "experiment": "layer_v002",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/layer_v002/metrics.csv'"
+      },
+      {
+        "experiment": "layer_v003",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/layer_v003/trajectories.csv'"
+      },
+      {
+        "experiment": "translation_v001",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/translation_v001/frozen.json'"
+      },
+      {
+        "experiment": "search_v001",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/search_v001/development/development_relu-00.json'"
+      },
+      {
+        "experiment": "search_v002",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/search_v002/development/development_windowed-00.json'"
+      },
+      {
+        "experiment": "transfer_v001",
+        "returncode": 1,
+        "status": "UNAVAILABLE_MISSING_PUBLISHED_INPUT",
+        "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/transfer_v001/selected.json'"
+      }
+    ],
+    "note": "Some older complete verifiers lack public inputs. These limits are retained, not treated as numerical disagreement."
+  },
+  "new_experiment": {
+    "experiment": "guarded-cascade-v003",
+    "conditions": {
+      "clean": {
+        "interior": {
+          "direct": {
+            "n": 192,
+            "inside": 175,
+            "full": 165,
+            "validation_pass": 175,
+            "inner_pass": 175,
+            "outer_pass": 165,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              },
+              {
+                "parity": 1,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.03769692162358756,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 216031,
+              "njev": 187966,
+              "fits": 4608,
+              "ls_calls": 233472,
+              "cap_hits": 1023
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.33668065900000244,
+              "q25": 0.4137135592499992,
+              "median": 0.4992740615000024,
+              "q75": 0.7505468659999992,
+              "max": 1.012945030000001
+            },
+            "inner_rmse_quantiles": [
+              2.337053433628851e-16,
+              5.090654612255804e-16,
+              6.578263972879823e-16,
+              1.2659499385425268e-15,
+              0.12550024618970468
+            ],
+            "outer_rmse_quantiles": [
+              5.091415711671322e-16,
+              2.4882806542008032e-15,
+              8.409657466490622e-15,
+              4.824990973463681e-14,
+              3.322416672608652
+            ]
+          },
+          "strict": {
+            "n": 192,
+            "inside": 175,
+            "full": 162,
+            "validation_pass": 175,
+            "inner_pass": 175,
+            "outer_pass": 162,
+            "early": 138,
+            "harm": 4,
+            "gain": 1,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 96,
+                "harm": 2,
+                "lower": 0.002533046789184732,
+                "upper": 0.07323683079498768
+              },
+              {
+                "parity": 1,
+                "n": 96,
+                "harm": 2,
+                "lower": 0.002533046789184732,
+                "upper": 0.07323683079498768
+              }
+            ],
+            "harm_lower": 0.002533046789184732,
+            "harm_upper": 0.07323683079498768,
+            "residual_calls": {
+              "ratio": 0.6584888279922789,
+              "p05": 0.598745636301858,
+              "p95": 0.7203645569166012
+            },
+            "cpu": {
+              "ratio": 0.7981559777798255,
+              "p05": 0.7380475545340648,
+              "p95": 0.86068239259763
+            },
+            "totals": {
+              "nfev": 142254,
+              "njev": 126718,
+              "fits": 5904,
+              "ls_calls": 299136,
+              "cap_hits": 335
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.1530643540000085,
+              "q25": 0.21897042524999932,
+              "median": 0.3350047269999994,
+              "q75": 0.5832846582500006,
+              "max": 1.6314251610000001
+            },
+            "inner_rmse_quantiles": [
+              1.9439755912597518e-16,
+              4.642837535050076e-16,
+              6.2178125469150055e-16,
+              1.2664698584298306e-15,
+              0.12550024618970468
+            ],
+            "outer_rmse_quantiles": [
+              4.656826367288593e-16,
+              2.189900474545089e-15,
+              7.09058772955491e-15,
+              8.160025766821748e-14,
+              3.322416672608652
+            ]
+          }
+        },
+        "mixed": {
+          "direct": {
+            "n": 192,
+            "inside": 165,
+            "full": 165,
+            "validation_pass": 165,
+            "inner_pass": 171,
+            "outer_pass": 165,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              },
+              {
+                "parity": 1,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.03769692162358756,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 216031,
+              "njev": 187966,
+              "fits": 4608,
+              "ls_calls": 233472,
+              "cap_hits": 1023
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.3365187860000063,
+              "q25": 0.4136243940000002,
+              "median": 0.49910627650000094,
+              "q75": 0.7502353710000005,
+              "max": 1.0127120149999982
+            },
+            "inner_rmse_quantiles": [
+              2.337053433628851e-16,
+              5.275262572877035e-16,
+              6.933703997110708e-16,
+              1.3701971827006578e-15,
+              0.29391372859575093
+            ],
+            "outer_rmse_quantiles": [
+              5.091415711671322e-16,
+              2.0446122955856443e-15,
+              5.4243985829035704e-15,
+              3.207888053533762e-14,
+              1.2519691755376559
+            ]
+          },
+          "strict": {
+            "n": 192,
+            "inside": 166,
+            "full": 166,
+            "validation_pass": 166,
+            "inner_pass": 171,
+            "outer_pass": 166,
+            "early": 130,
+            "harm": 0,
+            "gain": 1,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              },
+              {
+                "parity": 1,
+                "n": 96,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.03769692162358756
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.03769692162358756,
+            "residual_calls": {
+              "ratio": 0.7015752368872986,
+              "p05": 0.6407045659811025,
+              "p95": 0.7645825856333417
+            },
+            "cpu": {
+              "ratio": 0.836722150569404,
+              "p05": 0.774938811788299,
+              "p95": 0.9006586232938136
+            },
+            "totals": {
+              "nfev": 151562,
+              "njev": 134767,
+              "fits": 6096,
+              "ls_calls": 308864,
+              "cap_hits": 381
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.15316196500000245,
+              "q25": 0.22039288850000016,
+              "median": 0.35218629050000416,
+              "q75": 0.6311832742499999,
+              "max": 1.6309218840000002
+            },
+            "inner_rmse_quantiles": [
+              2.0824374988864868e-16,
+              4.756437707832202e-16,
+              6.329179892799568e-16,
+              1.1125750451583046e-15,
+              0.29391372859575093
+            ],
+            "outer_rmse_quantiles": [
+              4.656826367288593e-16,
+              1.977396789520778e-15,
+              4.238796397955002e-15,
+              3.165893107647329e-14,
+              1.2519691755376559
+            ]
+          }
+        }
+      },
+      "noise": {
+        "interior": {
+          "direct": {
+            "n": 24,
+            "inside": 21,
+            "full": 6,
+            "validation_pass": 21,
+            "inner_pass": 21,
+            "outer_pass": 6,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 26658,
+              "njev": 23217,
+              "fits": 576,
+              "ls_calls": 29184,
+              "cap_hits": 102
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.32355746700000054,
+              "q25": 0.39095146924999824,
+              "median": 0.42457694499999477,
+              "q75": 0.7367188805000033,
+              "max": 0.9141251729999951
+            },
+            "inner_rmse_quantiles": [
+              0.0005897758977874907,
+              0.0007563934696294955,
+              0.001073052601691335,
+              0.0016912999903401595,
+              0.041151077637221097
+            ],
+            "outer_rmse_quantiles": [
+              0.0013989079720971242,
+              0.009907200089187532,
+              0.027289774892205933,
+              0.5779073980798553,
+              1.3651219578733187
+            ]
+          },
+          "strict": {
+            "n": 24,
+            "inside": 21,
+            "full": 6,
+            "validation_pass": 21,
+            "inner_pass": 21,
+            "outer_pass": 6,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.3633805986945757,
+              "p05": 1.3225301273076189,
+              "p95": 1.4058879608978574
+            },
+            "cpu": {
+              "ratio": 1.5159776473931714,
+              "p05": 1.4749620951473585,
+              "p95": 1.5596763486782612
+            },
+            "totals": {
+              "nfev": 36345,
+              "njev": 32098,
+              "fits": 1152,
+              "ls_calls": 58368,
+              "cap_hits": 111
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.507763354000005,
+              "q25": 0.5681907010000007,
+              "median": 0.6328784029999923,
+              "q75": 1.1565686870000018,
+              "max": 1.5357371619999967
+            },
+            "inner_rmse_quantiles": [
+              0.0005897758977874907,
+              0.0007563934696294955,
+              0.001073052601691335,
+              0.0016912999903401595,
+              0.041151077637221097
+            ],
+            "outer_rmse_quantiles": [
+              0.0013989079720971242,
+              0.009907200089187532,
+              0.027289774892205933,
+              0.5779073980798553,
+              1.3651219578733187
+            ]
+          }
+        },
+        "mixed": {
+          "direct": {
+            "n": 24,
+            "inside": 10,
+            "full": 6,
+            "validation_pass": 10,
+            "inner_pass": 20,
+            "outer_pass": 6,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 26658,
+              "njev": 23217,
+              "fits": 576,
+              "ls_calls": 29184,
+              "cap_hits": 102
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.3233126530000021,
+              "q25": 0.3909370592499979,
+              "median": 0.4241937554999957,
+              "q75": 0.728991360500002,
+              "max": 0.9133212690000008
+            },
+            "inner_rmse_quantiles": [
+              0.0005897758977874907,
+              0.0007855796471619403,
+              0.0011292599815924836,
+              0.0017509269779475067,
+              0.2549900171319109
+            ],
+            "outer_rmse_quantiles": [
+              0.0013989079720971242,
+              0.009907200089187532,
+              0.027289774892205933,
+              0.30629674979174587,
+              1.319234505961155
+            ]
+          },
+          "strict": {
+            "n": 24,
+            "inside": 10,
+            "full": 6,
+            "validation_pass": 10,
+            "inner_pass": 20,
+            "outer_pass": 6,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.3633805986945757,
+              "p05": 1.3225301273076189,
+              "p95": 1.4058879608978574
+            },
+            "cpu": {
+              "ratio": 1.517105211301088,
+              "p05": 1.4753867993029681,
+              "p95": 1.5620100854093404
+            },
+            "totals": {
+              "nfev": 36345,
+              "njev": 32098,
+              "fits": 1152,
+              "ls_calls": 58368,
+              "cap_hits": 111
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.507428479000005,
+              "q25": 0.568163561249996,
+              "median": 0.6326098834999989,
+              "q75": 1.1566693404999988,
+              "max": 1.5348908980000004
+            },
+            "inner_rmse_quantiles": [
+              0.0005897758977874907,
+              0.0007855796471619403,
+              0.0011292599815924836,
+              0.0017509269779475067,
+              0.2549900171319109
+            ],
+            "outer_rmse_quantiles": [
+              0.0013989079720971242,
+              0.009907200089187532,
+              0.027289774892205933,
+              0.30629674979174587,
+              1.319234505961155
+            ]
+          }
+        }
+      },
+      "perturbed": {
+        "interior": {
+          "direct": {
+            "n": 24,
+            "inside": 18,
+            "full": 0,
+            "validation_pass": 19,
+            "inner_pass": 18,
+            "outer_pass": 0,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 26679,
+              "njev": 23161,
+              "fits": 576,
+              "ls_calls": 29184,
+              "cap_hits": 121
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.3155460170000026,
+              "q25": 0.3808713417499945,
+              "median": 0.4372661679999972,
+              "q75": 0.5511435265000024,
+              "max": 1.1144107329999997
+            },
+            "inner_rmse_quantiles": [
+              0.004020032362247749,
+              0.005579727338075292,
+              0.007225072634520047,
+              0.009220222603146476,
+              0.09083894250210145
+            ],
+            "outer_rmse_quantiles": [
+              0.02206458884134397,
+              0.14978305838195635,
+              0.2683436444421655,
+              0.5040401036975546,
+              5.691547266848126
+            ]
+          },
+          "strict": {
+            "n": 24,
+            "inside": 18,
+            "full": 0,
+            "validation_pass": 19,
+            "inner_pass": 18,
+            "outer_pass": 0,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.3695790696802728,
+              "p05": 1.3361467447960127,
+              "p95": 1.4041695301985446
+            },
+            "cpu": {
+              "ratio": 1.5063101611377954,
+              "p05": 1.4451887890651374,
+              "p95": 1.5731109355808244
+            },
+            "totals": {
+              "nfev": 36539,
+              "njev": 31824,
+              "fits": 1152,
+              "ls_calls": 58368,
+              "cap_hits": 126
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.4804302970000123,
+              "q25": 0.5907989864999976,
+              "median": 0.6480998465000027,
+              "q75": 0.834332065500007,
+              "max": 2.040514724999994
+            },
+            "inner_rmse_quantiles": [
+              0.004020032362247749,
+              0.005579727338075292,
+              0.007225072634520047,
+              0.009220222603146476,
+              0.09083894250210145
+            ],
+            "outer_rmse_quantiles": [
+              0.02206458884134397,
+              0.14978305838195635,
+              0.2683436444421655,
+              0.5040401036975546,
+              5.691547266848126
+            ]
+          }
+        },
+        "mixed": {
+          "direct": {
+            "n": 24,
+            "inside": 0,
+            "full": 0,
+            "validation_pass": 0,
+            "inner_pass": 16,
+            "outer_pass": 0,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "cpu": {
+              "ratio": 1.0,
+              "p05": 1.0,
+              "p95": 1.0
+            },
+            "totals": {
+              "nfev": 26679,
+              "njev": 23161,
+              "fits": 576,
+              "ls_calls": 29184,
+              "cap_hits": 121
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.31526780600000137,
+              "q25": 0.3806233715000005,
+              "median": 0.4371743059999993,
+              "q75": 0.5507593172500034,
+              "max": 1.1137443770000033
+            },
+            "inner_rmse_quantiles": [
+              0.004020032362247749,
+              0.006165426780056014,
+              0.0075646411748569,
+              0.011717284871131006,
+              0.12354681561104837
+            ],
+            "outer_rmse_quantiles": [
+              0.022064505042784198,
+              0.14978305838195635,
+              0.2683436444421655,
+              0.44846710740913764,
+              1.3905840561240959
+            ]
+          },
+          "strict": {
+            "n": 24,
+            "inside": 0,
+            "full": 0,
+            "validation_pass": 0,
+            "inner_pass": 16,
+            "outer_pass": 0,
+            "early": 0,
+            "harm": 0,
+            "gain": 0,
+            "harm_strata": [
+              {
+                "parity": 0,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              },
+              {
+                "parity": 1,
+                "n": 12,
+                "harm": 0,
+                "lower": 0.0,
+                "upper": 0.2646484693970512
+              }
+            ],
+            "harm_lower": 0.0,
+            "harm_upper": 0.2646484693970512,
+            "residual_calls": {
+              "ratio": 1.3695790696802728,
+              "p05": 1.3361467447960127,
+              "p95": 1.4041695301985446
+            },
+            "cpu": {
+              "ratio": 1.506372352182336,
+              "p05": 1.445348944102662,
+              "p95": 1.573309551081185
+            },
+            "totals": {
+              "nfev": 36539,
+              "njev": 31824,
+              "fits": 1152,
+              "ls_calls": 58368,
+              "cap_hits": 126
+            },
+            "cpu_seconds_quantiles": {
+              "min": 0.4802949810000072,
+              "q25": 0.5907953199999998,
+              "median": 0.6476329970000023,
+              "q75": 0.834065469500004,
+              "max": 2.039714197000002
+            },
+            "inner_rmse_quantiles": [
+              0.004020032362247749,
+              0.006165426780056014,
+              0.0075646411748569,
+              0.011717284871131006,
+              0.12354681561104837
+            ],
+            "outer_rmse_quantiles": [
+              0.022064505042784198,
+              0.14978305838195635,
+              0.2683436444421655,
+              0.44846710740913764,
+              1.3905840561240959
+            ]
+          }
+        }
+      }
+    },
+    "endpoint": "finite validation + inner + outer sample pass; no uniform guarantee",
+    "cost_endpoint": "residual evaluation counts, not FLOPs or runtime",
+    "physical": {
+      "functions": 240,
+      "nonlinear_fits": 11520,
+      "initialization_ls_calls": 583680,
+      "observation_labels_per_function": 288,
+      "total_observation_labels": 69120
+    },
+    "primary": {
+      "decision": "PASS",
+      "condition": "clean",
+      "layout": "mixed",
+      "contrast": "strict versus direct",
+      "harm_margin": 0.05,
+      "residual_call_ratio_margin": 0.9,
+      "harm_upper": 0.03769692162358756,
+      "harm_lower": 0.0,
+      "residual_calls": {
+        "ratio": 0.7015752368872986,
+        "p05": 0.6407045659811025,
+        "p95": 0.7645825856333417
+      }
+    },
+    "metrics_sha256": "6e88f73469472022f8ce6ce9f43751ed21e7a1c046387665310c2a82b636f362",
+    "completed_utc": "2026-12-09T01:27:50.368281+00:00",
+    "wall_seconds": 55.373077408003155,
+    "cap_hits_physical": 1318,
+    "residual_calls_physical": 370354,
+    "jacobian_calls_physical": 325275
+  },
+  "status": "PASS_WITH_DOCUMENTED_HISTORICAL_LIMITS",
+  "seconds": 24.92639014199085
+}

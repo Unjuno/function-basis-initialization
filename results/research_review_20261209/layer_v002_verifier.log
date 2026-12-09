@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_layer_atlas_v002.py", line 91, in <module>
+    parser=argparse.ArgumentParser();parser.add_argument('--out',type=Path,required=True);args=parser.parse_args();audit(args.out)
+                                                                                                                   ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_layer_atlas_v002.py", line 19, in audit
+    rows=list(csv.DictReader((p/'metrics.csv').open()));desc=list(csv.DictReader((p/'layer_descriptors.csv').open()))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/audit_work/run_001/restored/layer_v002/metrics.csv'

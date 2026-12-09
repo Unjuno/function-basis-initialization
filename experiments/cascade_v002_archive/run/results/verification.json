@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "fits": 11520,
+  "ls_call_counts": 583680,
+  "measured_residual_calls": 372503,
+  "measured_jacobian_calls": 328043,
+  "gate_checks": 720,
+  "rows": 960,
+  "maximum_error_recompute_difference": 6.328271240363392e-15,
+  "primary_recomputed": {
+    "harm_upper": 0.08824713762240333,
+    "cpu_ratio_p95": 0.7759100960626092
+  },
+  "scope": "all saved coefficients, metrics, selection, decision, costs, aggregate; not re-optimization or initializer replay"
+}

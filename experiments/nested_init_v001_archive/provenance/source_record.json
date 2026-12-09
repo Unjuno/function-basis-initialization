@@ -1,0 +1,10 @@
+{
+  "parent_archive": "parameter-elements-grammar-research-20261208.zip",
+  "parent_archive_sha256": "c630c16a174d011e0c7de70de94222fad28156ca6c1774934f1d9bbabc75a7a1",
+  "parent_manifest_items_verified": 26,
+  "current_project_date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "public_repository_reference": "https://github.com/Unjuno/function-basis-initialization",
+  "repository_modified": false,
+  "source_relationship": "New standalone reproducible experiment; previous uploaded archive read-only. No earlier result overwritten."
+}

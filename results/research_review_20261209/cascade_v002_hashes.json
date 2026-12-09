@@ -1,0 +1,186 @@
+{
+  "count": 30,
+  "all_match": true,
+  "files": [
+    {
+      "file": "README.md",
+      "expected": "d20e96390f265a5f73141790334624517153f10989573ab6a7d8871a5a91a78e",
+      "actual": "d20e96390f265a5f73141790334624517153f10989573ab6a7d8871a5a91a78e",
+      "matches": true
+    },
+    {
+      "file": "development_summary.json",
+      "expected": "a8a7b3fcac780b652dcf11a2b72c134e68897824b9232f4d886a5eec0f4e3a77",
+      "actual": "a8a7b3fcac780b652dcf11a2b72c134e68897824b9232f4d886a5eec0f4e3a77",
+      "matches": true
+    },
+    {
+      "file": "rerun/controlled.py",
+      "expected": "8154e9fd719c1f0c5557ac58587fe564ebf3dbb01bcfc469e64964e8791ae57e",
+      "actual": "8154e9fd719c1f0c5557ac58587fe564ebf3dbb01bcfc469e64964e8791ae57e",
+      "matches": true
+    },
+    {
+      "file": "rerun/development.py",
+      "expected": "e55b78a5122eaab14c6876f08428a0a61e4f504ba86771f6b3bf1a20dfa315c8",
+      "actual": "e55b78a5122eaab14c6876f08428a0a61e4f504ba86771f6b3bf1a20dfa315c8",
+      "matches": true
+    },
+    {
+      "file": "rerun/diagnostic.py",
+      "expected": "6d450c9bfd6e9951b2b5c4fdf12fce627796a32e9556ff842bac9841ef017b0c",
+      "actual": "6d450c9bfd6e9951b2b5c4fdf12fce627796a32e9556ff842bac9841ef017b0c",
+      "matches": true
+    },
+    {
+      "file": "rerun/nested_init.py",
+      "expected": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+      "actual": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+      "matches": true
+    },
+    {
+      "file": "rerun/protocol.md",
+      "expected": "7c5e155b18ed26a059a8e17febfbeec0e46f5c6db91b1608de2bbfd95b9ea976",
+      "actual": "7c5e155b18ed26a059a8e17febfbeec0e46f5c6db91b1608de2bbfd95b9ea976",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/frozen.json.gz",
+      "expected": "f9689c16363e3a49a21fba229c6e64f6d0e93b73b1295527e6d1f2985a16aa68",
+      "actual": "f9689c16363e3a49a21fba229c6e64f6d0e93b73b1295527e6d1f2985a16aa68",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/metrics.csv",
+      "expected": "7a2e708a4592b628a201a4f067e4c940b2db6e060516ab2722d5a4eea5683090",
+      "actual": "7a2e708a4592b628a201a4f067e4c940b2db6e060516ab2722d5a4eea5683090",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/pre_run.json",
+      "expected": "312373c5662854c744a51ea0193272ec963c817d5d6c986d1073c2a5c3bf89e0",
+      "actual": "312373c5662854c744a51ea0193272ec963c817d5d6c986d1073c2a5c3bf89e0",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/seal.json",
+      "expected": "b50ef9ddc90b04c0ba324caa50aeae2495873998310b7d8b5a03012a678ebbe2",
+      "actual": "b50ef9ddc90b04c0ba324caa50aeae2495873998310b7d8b5a03012a678ebbe2",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/sensitivity.csv",
+      "expected": "f50a65e871dc5f256b5de5fa51b4c4d934f627a8b0a325128af80d4a78aba8d7",
+      "actual": "f50a65e871dc5f256b5de5fa51b4c4d934f627a8b0a325128af80d4a78aba8d7",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/sensitivity.json",
+      "expected": "3aee72a998fbdfaeacc1a65678e65cfaa2f111289f5fba44da260a374302a40f",
+      "actual": "3aee72a998fbdfaeacc1a65678e65cfaa2f111289f5fba44da260a374302a40f",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/summary.json",
+      "expected": "2f0720214cc55201fd29ac1be5ffcf70812dca78dfee741cb9a6dd4f13b9b241",
+      "actual": "2f0720214cc55201fd29ac1be5ffcf70812dca78dfee741cb9a6dd4f13b9b241",
+      "matches": true
+    },
+    {
+      "file": "rerun/results/verification.json",
+      "expected": "cb95f772be95983eed40dc59c430605901978816489ae4385f069865724fbc30",
+      "actual": "cb95f772be95983eed40dc59c430605901978816489ae4385f069865724fbc30",
+      "matches": true
+    },
+    {
+      "file": "rerun/run.log",
+      "expected": "97b3dc17d84fdd3ed8c7c7e426f381d2ea26b274e176520b8905f0bd7843e49d",
+      "actual": "97b3dc17d84fdd3ed8c7c7e426f381d2ea26b274e176520b8905f0bd7843e49d",
+      "matches": true
+    },
+    {
+      "file": "rerun/run.py",
+      "expected": "af37ab7d0ce81022573fa9c8156a3b5d0c907f7b5e7a0a39ce6fbdacb3d138c7",
+      "actual": "af37ab7d0ce81022573fa9c8156a3b5d0c907f7b5e7a0a39ce6fbdacb3d138c7",
+      "matches": true
+    },
+    {
+      "file": "rerun/verify.py",
+      "expected": "49d3ad30413013e1054c72fa001c853f0dab93d461b6f1afa9e7edfb3fbaf5cd",
+      "actual": "49d3ad30413013e1054c72fa001c853f0dab93d461b6f1afa9e7edfb3fbaf5cd",
+      "matches": true
+    },
+    {
+      "file": "run/nested_init.py",
+      "expected": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+      "actual": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+      "matches": true
+    },
+    {
+      "file": "run/protocol.md",
+      "expected": "7c5e155b18ed26a059a8e17febfbeec0e46f5c6db91b1608de2bbfd95b9ea976",
+      "actual": "7c5e155b18ed26a059a8e17febfbeec0e46f5c6db91b1608de2bbfd95b9ea976",
+      "matches": true
+    },
+    {
+      "file": "run/results/frozen.json.gz",
+      "expected": "21233b7bfc5f45bde506c0c2e1825c816be83e2eae0ca9d13540070ba28dc242",
+      "actual": "21233b7bfc5f45bde506c0c2e1825c816be83e2eae0ca9d13540070ba28dc242",
+      "matches": true
+    },
+    {
+      "file": "run/results/metrics.csv",
+      "expected": "228b9ee6afc7f7a96a21cc754bd6abd8837577001b2598c4134bcd38325babfb",
+      "actual": "228b9ee6afc7f7a96a21cc754bd6abd8837577001b2598c4134bcd38325babfb",
+      "matches": true
+    },
+    {
+      "file": "run/results/pre_run.json",
+      "expected": "1ba469d66a001596f1b34e3e4000df911730761e8bcee7a467a570ef65cdfcc9",
+      "actual": "1ba469d66a001596f1b34e3e4000df911730761e8bcee7a467a570ef65cdfcc9",
+      "matches": true
+    },
+    {
+      "file": "run/results/seal.json",
+      "expected": "dc8adfa8a0e784b468462fe303ec5fe61ce939c50808bf52b49f2fa592769bda",
+      "actual": "dc8adfa8a0e784b468462fe303ec5fe61ce939c50808bf52b49f2fa592769bda",
+      "matches": true
+    },
+    {
+      "file": "run/results/summary.json",
+      "expected": "ed927e2a2ff6f0ab8e39234de985a862df684a5d5905bb1d5fb99715b802d433",
+      "actual": "ed927e2a2ff6f0ab8e39234de985a862df684a5d5905bb1d5fb99715b802d433",
+      "matches": true
+    },
+    {
+      "file": "run/results/verification.json",
+      "expected": "e76b11d66f153afed858995967ed6fa8c37df07df5e393e8a411b9fe531e7fbb",
+      "actual": "e76b11d66f153afed858995967ed6fa8c37df07df5e393e8a411b9fe531e7fbb",
+      "matches": true
+    },
+    {
+      "file": "run/run.log",
+      "expected": "eaeed32e820dfd970d3737079760e75771b2ad83d0b9181db53fb84dd96b4b02",
+      "actual": "eaeed32e820dfd970d3737079760e75771b2ad83d0b9181db53fb84dd96b4b02",
+      "matches": true
+    },
+    {
+      "file": "run/run.py",
+      "expected": "af37ab7d0ce81022573fa9c8156a3b5d0c907f7b5e7a0a39ce6fbdacb3d138c7",
+      "actual": "af37ab7d0ce81022573fa9c8156a3b5d0c907f7b5e7a0a39ce6fbdacb3d138c7",
+      "matches": true
+    },
+    {
+      "file": "run/verify.py",
+      "expected": "49d3ad30413013e1054c72fa001c853f0dab93d461b6f1afa9e7edfb3fbaf5cd",
+      "actual": "49d3ad30413013e1054c72fa001c853f0dab93d461b6f1afa9e7edfb3fbaf5cd",
+      "matches": true
+    },
+    {
+      "file": "technical_replication.json",
+      "expected": "bde6fcf98b7a7abf09e59e1d4d9ca4dd1a4cbf5c151aad59c9a9ec17374dc13b",
+      "actual": "bde6fcf98b7a7abf09e59e1d4d9ca4dd1a4cbf5c151aad59c9a9ec17374dc13b",
+      "matches": true
+    }
+  ]
+}
