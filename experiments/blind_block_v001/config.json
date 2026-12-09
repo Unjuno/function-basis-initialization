@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "experiment": "blind-block-v001",
+  "root_seeds": {"development": 202612090801, "confirmation": 202612090802, "out_of_family": 202612090803, "opaque_ids": 202612090804, "fit_ids": 202612090805, "scramble": 202612090806, "bootstrap": 202612090807},
+  "development": {"families": ["gated", "windowed", "phase", "softplus"], "per_family": 8},
+  "confirmation": {"families": ["gated", "windowed", "phase", "softplus"], "per_family": 32},
+  "out_of_family": {"families": ["doublephase", "chirp"], "per_family": 16},
+  "teacher": {"width": 16, "n_train": 256, "max_nfev": 300, "bound": 12.0, "ftol": 1e-9, "xtol": 1e-9, "gtol": 1e-9},
+  "observations": {"domain": 2.0, "outer": 4.0, "n_train": 96, "n_val": 96, "n_test": 512, "n_outer": 512, "scale_floor": 1e-12},
+  "fitting": {"activations": ["relu", "sin", "tanh", "gaussian"], "bank_size": 32, "development_starts": 3, "online_starts": 2, "development_max_nfev": 120, "max_nfev": 80, "bound": 20.0, "rcond": 1e-10, "ftol": 1e-9, "xtol": 1e-9, "gtol": 1e-9},
+  "arms": ["warm", "cold", "scrambled"],
+  "thresholds": {"rmse": 0.01, "max_abs": 0.05, "max_scalar_ratio": 0.5, "max_json_ratio": 0.5},
+  "primary": {"policy": "warm_fit", "split": "confirmation", "success_probability_threshold": 0.5, "alpha": 0.05},
+  "secondary": {"practical_success_difference": 0.05, "bootstrap_replicates": 20000},
+  "workers": 4,
+  "blas_threads": 1,
+  "dtype": "float64"
+}
