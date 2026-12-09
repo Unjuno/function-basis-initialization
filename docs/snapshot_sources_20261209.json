@@ -1,0 +1,20 @@
+{
+  "base_public_commit": "0391adff276f3a02824a63ae3cd8db3347aed9ce",
+  "imported_scientific_snapshots": [
+    {
+      "source_archive_name": "parameter-elements-cascade-v002-20261209.zip",
+      "source_archive_sha256": "f72ef505aa9b8288854d931669bcf70d4ec7ba7aacbce1311a50fc9584a9b2d2",
+      "source_archive_bytes": 6857482,
+      "destination": "experiments/cascade_v002_archive",
+      "copy_policy": "Archive contents retained byte-for-byte; no original result overwritten."
+    },
+    {
+      "source_archive_name": "parameter-elements-nested-init-research-20261208.zip",
+      "source_archive_sha256": "fd8f1aefab1a920f6f6ba635760c52680c974dc187e8bb83e16c9ebad2f6f254",
+      "source_archive_bytes": 6145327,
+      "destination": "experiments/nested_init_v001_archive",
+      "copy_policy": "Archive contents retained byte-for-byte; no original result overwritten."
+    }
+  ],
+  "scope": "Synthetic research code, coefficients, metrics and reports only. No personal attachment identifiers included."
+}

@@ -1,0 +1,56 @@
+test_equivalence_and_scaling_permutation (test_audit_relu_knots.TestReLUCanonical.test_equivalence_and_scaling_permutation) ... ok
+test_training_peak_locations (test_audit_relu_knots.TestReLUCanonical.test_training_peak_locations) ... ok
+test_all_template_jacobians_and_budget (test_dag_search.DAGTests.test_all_template_jacobians_and_budget) ... ok
+test_canonical_swap (test_dag_search.DAGTests.test_canonical_swap) ... ok
+test_chain_and_jacobian (test_dag_search.DAGTests.test_chain_and_jacobian) ... ok
+test_random_and_mutation (test_dag_search.DAGTests.test_random_and_mutation) ... ok
+test_task_boundary (test_dag_search.DAGTests.test_task_boundary) ... ok
+test_budget_and_degrees (test_layer_atlas.TestLayers.test_budget_and_degrees) ... ok
+test_gradient_and_pairing (test_layer_atlas.TestLayers.test_gradient_and_pairing) ... ok
+test_adam_two_updates_match_scalar_reference (test_model.ModelTests.test_adam_two_updates_match_scalar_reference) ... ok
+test_all_parameter_gradients_against_finite_differences (test_model.ModelTests.test_all_parameter_gradients_against_finite_differences) ... ok
+test_batched_training_matches_separate_runs (test_model.ModelTests.test_batched_training_matches_separate_runs) ... ok
+test_invalid_data_and_configuration_fail_explicitly (test_model.ModelTests.test_invalid_data_and_configuration_fail_explicitly) ... ok
+test_known_forward_fixture (test_model.ModelTests.test_known_forward_fixture) ... ok
+test_one_point_and_zero_updates (test_model.ModelTests.test_one_point_and_zero_updates) ... ok
+test_recipe_pairing_and_determinism (test_model.ModelTests.test_recipe_pairing_and_determinism) ... ok
+test_relu_knots_fall_on_training_coordinates (test_model.ModelTests.test_relu_knots_fall_on_training_coordinates) ... ok
+test_training_preserves_inputs_snapshots_and_reduces_loss (test_model.ModelTests.test_training_preserves_inputs_snapshots_and_reduces_loss) ... ok
+test_graph_exact_identities (test_motifs.MotifTests.test_graph_exact_identities) ... ok
+test_selection_has_budget_and_predicts_known_atom (test_motifs.MotifTests.test_selection_has_budget_and_predicts_known_atom) ... ok
+test_slot_counts_and_dictionary_size (test_motifs.MotifTests.test_slot_counts_and_dictionary_size) ... ok
+test_comparison (test_pilot_v002.V002Tests.test_comparison) ... ok
+test_constant_baseline_and_cv_no_gain (test_pilot_v002.V002Tests.test_constant_baseline_and_cv_no_gain) ... ok
+test_ridge_and_guard (test_pilot_v002.V002Tests.test_ridge_and_guard) ... ok
+test_constant_and_nonuniform_observations (test_protocol.DescriptorAndSelectorTests.test_constant_and_nonuniform_observations) ... ok
+test_descriptors_ignore_positive_affine_target_units (test_protocol.DescriptorAndSelectorTests.test_descriptors_ignore_positive_affine_target_units) ... ok
+test_selector_uses_development_validation_medians (test_protocol.DescriptorAndSelectorTests.test_selector_uses_development_validation_medians) ... ok
+test_spectrum_peak_has_angular_frequency_units (test_protocol.DescriptorAndSelectorTests.test_spectrum_peak_has_angular_frequency_units) ... ok
+test_ties_are_stable_for_neighbors_and_recipes (test_protocol.DescriptorAndSelectorTests.test_ties_are_stable_for_neighbors_and_recipes) ... ok
+test_isolated_divergence_preserves_failed_run_and_successful_neighbor (test_protocol.NumericalFailureTests.test_isolated_divergence_preserves_failed_run_and_successful_neighbor) ... ok
+test_programming_errors_are_not_silently_counted_as_numerical_divergence (test_protocol.NumericalFailureTests.test_programming_errors_are_not_silently_counted_as_numerical_divergence) ... ok
+test_changed_config_is_rejected_before_creating_holdout (test_protocol.PhaseIntegrityTests.test_changed_config_is_rejected_before_creating_holdout) ... ok
+test_changed_numerical_source_is_rejected (test_protocol.PhaseIntegrityTests.test_changed_numerical_source_is_rejected) ... ok
+test_changed_recorded_manifest_is_rejected (test_protocol.PhaseIntegrityTests.test_changed_recorded_manifest_is_rejected) ... ok
+test_completed_development_cannot_be_overwritten (test_protocol.PhaseIntegrityTests.test_completed_development_cannot_be_overwritten) ... ok
+test_evaluation_failure_is_penalized_and_logged (test_protocol.PhaseIntegrityTests.test_evaluation_failure_is_penalized_and_logged) ... ok
+test_selector_content_cannot_change_after_freeze (test_protocol.PhaseIntegrityTests.test_selector_content_cannot_change_after_freeze) ... ok
+test_tiny_phases_complete_and_development_test_metrics_are_blank (test_protocol.PhaseIntegrityTests.test_tiny_phases_complete_and_development_test_metrics_are_blank) ... ok
+test_all_pilot_observation_locations_are_disjoint (test_protocol.TaskBoundaryTests.test_all_pilot_observation_locations_are_disjoint) ... ok
+test_manifest_has_expected_independent_function_units (test_protocol.TaskBoundaryTests.test_manifest_has_expected_independent_function_units) ... ok
+test_normalization_ignores_shifted_validation_and_test_targets (test_protocol.TaskBoundaryTests.test_normalization_ignores_shifted_validation_and_test_targets) ... ok
+test_overlapping_train_test_grid_is_rejected (test_protocol.TaskBoundaryTests.test_overlapping_train_test_grid_is_rejected) ... ok
+test_data_boundary_and_reference (test_search_v002.TestStratified.test_data_boundary_and_reference) ... ok
+test_quota_and_templates (test_search_v002.TestStratified.test_quota_and_templates) ... ok
+test_small_run (test_search_v002.TestStratified.test_small_run) ... ok
+test_library_controls (test_transfer.TestTransfer.test_library_controls) ... ok
+test_pair_jacobian_and_square (test_transfer.TestTransfer.test_pair_jacobian_and_square) ... ok
+test_paired_initialization (test_transfer.TestTransfer.test_paired_initialization) ... ok
+test_task_count (test_transfer.TestTransfer.test_task_count) ... ok
+test_exact_same_activation (test_translation.TestTranslation.test_exact_same_activation) ... ok
+test_jacobian (test_translation.TestTranslation.test_jacobian) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 3.056s
+
+OK

@@ -1,0 +1,225 @@
+{
+  "effects": [
+    {
+      "experiment": "pilot_v001",
+      "effect": -0.38776120542734177,
+      "ci95": [
+        -0.9351982598250599,
+        0.002170732863718095
+      ],
+      "independent_functions": 30,
+      "effect_kind": "relative_error_reduction",
+      "published_decision": "FAIL",
+      "summary_matches_raw": true
+    },
+    {
+      "experiment": "pilot_v002",
+      "effect": -0.0,
+      "ci95": [
+        -0.0,
+        0.0
+      ],
+      "independent_functions": 50,
+      "effect_kind": "relative_error_reduction",
+      "published_decision": "FAIL",
+      "summary_matches_raw": true
+    },
+    {
+      "experiment": "motif_v001",
+      "effect": -4.501543175779333,
+      "ci95": [
+        -10.09261812610034,
+        -1.6642401812106513
+      ],
+      "independent_functions": 30,
+      "effect_kind": "relative_error_reduction",
+      "published_decision": "FAIL",
+      "summary_matches_raw": true
+    },
+    {
+      "experiment": "layer_v001",
+      "effect": 0.5714125760463336,
+      "ci95": [
+        0.37220346786592684,
+        0.7142281961879654
+      ],
+      "independent_functions": 12,
+      "effect_kind": "relative_error_reduction",
+      "published_decision": "PASS",
+      "summary_matches_raw": true
+    },
+    {
+      "experiment": "layer_v003",
+      "effect": 0.7476664335226958,
+      "ci95": [
+        0.6967344058514683,
+        0.7946012291793412
+      ],
+      "independent_functions": 30,
+      "effect_kind": "relative_interaction_of_error_ratios",
+      "published_decision": "PASS",
+      "summary_matches_raw": true,
+      "metric_rows": 7872,
+      "trajectory_check_unavailable": true
+    },
+    {
+      "experiment": "translation_v001",
+      "effect": 0.9999997213041886,
+      "ci95": [
+        0.9999992999645754,
+        0.9999998930941955
+      ],
+      "independent_functions": 21,
+      "effect_kind": "relative_error_reduction",
+      "published_decision": "PASS",
+      "summary_matches_raw": true,
+      "budget8_confirmed": {
+        "fixed": 2,
+        "optimized": 19
+      }
+    },
+    {
+      "experiment": "search_v001",
+      "effect": -0.08750000000000001,
+      "ci95": [
+        -0.125,
+        -0.05
+      ],
+      "independent_functions": 80,
+      "effect_kind": "success_probability_difference",
+      "published_decision": "FAIL",
+      "summary_matches_raw": true,
+      "selected_metric_rows": 1440
+    },
+    {
+      "experiment": "search_v002",
+      "effect": -0.19375,
+      "ci95": [
+        -0.25,
+        -0.13749999999999998
+      ],
+      "independent_functions": 80,
+      "effect_kind": "success_probability_difference",
+      "published_decision": "FAIL",
+      "summary_matches_raw": true,
+      "selected_metric_rows": 2880
+    },
+    {
+      "experiment": "transfer_v001:primary",
+      "effect": 0.1,
+      "ci95": [
+        -0.075,
+        0.275
+      ],
+      "independent_functions": 40,
+      "effect_kind": "success_probability_difference",
+      "published_decision": "UNCERTAIN",
+      "summary_matches_raw": true,
+      "scope": "primary"
+    },
+    {
+      "experiment": "transfer_v001:wire_secondary",
+      "effect": 0.05,
+      "ci95": [
+        -0.1,
+        0.2
+      ],
+      "independent_functions": 40,
+      "effect_kind": "success_probability_difference",
+      "published_decision": "UNCERTAIN",
+      "summary_matches_raw": true,
+      "scope": "exploratory"
+    },
+    {
+      "experiment": "transfer_v001:product_secondary",
+      "effect": 0.75,
+      "ci95": [
+        0.6375,
+        0.85
+      ],
+      "independent_functions": 60,
+      "effect_kind": "success_probability_difference",
+      "published_decision": "PASS",
+      "summary_matches_raw": true,
+      "scope": "exploratory"
+    }
+  ],
+  "prediction_checks": [
+    {
+      "experiment": "translation_v001",
+      "selected_models": 147,
+      "prediction_datasets_per_model": 3,
+      "max_absolute_metric_difference": 0.0,
+      "source": "shared project forward evaluator",
+      "all_candidate_choices_verified": false
+    },
+    {
+      "experiment": "transfer_v001",
+      "selected_models": 600,
+      "prediction_datasets_per_model": 4,
+      "max_absolute_metric_difference": 0.0,
+      "source": "shared project forward evaluator",
+      "all_candidate_choices_verified": false
+    },
+    {
+      "experiment": "search_v001",
+      "selected_models": 1440,
+      "prediction_datasets_per_model": 3,
+      "max_absolute_metric_difference": 0.0,
+      "source": "shared project forward evaluator",
+      "all_candidate_choices_verified": false
+    },
+    {
+      "experiment": "search_v002",
+      "selected_models": 1920,
+      "prediction_datasets_per_model": 3,
+      "max_absolute_metric_difference": 0.0,
+      "source": "shared project forward evaluator",
+      "all_candidate_choices_verified": false
+    }
+  ],
+  "original_verifiers": [
+    {
+      "experiment": "layer_v001",
+      "returncode": 0,
+      "status": "PASS",
+      "last_line": "}"
+    },
+    {
+      "experiment": "layer_v002",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/layer_v002/metrics.csv'"
+    },
+    {
+      "experiment": "layer_v003",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/layer_v003/trajectories.csv'"
+    },
+    {
+      "experiment": "translation_v001",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/translation_v001/frozen.json'"
+    },
+    {
+      "experiment": "search_v001",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/search_v001/development/development_relu-00.json'"
+    },
+    {
+      "experiment": "search_v002",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/search_v002/development/development_windowed-00.json'"
+    },
+    {
+      "experiment": "transfer_v001",
+      "returncode": 1,
+      "status": "UNAVAILABLE_OR_ERROR",
+      "last_line": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/release_verification_001/public/restored/transfer_v001/selected.json'"
+    }
+  ]
+}

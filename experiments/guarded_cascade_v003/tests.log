@@ -1,0 +1,11 @@
+test_analytic_jacobian_and_insertion_derivative (test_guarded.GuardedTests.test_analytic_jacobian_and_insertion_derivative) ... ok
+test_gate_requires_both_training_and_validation (test_guarded.GuardedTests.test_gate_requires_both_training_and_validation) ... ok
+test_mixed_selection_ignores_legacy_validation_and_selected_field (test_guarded.GuardedTests.test_mixed_selection_ignores_legacy_validation_and_selected_field) ... ok
+test_observation_and_evaluation_positions_disjoint (test_guarded.GuardedTests.test_observation_and_evaluation_positions_disjoint) ... ok
+test_validation_labels_cannot_change_fit_candidates (test_guarded.GuardedTests.test_validation_labels_cannot_change_fit_candidates) ... ok
+test_zero_harm_bound_is_not_zero (test_guarded.GuardedTests.test_zero_harm_bound_is_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.372s
+
+OK

@@ -22,10 +22,12 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: requirements-lock.txt
+          cache-dependency-path: requirements-verification.txt
       - name: Install the recorded scientific dependencies
         run: |
-          python -m pip install -r requirements-lock.txt
+          python -m pip install -r requirements-verification.txt
           python -m pip install -e . --no-deps
       - name: Check numerical gradients and experimental isolation
         run: python -m unittest discover -s tests -v
+      - name: Verify recorded research claims and complete recent artifacts
+        run: python tools/verify_research_release.py --skip-unit-tests --out /tmp/research-verification

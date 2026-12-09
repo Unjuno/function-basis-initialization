@@ -1,0 +1,106 @@
+{
+  "created_utc": "2026-12-09T01:26:55.015680+00:00",
+  "config": {
+    "experiment": "guarded-cascade-v003",
+    "root_seeds": {
+      "clean": 202612090701,
+      "noise": 202612090702,
+      "perturbed": 202612090703
+    },
+    "counts": {
+      "clean": 192,
+      "noise": 24,
+      "perturbed": 24
+    },
+    "training_points": 96,
+    "interior_validation_points": 96,
+    "mixed_validation_interior_points": 80,
+    "mixed_validation_guard_points_per_side": 8,
+    "evaluation_points_per_region": 512,
+    "acceptance_risk": 0.2,
+    "rmse_threshold": 0.01,
+    "max_error_threshold": 0.05,
+    "noise_sd": 0.003,
+    "perturbation_amplitude": 0.012,
+    "perturbation_frequency": 8.5,
+    "fits_per_arm": 24,
+    "initialization_ls_per_arm": 1216,
+    "max_nfev_per_fit": 80,
+    "coefficient_bound": 20,
+    "bootstrap_draws": 20000,
+    "bootstrap_seed": 90704,
+    "harm_margin": 0.05,
+    "residual_call_ratio_margin": 0.9,
+    "workers": 4,
+    "blas_threads": 1
+  },
+  "source_sha256": {
+    "nested_init.py": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+    "run.py": "e44377b551ca6d14e757eaa1da181cdd161de5045b59df99ec5dda10f38c8c03",
+    "config.json": "7b7ec8d6c3f5df708e03b6a16349ff3570ddd91a2a66dd9e3be523665cd1e487",
+    "protocol.md": "2d8c5f3910fce26dec665a9fc4723ef6ea2408964917bf26d0b9a112c5c55b8e",
+    "requirements-lock.txt": "d755f51a28e5916af99e87348156853794f9699d62b43f747eceed0ce9560f3d",
+    "test_guarded.py": "48762868ccaebd40bb5ab00211a79e75ce7dc9539c6aceea1d47f2632990b474"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "cpu_clock_mhz_snapshot_range": [
+      2299.998,
+      2299.998
+    ],
+    "cpu_clock_control": "not fixed; snapshot only",
+    "cpu_quota": "unavailable",
+    "affinity_cpus": 9,
+    "workers": 4,
+    "float_dtype": "float64",
+    "quantization": "none",
+    "residual_batch_size": 96,
+    "blas": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX",
+        "library_basename": "libscipy_openblas64_-fdde5778.so"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX",
+        "library_basename": "libscipy_openblas-6cdc3b4a.so"
+      }
+    ],
+    "numpy_blas_build": {
+      "name": "scipy-openblas",
+      "version": "0.3.30",
+      "openblas configuration": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64"
+    },
+    "scipy_blas_build": {
+      "name": "scipy-openblas",
+      "version": "0.3.30",
+      "openblas configuration": "OpenBLAS 0.3.30 DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64",
+      "has ilp64": false
+    },
+    "scipy_dgemm_integer_dtype": "int32"
+  },
+  "numeric_checks": {
+    "jacobian_cases": 36,
+    "jacobian_max_abs": 7.067899598922622e-10,
+    "insertion_cases": 24,
+    "insertion_max_abs": 4.050984547809833e-10
+  },
+  "source_base_commit": "0391adff276f3a02824a63ae3cd8db3347aed9ce",
+  "registration_scope": "local freeze only; no external timestamp"
+}

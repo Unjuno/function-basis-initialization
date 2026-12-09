@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_search_v002.py", line 134, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--out',type=Path,required=True);audit(a.parse_args().out)
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_search_v002.py", line 29, in audit
+    for n,h in {**fr['files'],**fr['batch_hashes']}.items():assert sha(p/n)==h
+                                                                   ^^^^^^^^
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_search_v002.py", line 11, in sha
+    def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+                                     ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/audit_work/run_001/restored/search_v002/development/development_windowed-00.json'

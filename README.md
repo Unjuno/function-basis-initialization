@@ -6,7 +6,25 @@ The research question is whether observations of a new function can predict a us
 
 「パラメータ元素」は研究上の仮称です。有限個の普遍的な元素の存在を前提にせず、再利用できる**関数近似レシピと局所パラメータ構造**を、適用条件・失敗条件とともに記録します。ネットワーク構造は実験条件として管理します。
 
-## 現在の実験
+## 2026-12-09：新規実験と第三者検証用の研究一式
+
+**新規240関数を実行し、旧11比較を再集計した。元素認定は0のまま。** 観測配置を変えた `guarded-cascade-v003` では、無雑音192関数で混合検証の切替166/192合格、直接165/192、害0件。害上限3.77%と残差評価回数比上限0.765の一次基準を満たした。残差評価回数は29.84%減った一方、初期化LSと適合数は32.29%増えた。CPU10%削減の確証には達しておらず、雑音・高周波摂動では全fallbackで費用が増える。外側16点の正解を観測した校正実験であり、未知領域の外挿保証ではない。
+
+- [統合研究報告・4つの成果](docs/research_review_20261209.md)
+- [第三者向け一括検証・再学習手順](docs/reproduce_review_20261209.md)
+- [新規実験の固定プロトコルと全係数](experiments/guarded_cascade_v003/)
+- [既存結果の独立集計と不足原本](docs/public_results_audit_20261209.md)
+- [同定限界の完全証明・64同値表現の正準化](docs/theory_limits_20261209.md)
+- [直近cascade-v002全原本](experiments/cascade_v002_archive/) / [開発元のnested-init・cascade-v001全原本](experiments/nested_init_v001_archive/)
+
+```bash
+python -m pip install -r requirements-verification.txt
+python tools/verify_research_release.py --out /tmp/fbi-verification-20261209
+```
+
+元データを変更せず検算し、未公開原本を要する旧完全検算の制約も出力する。新規実験と直近原本は全非線形適合の初期・最終係数を含む。初期化bank全候補や最適化の逐次軌跡は同義ではない。
+
+## 初期パイロットの実験設計
 
 `pilot-v001` は1次元の関数近似に限定した、再現可能な最初の比較実験です。
 
@@ -59,7 +77,7 @@ python -m fbi.analysis --input results/reproduction
 | [研究ロードマップ](docs/roadmap.md) | 次に反証すべき仮説と実装順序 |
 | [結果](results/) | 設定・生データ・選択規則・評価・実行環境 |
 
-過去のアーカイブ全体はこのリポジトリに転載せず、照合した内容と出典を監査文書に残します。新しい実験の成功・失敗を同じ形式で保存します。
+従来のv18監査対象については、過去のアーカイブ全体を転載せず、照合した内容と出典を監査文書に残しています。2026-12-09版では第三者検証に必要な直近2アーカイブを別途同梱しました。新しい実験の成功・失敗を同じ形式で保存します。
 
 ## 開発方針
 

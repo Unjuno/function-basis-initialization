@@ -1,0 +1,8 @@
+{
+  "same_functions": 240,
+  "compared_fits": 11520,
+  "max_parameter_or_initial_difference": 0.0,
+  "same_selection_and_gate": true,
+  "same_residual_and_jacobian_call_counts": true,
+  "not_independent_statistical_replication": true
+}

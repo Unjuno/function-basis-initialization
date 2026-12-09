@@ -1,0 +1,7 @@
+{
+  "sealed_utc": "2026-12-09T01:27:48.670046+00:00",
+  "frozen_sha256": "c98efe50615849cefa4ef7d8c0e8200a5d0b993bd44188947ec96bf6be31943a",
+  "pre_run_sha256": "5fe63f9b7abb686784046e14e0e7fc0eaaf27ff6e946ab2bf405eb69e64cba48",
+  "functions": 240,
+  "elapsed_before_evaluation_seconds": 53.68019020299835
+}

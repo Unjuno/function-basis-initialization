@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "primary_recomputed": "PASS",
+  "cohorts": {
+    "clean": {
+      "interior": {
+        "n": 192,
+        "direct_full": 165,
+        "strict_full": 162,
+        "early": 138,
+        "harm": 4,
+        "gain": 1,
+        "harm_lower": 0.002533046789184701,
+        "harm_upper": 0.07323683079498772,
+        "residual_call_ratio": 0.6584888279922789,
+        "residual_call_p05": 0.598745636301858,
+        "residual_call_p95": 0.7203645569166012
+      },
+      "mixed": {
+        "n": 192,
+        "direct_full": 165,
+        "strict_full": 166,
+        "early": 130,
+        "harm": 0,
+        "gain": 1,
+        "harm_lower": 0.0,
+        "harm_upper": 0.037696921623587565,
+        "residual_call_ratio": 0.7015752368872986,
+        "residual_call_p05": 0.6407045659811025,
+        "residual_call_p95": 0.7645825856333417
+      }
+    },
+    "noise": {
+      "interior": {
+        "n": 24,
+        "direct_full": 6,
+        "strict_full": 6,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_lower": 0.0,
+        "harm_upper": 0.26464846939705133,
+        "residual_call_ratio": 1.3633805986945757,
+        "residual_call_p05": 1.3225301273076189,
+        "residual_call_p95": 1.4058879608978574
+      },
+      "mixed": {
+        "n": 24,
+        "direct_full": 6,
+        "strict_full": 6,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_lower": 0.0,
+        "harm_upper": 0.26464846939705133,
+        "residual_call_ratio": 1.3633805986945757,
+        "residual_call_p05": 1.3225301273076189,
+        "residual_call_p95": 1.4058879608978574
+      }
+    },
+    "perturbed": {
+      "interior": {
+        "n": 24,
+        "direct_full": 0,
+        "strict_full": 0,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_lower": 0.0,
+        "harm_upper": 0.26464846939705133,
+        "residual_call_ratio": 1.3695790696802728,
+        "residual_call_p05": 1.3361467447960127,
+        "residual_call_p95": 1.4041695301985446
+      },
+      "mixed": {
+        "n": 24,
+        "direct_full": 0,
+        "strict_full": 0,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_lower": 0.0,
+        "harm_upper": 0.26464846939705133,
+        "residual_call_ratio": 1.3695790696802728,
+        "residual_call_p05": 1.3361467447960127,
+        "residual_call_p95": 1.4041695301985446
+      }
+    }
+  },
+  "maximum_summary_difference": 1.1102230246251565e-16,
+  "source_and_output_hashes_match": true,
+  "functions": 240,
+  "metric_rows": 960,
+  "nonlinear_fits": 11520,
+  "initialization_ls_calls": 583680,
+  "workers_blas1_verified": true,
+  "all_row_success_flags_recomputed": true,
+  "scope": "Independent CSV aggregate, finite-sample CP, count bootstrap, coverage and source/output hash review; coefficient prediction replay is handled by separate verifier."
+}

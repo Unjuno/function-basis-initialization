@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_layer_v003.py", line 74, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--out',type=Path,required=True);verify(a.parse_args().out)
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_layer_v003.py", line 12, in verify
+    rows=list(csv.DictReader((p/'metrics.csv').open())); tr=list(csv.DictReader((p/'trajectories.csv').open()))
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/audit_work/run_001/restored/layer_v003/trajectories.csv'

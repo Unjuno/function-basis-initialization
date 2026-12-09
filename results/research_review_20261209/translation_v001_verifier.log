@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_translation.py", line 61, in <module>
+    a=argparse.ArgumentParser();a.add_argument('--out',type=Path,required=True);verify(a.parse_args().out)
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/71a1bc7808e7/function-basis-initialization/src/fbi/verify_translation.py", line 8, in verify
+    fr=json.loads((p/'frozen.json').read_text());receipt=json.loads((p/'freeze_receipt.json').read_text())
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/71a1bc7808e7/audit_work/run_001/restored/translation_v001/frozen.json'

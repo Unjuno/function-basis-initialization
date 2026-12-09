@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-09T01:27:16.267522+00:00",
+  "stage": "before reading any full-experiment results",
+  "source_sha256": {
+    "config.json": "7b7ec8d6c3f5df708e03b6a16349ff3570ddd91a2a66dd9e3be523665cd1e487",
+    "protocol.md": "2d8c5f3910fce26dec665a9fc4723ef6ea2408964917bf26d0b9a112c5c55b8e",
+    "run.py": "e44377b551ca6d14e757eaa1da181cdd161de5045b59df99ec5dda10f38c8c03",
+    "test_guarded.py": "48762868ccaebd40bb5ab00211a79e75ce7dc9539c6aceea1d47f2632990b474",
+    "nested_init.py": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+    "requirements-lock.txt": "d755f51a28e5916af99e87348156853794f9699d62b43f747eceed0ce9560f3d"
+  },
+  "status": "no material blocker in protocol, runner, or tests; independent verifier pending"
+}

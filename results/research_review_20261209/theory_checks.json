@@ -1,0 +1,80 @@
+{
+  "source_sha256": "28142c83030ed8b7aab088e331c7ae2823f2bbdbacdb30d3d54a0c51438f6b3f",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "symmetry": {
+    "base_p": [
+      1.7,
+      0.4,
+      2.1,
+      -0.3,
+      0.8,
+      3.2,
+      0.2,
+      1.1,
+      0.9,
+      0.2,
+      -0.1
+    ],
+    "variants_count": 64,
+    "distinct_vectors": 64,
+    "max_abs_prediction_difference": 3.3306690738754696e-15,
+    "grid_points": 2049
+  },
+  "bounded_class_counterexample": {
+    "normalization_sd": 1.15463789016618,
+    "p_truth": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.05,
+      0.0,
+      0.0,
+      0.0,
+      0.8660723924936121,
+      0.0
+    ],
+    "p_candidate": [
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.05,
+      0.0,
+      0.0,
+      17.321447849872243,
+      0.0,
+      0.0
+    ],
+    "errors_rmse_max": {
+      "train": [
+        0.001090310429832769,
+        0.0027962590816701383
+      ],
+      "validation": [
+        0.001117532147860061,
+        0.0028233720293922016
+      ],
+      "test": [
+        0.0010907098481201015,
+        0.002868596441341742
+      ],
+      "outer": [
+        0.012318999937850648,
+        0.023049117238778116
+      ]
+    },
+    "validation_seed_sequence": [
+      202612090401,
+      2,
+      0,
+      991
+    ],
+    "strict_training_and_validation_pass": true,
+    "full_pass": false
+  },
+  "source_archive_sha256": "f72ef505aa9b8288854d931669bcf70d4ec7ba7aacbce1311a50fc9584a9b2d2"
+}

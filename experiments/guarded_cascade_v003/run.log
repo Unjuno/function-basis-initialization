@@ -1,0 +1,30 @@
+{"fitted": 16, "total": 240, "elapsed_seconds": 4.001}
+{"fitted": 32, "total": 240, "elapsed_seconds": 7.403}
+{"fitted": 48, "total": 240, "elapsed_seconds": 11.136}
+{"fitted": 64, "total": 240, "elapsed_seconds": 14.339}
+{"fitted": 80, "total": 240, "elapsed_seconds": 17.602}
+{"fitted": 96, "total": 240, "elapsed_seconds": 21.659}
+{"fitted": 112, "total": 240, "elapsed_seconds": 25.545}
+{"fitted": 128, "total": 240, "elapsed_seconds": 29.979}
+{"fitted": 144, "total": 240, "elapsed_seconds": 33.459}
+{"fitted": 160, "total": 240, "elapsed_seconds": 36.283}
+{"fitted": 176, "total": 240, "elapsed_seconds": 39.467}
+{"fitted": 192, "total": 240, "elapsed_seconds": 43.027}
+{"fitted": 208, "total": 240, "elapsed_seconds": 46.614}
+{"fitted": 224, "total": 240, "elapsed_seconds": 49.831}
+{"fitted": 240, "total": 240, "elapsed_seconds": 52.446}
+{
+  "decision": "PASS",
+  "condition": "clean",
+  "layout": "mixed",
+  "contrast": "strict versus direct",
+  "harm_margin": 0.05,
+  "residual_call_ratio_margin": 0.9,
+  "harm_upper": 0.03769692162358756,
+  "harm_lower": 0.0,
+  "residual_calls": {
+    "ratio": 0.7015752368872986,
+    "p05": 0.6407045659811025,
+    "p95": 0.7645825856333417
+  }
+}

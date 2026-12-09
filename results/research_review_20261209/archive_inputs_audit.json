@@ -1,0 +1,33 @@
+{
+  "cascade_v002_archive": {
+    "listed_files": 30,
+    "hash_mismatches": [],
+    "status": "PASS"
+  },
+  "nested_init_v001_archive": {
+    "listed_files": 46,
+    "hash_mismatches": [],
+    "status": "PASS"
+  },
+  "development_reanalysis": {
+    "same_values": true,
+    "recomputed": {
+      "loose": {
+        "early": 153,
+        "inside": 176,
+        "full": 158,
+        "harm": 7,
+        "cpu_ratio": 0.6975496055824166
+      },
+      "strict": {
+        "early": 140,
+        "inside": 176,
+        "full": 165,
+        "harm": 0,
+        "cpu_ratio": 0.7638739272216836
+      },
+      "source_sha256": "dd71c0a4b0f20e5b029a8e4e83351884826cf966115df40d05d7d994ff7297ce",
+      "scope": "development, retrospective reuse of measured component costs"
+    }
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "archive_hashes": {
+    "checked": 30,
+    "all_match": true
+  },
+  "independent_aggregates": {
+    "clean": {
+      "direct": {
+        "n": 192,
+        "inside": 172,
+        "full": 155,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.037696921623587565,
+        "harm_lower": 0.0,
+        "cpu_ratio": 1.0,
+        "cpu_ratio_p05": 1.0,
+        "cpu_ratio_p95": 1.0,
+        "cpu_mean": 0.3737748270416666,
+        "cpu_quartiles": [
+          0.3450744782499999,
+          0.3694965005000004,
+          0.40082750550000124
+        ],
+        "delta_full_vs_loose": 0.03125,
+        "delta_ci95": [
+          -0.010416666666666666,
+          0.07291666666666667
+        ]
+      },
+      "loose": {
+        "n": 192,
+        "inside": 175,
+        "full": 149,
+        "early": 160,
+        "harm": 11,
+        "gain": 5,
+        "harm_upper": 0.1238685758377589,
+        "harm_lower": 0.020642765743957237,
+        "cpu_ratio": 0.6797888157763553,
+        "cpu_ratio_p05": 0.6330814465582691,
+        "cpu_ratio_p95": 0.7291787481745594,
+        "cpu_mean": 0.25408794704166654,
+        "cpu_quartiles": [
+          0.1622266222499995,
+          0.18484949050000044,
+          0.24869085175000105
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "n": 192,
+        "inside": 175,
+        "full": 154,
+        "early": 150,
+        "harm": 6,
+        "gain": 5,
+        "harm_upper": 0.08824713762240327,
+        "harm_lower": 0.0070003679776584615,
+        "cpu_ratio": 0.7295552451490227,
+        "cpu_ratio_p05": 0.6796292642895628,
+        "cpu_ratio_p95": 0.7829994836877069,
+        "cpu_mean": 0.2726893855729166,
+        "cpu_quartiles": [
+          0.1633731440000008,
+          0.19089282400000018,
+          0.28449127275000263
+        ],
+        "delta_full_vs_loose": 0.026041666666666668,
+        "delta_ci95": [
+          0.005208333333333333,
+          0.052083333333333336
+        ]
+      },
+      "agreement": {
+        "n": 192,
+        "inside": 174,
+        "full": 147,
+        "early": 152,
+        "harm": 11,
+        "gain": 3,
+        "harm_upper": 0.1238685758377589,
+        "harm_lower": 0.020642765743957237,
+        "cpu_ratio": 0.7270843493330585,
+        "cpu_ratio_p05": 0.6745578368448721,
+        "cpu_ratio_p95": 0.781621575214022,
+        "cpu_mean": 0.2717658269166667,
+        "cpu_quartiles": [
+          0.16252820275000035,
+          0.18695635049999826,
+          0.2586237569999996
+        ],
+        "delta_full_vs_loose": -0.010416666666666666,
+        "delta_ci95": [
+          -0.026041666666666668,
+          0.0
+        ]
+      }
+    },
+    "noise": {
+      "direct": {
+        "n": 24,
+        "inside": 20,
+        "full": 7,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 1.0,
+        "cpu_ratio_p05": 1.0,
+        "cpu_ratio_p95": 1.0,
+        "cpu_mean": 0.39912852966666684,
+        "cpu_quartiles": [
+          0.33614361749999944,
+          0.380326117500001,
+          0.4141203827500002
+        ],
+        "delta_full_vs_loose": 0.041666666666666664,
+        "delta_ci95": [
+          0.0,
+          0.125
+        ]
+      },
+      "loose": {
+        "n": 24,
+        "inside": 20,
+        "full": 6,
+        "early": 16,
+        "harm": 1,
+        "gain": 0,
+        "harm_upper": 0.3247223172739977,
+        "harm_lower": 0.0010537966159301082,
+        "cpu_ratio": 0.8360239818077524,
+        "cpu_ratio_p05": 0.6782147558638771,
+        "cpu_ratio_p95": 1.0022788086064174,
+        "cpu_mean": 0.33368102262500043,
+        "cpu_quartiles": [
+          0.17963601499999893,
+          0.21797579100000242,
+          0.49323181399999694
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "n": 24,
+        "inside": 20,
+        "full": 7,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 1.4927859550178684,
+        "cpu_ratio_p05": 1.4445603559941929,
+        "cpu_ratio_p95": 1.541642845699537,
+        "cpu_mean": 0.5958134633333328,
+        "cpu_quartiles": [
+          0.5234311147499984,
+          0.5791314950000004,
+          0.6419729869999982
+        ],
+        "delta_full_vs_loose": 0.041666666666666664,
+        "delta_ci95": [
+          0.0,
+          0.125
+        ]
+      },
+      "agreement": {
+        "n": 24,
+        "inside": 20,
+        "full": 6,
+        "early": 15,
+        "harm": 1,
+        "gain": 0,
+        "harm_upper": 0.3247223172739977,
+        "harm_lower": 0.0010537966159301082,
+        "cpu_ratio": 0.8769338081410638,
+        "cpu_ratio_p05": 0.7049322007651894,
+        "cpu_ratio_p95": 1.0576565764773203,
+        "cpu_mean": 0.3500093014583337,
+        "cpu_quartiles": [
+          0.18002776674999854,
+          0.21831915099999932,
+          0.5370423772500024
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "perturbed": {
+      "direct": {
+        "n": 24,
+        "inside": 19,
+        "full": 0,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 1.0,
+        "cpu_ratio_p05": 1.0,
+        "cpu_ratio_p95": 1.0,
+        "cpu_mean": 0.3626580619999998,
+        "cpu_quartiles": [
+          0.33792501649999984,
+          0.359245621000003,
+          0.3830068355000007
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "loose": {
+        "n": 24,
+        "inside": 19,
+        "full": 0,
+        "early": 14,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 0.9001901777428765,
+        "cpu_ratio_p05": 0.740910846984438,
+        "cpu_ratio_p95": 1.0627031085087948,
+        "cpu_mean": 0.32646122529166693,
+        "cpu_quartiles": [
+          0.16506815600000024,
+          0.20251577799999865,
+          0.5044032639999978
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "n": 24,
+        "inside": 19,
+        "full": 0,
+        "early": 0,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 1.495104009871241,
+        "cpu_ratio_p05": 1.4732471965057037,
+        "cpu_ratio_p95": 1.51834878757103,
+        "cpu_mean": 0.5422115227083327,
+        "cpu_quartiles": [
+          0.5084367622499961,
+          0.534522965999999,
+          0.5680954662499982
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "agreement": {
+        "n": 24,
+        "inside": 19,
+        "full": 0,
+        "early": 12,
+        "harm": 0,
+        "gain": 0,
+        "harm_upper": 0.26464846939705133,
+        "harm_lower": 0.0,
+        "cpu_ratio": 0.9808071644587718,
+        "cpu_ratio_p05": 0.809352486297667,
+        "cpu_ratio_p95": 1.1563505512964836,
+        "cpu_mean": 0.3556976254583333,
+        "cpu_quartiles": [
+          0.16961905875000038,
+          0.35445455550000027,
+          0.5332362504999946
+        ],
+        "delta_full_vs_loose": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "primary": "UNCERTAIN",
+  "maximum_summary_numeric_difference": 1.1102230246251565e-16,
+  "harm_indices": {
+    "clean:direct": [],
+    "clean:loose": [
+      0,
+      29,
+      44,
+      52,
+      82,
+      90,
+      96,
+      105,
+      106,
+      145,
+      155
+    ],
+    "clean:strict": [
+      29,
+      44,
+      82,
+      105,
+      145,
+      155
+    ],
+    "clean:agreement": [
+      0,
+      29,
+      44,
+      52,
+      82,
+      90,
+      96,
+      105,
+      106,
+      145,
+      155
+    ],
+    "noise:direct": [],
+    "noise:loose": [
+      7
+    ],
+    "noise:strict": [],
+    "noise:agreement": [
+      7
+    ],
+    "perturbed:direct": [],
+    "perturbed:loose": [],
+    "perturbed:strict": [],
+    "perturbed:agreement": []
+  },
+  "technical_repetition": {
+    "independent_functions": 240,
+    "same_functions_used_twice": true,
+    "matched_fit_records": 11520,
+    "maximum_initial_or_final_coefficient_difference": 0.0,
+    "matched_gate_records": 720,
+    "ls_call_count_per_execution": 583680,
+    "residual_calls_per_execution": 372503,
+    "jacobian_calls_per_execution": 328043,
+    "scope": "saved coefficients, choices, gates, evaluation counts; CPU times intentionally differ"
+  },
+  "limits": [
+    "No optimization rerun in this audit.",
+    "CPU ratio aggregates stored component times and is not measured end-to-end cascade wall-clock speed.",
+    "Finite grids and a fixed synthetic family do not certify global extrapolation.",
+    "Archive hash agreement confirms integrity relative to its manifest, not an externally timestamped preregistration."
+  ]
+}

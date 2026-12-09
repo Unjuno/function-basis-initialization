@@ -1,0 +1,15 @@
+{
+  "models": 6240,
+  "descriptor_rows": 31680,
+  "approximation_atlas_cells": 520,
+  "layer_atlas_cells": 2640,
+  "primary_improvement": 0.5714125760463336,
+  "primary_ci95": [
+    0.37220346786592684,
+    0.7142281961879655
+  ],
+  "topology_contrasts_verified": 15,
+  "primary_bootstrap_verified": true,
+  "snapshot_hashes_verified": false,
+  "validation_hash_verified": true
+}
