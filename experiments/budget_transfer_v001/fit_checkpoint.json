@@ -1,0 +1,10 @@
+{
+  "source_sha256": "9dd9ce042247149397bb45ac82b8981c3e2792d0017a096e58d57e3ad2ccb240",
+  "files": {
+    "pre_run.json": "3098023dfe67176041fd255b0f8a2612281ea353cc30cf47a6aa957f768d81c0",
+    "development.npz": "05520825617c6e61e2f25e279d882a6d080217e4acb7aab5fc4f1f809a26fcc3",
+    "library_seal.json": "0f418f8bb432b2077979b7c5390d34741ac89d6763d62849012270b0b1e9149e",
+    "confirmation.npz": "1b00e952e1346e148d6c32d64fd3d4d1a1dc2aa99d12e4bf762e9691d1b0dac2"
+  },
+  "note": "32 development + 160 evaluation teachers fitted, validation selections sealed; final evaluation not yet executed. Local source was hashed before fitting; protocol was committed publicly before fitting; this is not external preregistration."
+}
