@@ -1,0 +1,10 @@
+{
+  "pre_run_sha256": "d21e4fbd128b10ad09dad314e9e93420fcacdcf3902300c53fc9c9e10d28612c",
+  "fit_npz_sha256": "e0684f628e2cce49479bb9e1f3c37db1a46be39b11ca9ea58a1f543cf88c6367",
+  "fit_seal_sha256": "e32673b03e40b788aeca6170326f1a920696f408f3648860275a97ad3344bd43",
+  "teachers": 576,
+  "actual_bank_fits": 34560,
+  "logical_policy_fits": 69120,
+  "fit_wall_seconds": 46.51351965399999,
+  "note": "Fit completed, source and all validation choices sealed. Held-out evaluation has not started."
+}

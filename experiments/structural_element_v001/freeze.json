@@ -1,0 +1,25 @@
+{
+  "experiment": "structural-element-v001",
+  "parent": "f5336ef2bb4932f34f98ca47a1e817dbd44a3ca8",
+  "source_sha256": {
+    "study.py": "2ec582ce31aa20b5db2e33109a704c7d201710cb9291a1fa8dc442db7bfb9380",
+    "basis.py": "9dd9ce042247149397bb45ac82b8981c3e2792d0017a096e58d57e3ad2ccb240",
+    "library.npz": "05520825617c6e61e2f25e279d882a6d080217e4acb7aab5fc4f1f809a26fcc3",
+    "protocol.md": "db91c47ea6d902fc8090e6ce45324574f4df8cf7004cf4d07251ddba5d92c2aa",
+    "verify.py": "f9da7f76868724ea8607ac7cf5a5a9c97d4ab9eb1ad2fd428b77a0ca51b09c95"
+  },
+  "n": 512,
+  "ood": 64,
+  "root": 202612101700,
+  "teacher_roots": [
+    202612101701,
+    202612101702,
+    202612101703,
+    202612101704,
+    202612101705
+  ],
+  "primary": "local8 vs BOTH global8 and random8 at 24 online candidate fits, superiority margin >.05; IID equal-probability mixture of four prior synthetic families. Five cold-initialized arms: local8, global8, random8, irrelevant8, uniform20; first four 8 graphs x 3 starts. One common bank of 60 candidate fits per teacher, deterministic policy subsets; no transfer of weights.",
+  "decision": "Two paired contrasts; q discordance, t conditional wins; Clopper-Pearson each of 8 tails .00625 (Bonferroni simultaneous >=95%); bounds extrema of q*(2t-1). PASS if both lower >.05, FAIL if any upper <=.05, else UNCERTAIN.",
+  "success": "local and fixed downstream both validation and held-out interior RMSE <=.01 and max abs <=.05, scalar and canonical JSON ratios <=.5; exterior separate. Prior development fixed and charged separately. No data exclusions. No external trial registration.",
+  "note": "Public hash freeze before scientific confirmation generation; tests on artificial fixture only. Full source and raw data will be provided in reproducibility package."
+}
