@@ -909,7 +909,7 @@ def compare_tree(actual: Any, expected: Any, audit: Audit, label: str) -> None:
         audit.close(actual, expected, label)
 
 
-def verify_source_and_seals(root: Path, source: Path, audit: Audit) -> dict[str, Any]:
+def verify_source_and_seals(root: Path, source: Path, audit: Audit, *, phase: str = "complete") -> dict[str, Any]:
     q = read_json(root / "config.json")
     audit.require(q == read_json(source / "config.json"), "Result/source configuration identity")
     audit.require(q["experiment"] == "blind-block-v001" and q["dtype"] == "float64", "Experiment/dtype")
@@ -925,7 +925,8 @@ def verify_source_and_seals(root: Path, source: Path, audit: Audit) -> dict[str,
     audit.require(pre["source_git"]["dirty"] is False, "Source tree was recorded clean before formal preparation")
     stamps = [pre["created_utc"]]
     seals: dict[str, Any] = {}
-    for name in ("library_seal.json", "teacher_seal.json", "fit_seal.json", "results_seal.json"):
+    seal_names = ("library_seal.json",) if phase == "library" else ("library_seal.json", "teacher_seal.json", "fit_seal.json", "results_seal.json")
+    for name in seal_names:
         seal = read_json(root / name)
         seals[name] = seal
         audit.require(seal["source"] == expected_source, name + ": source identity")
@@ -936,6 +937,14 @@ def verify_source_and_seals(root: Path, source: Path, audit: Audit) -> dict[str,
             audit.require(hashlib.sha256(path.read_bytes()).hexdigest() == expected, name + ": file hash " + relative)
             audit.counts["seal_file_checks"] += 1
         stamps.append(seal["created_utc"])
+    library_required = {"config.json", "pre_run.json", "development_specs.json", "development_teachers.json.gz", "development_observations.json.gz", "development_fits.json.gz", "library.json.gz", "development_costs.json"}
+    audit.require(set(seals["library_seal.json"]["files"]) == library_required, "Library seal coverage")
+    if phase == "library":
+        audit.require(datetime.fromisoformat(stamps[0]) <= datetime.fromisoformat(stamps[1]), "Recorded pre-run/library seal order")
+        audit.require(seals["library_seal.json"]["teachers"] == q["fitting"]["bank_size"] and seals["library_seal.json"]["graph_count"] == 39, "Sealed development-library counts")
+        verify_isolation_source(source, audit)
+        audit.notes.append("Development/library-only audit: no confirmation specifications or held-out evaluation inputs are generated.")
+        return q
     started = read_json(root / "evaluation_started.json")
     summary = read_json(root / "summary.json")
     fit_digest = hashlib.sha256((root / "fit_seal.json").read_bytes()).hexdigest()
@@ -947,10 +956,8 @@ def verify_source_and_seals(root: Path, source: Path, audit: Audit) -> dict[str,
     n_online = sum(q[split]["per_family"] * len(q[split]["families"]) for split in ("confirmation", "out_of_family"))
     audit.require(online_names == {f"confirmation_fits_{i:03d}.json.gz" for i in range(math.ceil(n_online / 10))}, "All online fit batches preserved")
     audit.require(prediction_names == {f"predictions_{i:03d}.npz" for i in range(math.ceil(n_online / 40))}, "All evaluation prediction batches preserved")
-    library_required = {"config.json", "pre_run.json", "development_specs.json", "development_teachers.json.gz", "development_observations.json.gz", "development_fits.json.gz", "library.json.gz", "development_costs.json"}
     teacher_required = {"confirmation_specs.json", "confirmation_teachers.json.gz", "confirmation_observations.json.gz"}
     fit_required = teacher_required | online_names | {"library_seal.json", "teacher_seal.json", "deployments.json.gz", "online_costs.json"}
-    audit.require(set(seals["library_seal.json"]["files"]) == library_required, "Library seal coverage")
     audit.require(set(seals["teacher_seal.json"]["files"]) == teacher_required, "Teacher seal coverage")
     audit.require(set(seals["fit_seal.json"]["files"]) == fit_required, "Candidate/selection/deployment seal coverage")
     evaluation_required = {"evaluation_started.json", "metrics.csv", "teacher_quality.json", "summary.json", "fit_seal.json"} | prediction_names
@@ -1153,6 +1160,38 @@ def load_metrics(path: Path) -> list[dict[str, Any]]:
         return [{key: value if key in textual else int(value) if key in integers else float(value) for key, value in row.items()} for row in csv.DictReader(stream)]
 
 
+def verify_library_phase(directory: str | Path, *, progress: bool = False) -> dict[str, Any]:
+    """Pre-confirmation audit, restricted to the sealed development/library data."""
+    root = Path(directory).resolve()
+    audit = Audit()
+    q = verify_source_and_seals(root, Path(__file__).resolve().parent, audit, phase="library")
+    specs = specifications(q, "development")
+    audit.require(read_json(root / "development_specs.json") == specs, "Exact development specification regeneration")
+    teachers = read_json(root / "development_teachers.json.gz")
+    observations = read_json(root / "development_observations.json.gz")
+    fits = read_json(root / "development_fits.json.gz")
+    audit.require(len(specs) == len(teachers) == len(observations) == len(fits), "Development coverage without exclusions")
+    for index, (spec, teacher, obs, payload) in enumerate(zip(specs, teachers, observations, fits)):
+        verify_teacher(teacher, spec, q, audit)
+        verify_observations(obs, teacher, q, audit)
+        verify_fit_records(payload, obs, q, audit, development=True)
+        verify_development_choices(payload, q, audit)
+        verify_cost(payload["cost"], payload["records"], audit)
+        if progress:
+            print(f"Verified development teacher {index + 1}/{len(specs)}.", file=sys.stderr, flush=True)
+    library = read_json(root / "library.json.gz")
+    verify_library(library, fits, q, audit)
+    assembly = read_json(root / "development_costs.json")
+    audit.require(set(assembly) == {"library_assembly_cpu_seconds", "library_assembly_wall_seconds"}, "Library assembly cost schema")
+    audit.require(all(math.isfinite(v) and v >= 0 for v in assembly.values()), "Library assembly durations")
+    report = audit.report()
+    report["phase"] = "library"
+    report["experiment"] = q["experiment"]
+    report["library_sha256"] = library["sha256"]
+    report["verifier_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    return report
+
+
 def verify_results(directory: str | Path, *, progress: bool = False) -> dict[str, Any]:
     root = Path(directory).resolve()
     source = Path(__file__).resolve().parent
@@ -1274,11 +1313,17 @@ def main() -> None:
     choice = parser.add_mutually_exclusive_group(required=True)
     choice.add_argument("--results", type=Path)
     choice.add_argument("--self-test", action="store_true")
+    parser.add_argument("--phase", choices=("library", "complete"), default="complete", help="Library-only audit may run before confirmation fitting.")
     parser.add_argument("--progress", action="store_true", help="Print verification progress to stderr.")
     parser.add_argument("--output", type=Path, help="Optionally create a NEW receipt; never overwrite a file.")
     args = parser.parse_args()
     try:
-        report = self_test() if args.self_test else verify_results(args.results, progress=args.progress)
+        if args.self_test:
+            report = self_test()
+        elif args.phase == "library":
+            report = verify_library_phase(args.results, progress=args.progress)
+        else:
+            report = verify_results(args.results, progress=args.progress)
         serialized = json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
         if args.output:
             with args.output.open("x", encoding="utf-8") as stream:

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checks": 171755,
+  "max_abs_difference": 3.0753177782116836e-14,
+  "counts": {
+    "affine_solves": 32,
+    "development_graph_choices": 1248,
+    "fit_records": 3680,
+    "library_donor_graphs": 1248,
+    "nonlinear_fits": 3648,
+    "observation_sets": 32,
+    "scrambled_columns": 184,
+    "seal_file_checks": 8,
+    "source_isolation_reviews": 1,
+    "teachers": 32
+  },
+  "notes": [
+    "Development/library-only audit: no confirmation specifications or held-out evaluation inputs are generated."
+  ],
+  "phase": "library",
+  "experiment": "blind-block-v001",
+  "library_sha256": "c81f3bd7f9065164973dcede75baddaaf86b039cf09c02294a40383cc179fad1",
+  "verifier_sha256": "b16d503d2051dede0a4ed455d9d8ce1912c830b52cbe892e33eaa5bbd794bc06"
+}
