@@ -1,0 +1,25 @@
+test_confirmation_validation_isolation_complete_banks_and_cost_counts (test_models.FitterIsolationTests.test_confirmation_validation_isolation_complete_banks_and_cost_counts) ... ok
+test_development_validation_cannot_change_fit_trajectory (test_models.FitterIsolationTests.test_development_validation_cannot_change_fit_trajectory) ... ok
+test_library_keeps_all_donors_preserves_marginals_and_raw_coefficients (test_models.FitterIsolationTests.test_library_keeps_all_donors_preserves_marginals_and_raw_coefficients) ... ok
+test_metadata_and_reused_donor_are_rejected (test_models.FitterIsolationTests.test_metadata_and_reused_donor_are_rejected) ... ok
+test_analytic_jacobians_and_output_basis_all_graphs (test_models.ModelTests.test_analytic_jacobians_and_output_basis_all_graphs) ... ok
+test_calibration_is_one_ls_copy_then_clip (test_models.ModelTests.test_calibration_is_one_ls_copy_then_clip) ... ok
+test_frozen_candidate_order_and_slots (test_models.ModelTests.test_frozen_candidate_order_and_slots) ... ok
+test_normalization_folding_and_minimal_frozen_head_deployment (test_models.ModelTests.test_normalization_folding_and_minimal_frozen_head_deployment) ... ok
+test_selection_feasibility_size_risk_and_stable_ties (test_models.ModelTests.test_selection_feasibility_size_risk_and_stable_ties) ... ok
+test_primary_extreme_outcomes_and_uncertain_boundary (test_pipeline.PipelineChecks.test_primary_extreme_outcomes_and_uncertain_boundary) ... ok
+test_restricted_configuration_has_no_teacher_information (test_pipeline.PipelineChecks.test_restricted_configuration_has_no_teacher_information) ... ok
+test_small_fixture_through_library_fit_and_standalone_deployment (test_pipeline.PipelineChecks.test_small_fixture_through_library_fit_and_standalone_deployment) ... ok
+test_budget_stop_is_returned_without_retry_or_filter (test_teachers.TeacherTests.test_budget_stop_is_returned_without_retry_or_filter) ... ok
+test_fixed_head_error_bounds_and_constant_ablation_broadcast (test_teachers.TeacherTests.test_fixed_head_error_bounds_and_constant_ablation_broadcast) ... ok
+test_full_network_analytic_jacobian (test_teachers.TeacherTests.test_full_network_analytic_jacobian) ... ok
+test_held_out_fixture_grids_are_deterministic_disjoint_and_stratified (test_teachers.TeacherTests.test_held_out_fixture_grids_are_deterministic_disjoint_and_stratified) ... ok
+test_observation_boundary_exact_keys_no_test_generation (test_teachers.TeacherTests.test_observation_boundary_exact_keys_no_test_generation) ... ok
+test_opaque_id_and_fit_seed_streams_independent_of_teacher (test_teachers.TeacherTests.test_opaque_id_and_fit_seed_streams_independent_of_teacher) ... ok
+test_specifications_reproduce_and_all_roots_are_fixture_only (test_teachers.TeacherTests.test_specifications_reproduce_and_all_roots_are_fixture_only) ... ok
+test_teacher_fit_is_full_head_and_preserves_all_coefficients (test_teachers.TeacherTests.test_teacher_fit_is_full_head_and_preserves_all_coefficients) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 6.102s
+
+OK

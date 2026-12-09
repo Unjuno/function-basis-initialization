@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "checks": 11331196,
+  "max_abs_difference": 1.8189894035458565e-12,
+  "counts": {
+    "affine_solves": 512,
+    "bank_candidates": 584160,
+    "development_graph_choices": 1248,
+    "evaluation_rows": 1280,
+    "evaluation_teachers": 160,
+    "exact_binomial_strata": 4,
+    "fit_records": 40640,
+    "initialization_banks": 18720,
+    "library_donor_graphs": 1248,
+    "nonlinear_bank_candidates": 583680,
+    "nonlinear_fits": 40128,
+    "observation_sets": 192,
+    "online_selections": 960,
+    "paired_bootstrap_contrasts": 4,
+    "roundoff_equivalent_bank_rankings": 42,
+    "scrambled_columns": 184,
+    "seal_file_checks": 74,
+    "source_isolation_reviews": 1,
+    "standalone_deployments": 1280,
+    "teachers": 192
+  },
+  "notes": [
+    "Source/selection hashes and recorded timestamp order were verified; these are internal records, not external preregistration attestation.",
+    "Stored coefficients, bank selection, predictions and summaries are recomputed. Optimizer training and measured CPU clocks are not replayed.",
+    "Parallel matrix multiplication and independent summation may reorder roundoff-level ties; exact saved-score choices and tolerance-bounded independent rankings are both checked."
+  ],
+  "experiment": "blind-block-v001",
+  "primary": {
+    "groups": [
+      {
+        "family": "gated",
+        "successes": 28,
+        "n": 32,
+        "rate": 0.875,
+        "lower": 0.6857930488422987,
+        "upper": 0.9715333480951485
+      },
+      {
+        "family": "windowed",
+        "successes": 26,
+        "n": 32,
+        "rate": 0.8125,
+        "lower": 0.6106068761186391,
+        "upper": 0.9382516689563611
+      },
+      {
+        "family": "phase",
+        "successes": 17,
+        "n": 32,
+        "rate": 0.53125,
+        "lower": 0.3248238455626891,
+        "upper": 0.730209690876312
+      },
+      {
+        "family": "softplus",
+        "successes": 32,
+        "n": 32,
+        "rate": 1.0,
+        "lower": 0.8720240001592048,
+        "upper": 1.0
+      }
+    ],
+    "alpha_each": 0.0125,
+    "rate": 0.8046875,
+    "lower": 0.6233119426707079,
+    "upper": 0.9099986769819555,
+    "verdict": "PASS"
+  },
+  "verifier_sha256": "efb71cb4e2391141dd5882b9c94c2260ff10a1548f1d756dd873a78560900e48"
+}

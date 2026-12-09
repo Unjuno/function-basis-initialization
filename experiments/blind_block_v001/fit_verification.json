@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": 11125525,
+  "max_abs_difference": 1.8189894035458565e-12,
+  "counts": {
+    "affine_solves": 512,
+    "bank_candidates": 584160,
+    "development_graph_choices": 1248,
+    "fit_records": 40640,
+    "initialization_banks": 18720,
+    "library_donor_graphs": 1248,
+    "nonlinear_bank_candidates": 583680,
+    "nonlinear_fits": 40128,
+    "observation_sets": 192,
+    "online_selections": 960,
+    "roundoff_equivalent_bank_rankings": 42,
+    "scrambled_columns": 184,
+    "seal_file_checks": 34,
+    "source_isolation_reviews": 1,
+    "standalone_deployments": 1280,
+    "teachers": 192
+  },
+  "notes": [
+    "Fit-only audit: all saved training/validation candidates and deployments checked; held-out evaluation inputs are not generated."
+  ],
+  "phase": "fit",
+  "experiment": "blind-block-v001",
+  "fit_seal_sha256": "25e3e20cd48caba7c844a3a901eb40e5100b5be952719a7bcf09da719d432734",
+  "verifier_sha256": "efb71cb4e2391141dd5882b9c94c2260ff10a1548f1d756dd873a78560900e48"
+}

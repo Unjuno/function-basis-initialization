@@ -6,7 +6,28 @@ The research question is whether observations of a new function can predict a us
 
 「パラメータ元素」は研究上の仮称です。有限個の普遍的な元素の存在を前提にせず、再利用できる**関数近似レシピと局所パラメータ構造**を、適用条件・失敗条件とともに記録します。ネットワーク構造は実験条件として管理します。
 
-## 2026-12-09：新規実験と第三者検証用の研究一式
+## 2026-12-09：学習済みブロックの圧縮を検証 — blind-block-v001
+
+**確認128教師の103件で、局所と固定下流の機能を有限評価点で保存し、小型モデルへ置換できた。成功例の格納係数は57から中央値15（範囲12–21）へ減少した。** 一次基準である4群等平均の成功率の保守的片側95%下限は62.33%で、固定境界50%を超えた。
+
+ただしランダム初期値も102/128成功。donor初期値との差は+0.78ポイント、探索的95%区間−5.47〜+7.03ポイントで、**再利用重みの優越は未確証**。内部固定では30/128、未学習群では9/32、域外では全160教師・全方式で0件成功。事前指定スカラーポート・合成教師・有限点の結果に限定し、元素認定は0を維持する。
+
+実際に学習した192教師、学生40,640適合記録、584,160初期候補、960選択、対照込み1,280評価行を全保存。科学コード、donorライブラリ、選択モデルと全候補ハッシュを段階的に公開してから最終評価を行った。独立実装の完全照合はPASS。
+
+- [新実験の報告・失敗と費用](experiments/blind_block_v001/report_ja.md) / [English summary](experiments/blind_block_v001/summary_en.md)
+- [第三者検証と最適化からの再実行](experiments/blind_block_v001/reproduce.md)
+- [全生データ](experiments/blind_block_v001/results/) / [独立検算結果](experiments/blind_block_v001/verification.json)
+- [固定プロトコル](experiments/blind_block_v001/protocol.md) / [公開固定順序](experiments/blind_block_v001/publication_sequence.json)
+- [完全導出・変数表・誤差伝播](experiments/blind_block_v001/theory.md) / [図と入力ハッシュ](experiments/blind_block_v001/figures_reviewed/)
+
+```bash
+python -m pip install -r requirements-verification.txt
+python tools/verify_research_release.py --out /tmp/fbi-verification-new
+```
+
+新実験は全入力を含む。旧実験の一部にある原本欠損は統合検証で明示する。保存結果の再計算と最適化の再実行を区別し、推論速度の優越は主張しない。
+
+## 2026-12-09：先行する新規240関数と第三者検証用の研究一式
 
 **新規240関数を実行し、旧11比較を再集計した。元素認定は0のまま。** 観測配置を変えた `guarded-cascade-v003` では、無雑音192関数で混合検証の切替166/192合格、直接165/192、害0件。害上限3.77%と残差評価回数比上限0.765の一次基準を満たした。残差評価回数は29.84%減った一方、初期化LSと適合数は32.29%増えた。CPU10%削減の確証には達しておらず、雑音・高周波摂動では全fallbackで費用が増える。外側16点の正解を観測した校正実験であり、未知領域の外挿保証ではない。
 

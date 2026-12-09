@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "source_freeze_commit": "95f9d2c98b50de8d3301bb79596e76f558b1032f",
+  "source_public_url": "https://github.com/Unjuno/function-basis-initialization/tree/95f9d2c98b50de8d3301bb79596e76f558b1032f",
+  "library_seal_sha256": "dcb454104657f32f7f98c2b05657e440a2ac4701912b9d057e122cbb7f89c26c",
+  "sequence": "Public source freeze; development and independently verified public library; all 160 confirmation teachers/candidates/choices sealed and hashes published; held-out inputs generated; independent complete verification; complete raw-data release.",
+  "note": "Public Git commits document fixed materials and their publication sequence; no external trial-registration service is claimed.",
+  "library_freeze_commit": "a2e66e90b12b31b89c78e13bb9c5e93a3f8d9ecf",
+  "fit_seal_sha256": "25e3e20cd48caba7c844a3a901eb40e5100b5be952719a7bcf09da719d432734",
+  "fit_freeze_commit": "c4ba15de05d65f429735c5f210d5c1abd583e27d",
+  "fit_public_url": "https://github.com/Unjuno/function-basis-initialization/tree/c4ba15de05d65f429735c5f210d5c1abd583e27d",
+  "results_seal_sha256": "90946ccdaf5d10a2dcdb25e5b6a32f469b01d9beda93683283fe2872dacb0c82",
+  "complete_verifier_sha256": "efb71cb4e2391141dd5882b9c94c2260ff10a1548f1d756dd873a78560900e48"
+}
