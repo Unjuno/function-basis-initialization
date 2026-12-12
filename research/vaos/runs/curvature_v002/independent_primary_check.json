@@ -1,0 +1,9 @@
+{
+  "rows": 1344,
+  "seed_blocks": 24,
+  "successes": {
+    "adaptive": 0,
+    "sketch_adaptive": 0
+  },
+  "one_sided_upper_zero_successes": 0.14247359772252566
+}

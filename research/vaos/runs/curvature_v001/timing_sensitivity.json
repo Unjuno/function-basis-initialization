@@ -1,0 +1,53 @@
+{
+  "status": "posthoc descriptive sensitivity; no parameter selection changes; same observations, no new statistical n",
+  "repetitions": {
+    "diag_gn": {
+      "0": {
+        "successes": 0,
+        "median_time_ratio": 1.4562013707395716,
+        "median_error_ratio": 1.174342810085934
+      },
+      "1": {
+        "successes": 0,
+        "median_time_ratio": 1.3969633645952442,
+        "median_error_ratio": 1.147671916538369
+      }
+    },
+    "full_gn": {
+      "0": {
+        "successes": 22,
+        "median_time_ratio": 0.4519936759848001,
+        "median_error_ratio": 0.17298322925903947
+      },
+      "1": {
+        "successes": 21,
+        "median_time_ratio": 0.3997889905915169,
+        "median_error_ratio": 0.16764405322502307
+      }
+    },
+    "cached_gn": {
+      "0": {
+        "successes": 15,
+        "median_time_ratio": 0.6600063249420117,
+        "median_error_ratio": 0.36040166486913516
+      },
+      "1": {
+        "successes": 18,
+        "median_time_ratio": 0.6326227358296959,
+        "median_error_ratio": 0.3592794159029228
+      }
+    },
+    "cached_gn_momentum": {
+      "0": {
+        "successes": 20,
+        "median_time_ratio": 0.5895504003952852,
+        "median_error_ratio": 0.1653588331201316
+      },
+      "1": {
+        "successes": 17,
+        "median_time_ratio": 0.5549236374090089,
+        "median_error_ratio": 0.16844803822636192
+      }
+    }
+  }
+}

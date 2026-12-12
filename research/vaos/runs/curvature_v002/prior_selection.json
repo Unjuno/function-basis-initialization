@@ -1,0 +1,882 @@
+{
+  "selected": {
+    "smooth2": {
+      "gd": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.0371043439999994,
+        "median_final_validation_mse": 0.07095409794120444,
+        "grid_scores": [
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.25442202062088215
+          },
+          {
+            "config": 0.03,
+            "time": 0.14109861349970743,
+            "validation": 0.09641013451524252
+          },
+          {
+            "config": 0.1,
+            "time": 0.0371043439999994,
+            "validation": 0.07095409794120444
+          },
+          {
+            "config": 0.3,
+            "time": 0.15,
+            "validation": 0.286585296392029
+          }
+        ]
+      },
+      "momentum": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.005181556500247098,
+        "median_final_validation_mse": 0.0030423433987101364,
+        "grid_scores": [
+          {
+            "config": 0.003,
+            "time": 0.12532521699995414,
+            "validation": 0.09176610613937586
+          },
+          {
+            "config": 0.01,
+            "time": 0.03850458350007102,
+            "validation": 0.056145582478979134
+          },
+          {
+            "config": 0.03,
+            "time": 0.014980878999267588,
+            "validation": 0.006912595639511395
+          },
+          {
+            "config": 0.1,
+            "time": 0.005181556500247098,
+            "validation": 0.0030423433987101364
+          }
+        ]
+      },
+      "adam": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.010522417000174755,
+        "median_final_validation_mse": 0.002775226144135963,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.1444222385000103,
+            "validation": 0.09250298965353401
+          },
+          {
+            "config": 0.003,
+            "time": 0.05591715249920526,
+            "validation": 0.017421445627007436
+          },
+          {
+            "config": 0.01,
+            "time": 0.023174013500465662,
+            "validation": 0.004307888110738547
+          },
+          {
+            "config": 0.03,
+            "time": 0.010522417000174755,
+            "validation": 0.002775226144135963
+          }
+        ]
+      },
+      "gd_armijo": {
+        "configuration": 0.3,
+        "median_capped_hit_seconds": 0.034791408000273805,
+        "median_final_validation_mse": 0.06399853959811118,
+        "grid_scores": [
+          {
+            "config": 0.1,
+            "time": 0.047840318999988085,
+            "validation": 0.06482775300984965
+          },
+          {
+            "config": 0.3,
+            "time": 0.034791408000273805,
+            "validation": 0.06399853959811118
+          },
+          {
+            "config": 1.0,
+            "time": 0.03800032100025419,
+            "validation": 0.06610167991347762
+          },
+          {
+            "config": 3.0,
+            "time": 0.06905325499974424,
+            "validation": 0.07303143725652093
+          }
+        ]
+      },
+      "diag_gn": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.022353624499373836,
+        "median_final_validation_mse": 0.026621538239351587,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.046213391000492265,
+            "validation": 0.053481935636718436
+          },
+          {
+            "config": 0.01,
+            "time": 0.022353624499373836,
+            "validation": 0.026621538239351587
+          },
+          {
+            "config": 0.1,
+            "time": 0.023306461999709427,
+            "validation": 0.032491022513313136
+          },
+          {
+            "config": 1.0,
+            "time": 0.029554443000051833,
+            "validation": 0.05936581671420788
+          }
+        ]
+      },
+      "full_gn": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.0018743734990493977,
+        "median_final_validation_mse": 0.0038734680253750217,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.002825585000209685,
+            "validation": 0.0030657110459498095
+          },
+          {
+            "config": 0.01,
+            "time": 0.0023301420005736873,
+            "validation": 0.005112426237131738
+          },
+          {
+            "config": 0.1,
+            "time": 0.0018743734990493977,
+            "validation": 0.0038734680253750217
+          },
+          {
+            "config": 1.0,
+            "time": 0.005307244000505307,
+            "validation": 0.006540067073824516
+          }
+        ]
+      },
+      "cached_gn": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.004298040499634226,
+        "median_final_validation_mse": 0.004892291979645261,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.008375058499041188,
+            "validation": 0.003179586082555403
+          },
+          {
+            "config": 0.01,
+            "time": 0.007839603998945677,
+            "validation": 0.0035912288098065978
+          },
+          {
+            "config": 0.1,
+            "time": 0.004444246499588189,
+            "validation": 0.0032411039976656623
+          },
+          {
+            "config": 1.0,
+            "time": 0.004298040499634226,
+            "validation": 0.004892291979645261
+          }
+        ]
+      },
+      "cached_gn_momentum": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.004070912001225224,
+        "median_final_validation_mse": 0.0029108123429058192,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.0070543390002058,
+            "validation": 0.0042960239679571376
+          },
+          {
+            "config": 0.01,
+            "time": 0.009343763000288163,
+            "validation": 0.003232806808630599
+          },
+          {
+            "config": 0.1,
+            "time": 0.005411150000327325,
+            "validation": 0.0026398495658970776
+          },
+          {
+            "config": 1.0,
+            "time": 0.004070912001225224,
+            "validation": 0.0029108123429058192
+          }
+        ]
+      }
+    },
+    "hinge2": {
+      "gd": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.0006373124997480772,
+        "median_final_validation_mse": 0.0004919352826457729,
+        "grid_scores": [
+          {
+            "config": 0.01,
+            "time": 0.00486330750027264,
+            "validation": 0.00878496434452613
+          },
+          {
+            "config": 0.03,
+            "time": 0.0016568985001867986,
+            "validation": 0.0025500919482661527
+          },
+          {
+            "config": 0.1,
+            "time": 0.0006373124997480772,
+            "validation": 0.0004919352826457729
+          },
+          {
+            "config": 0.3,
+            "time": 0.0022443975003625383,
+            "validation": 0.0007435019259059963
+          }
+        ]
+      },
+      "momentum": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.0009201689999827067,
+        "median_final_validation_mse": 0.00012658205042452418,
+        "grid_scores": [
+          {
+            "config": 0.003,
+            "time": 0.0023593614996570977,
+            "validation": 0.0027633822420795695
+          },
+          {
+            "config": 0.01,
+            "time": 0.0013788309997835313,
+            "validation": 0.0004521429263046106
+          },
+          {
+            "config": 0.03,
+            "time": 0.0009201689999827067,
+            "validation": 0.00012658205042452418
+          },
+          {
+            "config": 0.1,
+            "time": 0.0013000674998693285,
+            "validation": 2.913664276108318e-05
+          }
+        ]
+      },
+      "adam": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.0013427969997792388,
+        "median_final_validation_mse": 7.876940842940325e-06,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.018214615500255604,
+            "validation": 0.0055395597274896236
+          },
+          {
+            "config": 0.003,
+            "time": 0.006698426000184554,
+            "validation": 0.0005361233500706293
+          },
+          {
+            "config": 0.01,
+            "time": 0.0023546849997728714,
+            "validation": 5.841951908906618e-05
+          },
+          {
+            "config": 0.03,
+            "time": 0.0013427969997792388,
+            "validation": 7.876940842940325e-06
+          }
+        ]
+      },
+      "gd_armijo": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.0006244055011848104,
+        "median_final_validation_mse": 0.0007332598019617823,
+        "grid_scores": [
+          {
+            "config": 0.1,
+            "time": 0.0006244055011848104,
+            "validation": 0.0007332598019617823
+          },
+          {
+            "config": 0.3,
+            "time": 0.0008456255009150482,
+            "validation": 0.0003844394220333938
+          },
+          {
+            "config": 1.0,
+            "time": 0.0007067249998726766,
+            "validation": 0.0005955488535143262
+          },
+          {
+            "config": 3.0,
+            "time": 0.001184790000479552,
+            "validation": 0.0005373819215369902
+          }
+        ]
+      },
+      "diag_gn": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.0007800099992891774,
+        "median_final_validation_mse": 0.00016421314157854738,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.001296144000662025,
+            "validation": 0.00037159696687795164
+          },
+          {
+            "config": 0.01,
+            "time": 0.0009990270000344026,
+            "validation": 0.00021277430341133725
+          },
+          {
+            "config": 0.1,
+            "time": 0.0007800099992891774,
+            "validation": 0.00016421314157854738
+          },
+          {
+            "config": 1.0,
+            "time": 0.0010060639997391263,
+            "validation": 0.00012603281479408104
+          }
+        ]
+      },
+      "full_gn": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.0007193974988695118,
+        "median_final_validation_mse": 2.4310355506250985e-07,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.0010297434992025956,
+            "validation": 8.710846437689907e-09
+          },
+          {
+            "config": 0.01,
+            "time": 0.0007193974988695118,
+            "validation": 2.4310355506250985e-07
+          },
+          {
+            "config": 0.1,
+            "time": 0.0011118299998997827,
+            "validation": 2.5902113093471294e-06
+          },
+          {
+            "config": 1.0,
+            "time": 0.0007208530005300418,
+            "validation": 3.740671093382411e-05
+          }
+        ]
+      },
+      "cached_gn": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.0005641154994009412,
+        "median_final_validation_mse": 2.3929156122168152e-05,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.0016881749997992301,
+            "validation": 1.6187646617743655e-08
+          },
+          {
+            "config": 0.01,
+            "time": 0.0010252120000586729,
+            "validation": 3.014286703182672e-06
+          },
+          {
+            "config": 0.1,
+            "time": 0.0009143614997810801,
+            "validation": 1.301533195611446e-06
+          },
+          {
+            "config": 1.0,
+            "time": 0.0005641154994009412,
+            "validation": 2.3929156122168152e-05
+          }
+        ]
+      },
+      "cached_gn_momentum": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.0005512060006367392,
+        "median_final_validation_mse": 1.3160768955674495e-06,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.0008118804998957785,
+            "validation": 9.874707821779585e-09
+          },
+          {
+            "config": 0.01,
+            "time": 0.0012084630006938823,
+            "validation": 1.449850369851881e-07
+          },
+          {
+            "config": 0.1,
+            "time": 0.000737241000024369,
+            "validation": 8.059902740984183e-07
+          },
+          {
+            "config": 1.0,
+            "time": 0.0005512060006367392,
+            "validation": 1.3160768955674495e-06
+          }
+        ]
+      }
+    },
+    "interaction8": {
+      "gd": {
+        "configuration": 0.3,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.1976432726994653,
+        "grid_scores": [
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.6990249646139959
+          },
+          {
+            "config": 0.03,
+            "time": 0.15,
+            "validation": 0.6211696556948494
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.3749274836871648
+          },
+          {
+            "config": 0.3,
+            "time": 0.15,
+            "validation": 0.1976432726994653
+          }
+        ]
+      },
+      "momentum": {
+        "configuration": 0.1,
+        "median_capped_hit_seconds": 0.08217602199983957,
+        "median_final_validation_mse": 0.09976783513867468,
+        "grid_scores": [
+          {
+            "config": 0.003,
+            "time": 0.15,
+            "validation": 0.6198771599056838
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.24021667151965997
+          },
+          {
+            "config": 0.03,
+            "time": 0.14831009149947932,
+            "validation": 0.113959997792242
+          },
+          {
+            "config": 0.1,
+            "time": 0.08217602199983957,
+            "validation": 0.09976783513867468
+          }
+        ]
+      },
+      "adam": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.1095814740003334,
+        "median_final_validation_mse": 0.15765979545020842,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.43496544404282045
+          },
+          {
+            "config": 0.003,
+            "time": 0.15,
+            "validation": 0.2301475940215656
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.2016749051765012
+          },
+          {
+            "config": 0.03,
+            "time": 0.1095814740003334,
+            "validation": 0.15765979545020842
+          }
+        ]
+      },
+      "gd_armijo": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.258444612846553,
+        "grid_scores": [
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.3521637557726625
+          },
+          {
+            "config": 0.3,
+            "time": 0.15,
+            "validation": 0.38054063215921835
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.258444612846553
+          },
+          {
+            "config": 3.0,
+            "time": 0.15,
+            "validation": 0.521223238106992
+          }
+        ]
+      },
+      "diag_gn": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.12164654850057559,
+        "median_final_validation_mse": 0.28454170610705426,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.11895421442837015
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.2371286218409946
+          },
+          {
+            "config": 0.1,
+            "time": 0.12526441700010765,
+            "validation": 0.22134999484927737
+          },
+          {
+            "config": 1.0,
+            "time": 0.12164654850057559,
+            "validation": 0.28454170610705426
+          }
+        ]
+      },
+      "full_gn": {
+        "configuration": 0.001,
+        "median_capped_hit_seconds": 0.012852898499659204,
+        "median_final_validation_mse": 0.06586112956953238,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.012852898499659204,
+            "validation": 0.06586112956953238
+          },
+          {
+            "config": 0.01,
+            "time": 0.07992993799980468,
+            "validation": 0.25645972838542375
+          },
+          {
+            "config": 0.1,
+            "time": 0.08623063849991013,
+            "validation": 0.21567955211338388
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.20243440400209756
+          }
+        ]
+      },
+      "cached_gn": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.016302897500281688,
+        "median_final_validation_mse": 0.06668222134725063,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.03849597450061992,
+            "validation": 0.09355755105117294
+          },
+          {
+            "config": 0.01,
+            "time": 0.016302897500281688,
+            "validation": 0.06668222134725063
+          },
+          {
+            "config": 0.1,
+            "time": 0.088830674500241,
+            "validation": 0.13155380882717332
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.10911747316672121
+          }
+        ]
+      },
+      "cached_gn_momentum": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.024690104000001156,
+        "median_final_validation_mse": 0.07940213688441836,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.02539764799985278,
+            "validation": 0.08451967329264651
+          },
+          {
+            "config": 0.01,
+            "time": 0.024690104000001156,
+            "validation": 0.07940213688441836
+          },
+          {
+            "config": 0.1,
+            "time": 0.08225975400018797,
+            "validation": 0.09680349359262098
+          },
+          {
+            "config": 1.0,
+            "time": 0.08795757349998894,
+            "validation": 0.1393342141626682
+          }
+        ]
+      }
+    },
+    "oscillation2": {
+      "gd": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.8952780333675061,
+        "grid_scores": [
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.9793549946769322
+          },
+          {
+            "config": 0.03,
+            "time": 0.15,
+            "validation": 0.8952780333675061
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.9198402700643546
+          },
+          {
+            "config": 0.3,
+            "time": 0.15,
+            "validation": 0.9966478421539906
+          }
+        ]
+      },
+      "momentum": {
+        "configuration": 0.03,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.7746464005999455,
+        "grid_scores": [
+          {
+            "config": 0.003,
+            "time": 0.15,
+            "validation": 0.8811027248258207
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.8121075971584768
+          },
+          {
+            "config": 0.03,
+            "time": 0.15,
+            "validation": 0.7746464005999455
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.7807061662623616
+          }
+        ]
+      },
+      "adam": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.7074143966938067,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.8703244129781326
+          },
+          {
+            "config": 0.003,
+            "time": 0.15,
+            "validation": 0.8423178822227078
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.7074143966938067
+          },
+          {
+            "config": 0.03,
+            "time": 0.15,
+            "validation": 0.7366460802557814
+          }
+        ]
+      },
+      "gd_armijo": {
+        "configuration": 1.0,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.8227865674124386,
+        "grid_scores": [
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.8230458881746948
+          },
+          {
+            "config": 0.3,
+            "time": 0.15,
+            "validation": 0.8292808805586331
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.8227865674124386
+          },
+          {
+            "config": 3.0,
+            "time": 0.15,
+            "validation": 0.836925683927736
+          }
+        ]
+      },
+      "diag_gn": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.8447467233781789,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.8554069761289858
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.8447467233781789
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.8774840108943596
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.8466910426213919
+          }
+        ]
+      },
+      "full_gn": {
+        "configuration": 0.001,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.5503982448023381,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.5503982448023381
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.5633837981822468
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.6094768699999884
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.7405097671366913
+          }
+        ]
+      },
+      "cached_gn": {
+        "configuration": 0.001,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.5488383445967349,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.5488383445967349
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.5532557172658108
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.6012049295960284
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.7751226424084625
+          }
+        ]
+      },
+      "cached_gn_momentum": {
+        "configuration": 0.01,
+        "median_capped_hit_seconds": 0.15,
+        "median_final_validation_mse": 0.5340432927445061,
+        "grid_scores": [
+          {
+            "config": 0.001,
+            "time": 0.15,
+            "validation": 0.6224585333932482
+          },
+          {
+            "config": 0.01,
+            "time": 0.15,
+            "validation": 0.5340432927445061
+          },
+          {
+            "config": 0.1,
+            "time": 0.15,
+            "validation": 0.5879340926183766
+          },
+          {
+            "config": 1.0,
+            "time": 0.15,
+            "validation": 0.6593941178043721
+          }
+        ]
+      }
+    }
+  },
+  "best_control": {
+    "smooth2": "momentum",
+    "hinge2": "gd_armijo",
+    "interaction8": "momentum",
+    "oscillation2": "adam"
+  }
+}

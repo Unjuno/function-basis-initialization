@@ -1,0 +1,19 @@
+{
+  "mse_checks": 10752,
+  "rank_chart_checks": 10752,
+  "max_mse_abs_diff": 2.2737367544323206e-13,
+  "max_mse_rel_diff": 2.4056910360799654e-14,
+  "max_compact_matrix_abs_diff": 5.551115123125783e-16,
+  "max_penalty20_pareto20_prediction_diff": 1.2185807918285718e-12,
+  "dense_amplification_independent": {
+    "fixed": 12.453640151593376,
+    "metric": 22.352079898563083,
+    "cut20": 0.994353822251453,
+    "penalty20": 19.97679190587718,
+    "pareto5": 4.999998688898299,
+    "pareto20": 19.976791905877036,
+    "pareto50": 22.352079898563083
+  },
+  "pass": true,
+  "seconds": 10.990777965999996
+}

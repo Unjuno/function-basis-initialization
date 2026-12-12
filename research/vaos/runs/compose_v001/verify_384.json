@@ -1,0 +1,10 @@
+{
+  "lo": 384,
+  "hi": 512,
+  "mse_checks": 24576,
+  "rank_checks": 24576,
+  "rank_fail": 0,
+  "max_abs_mse_diff": 8.526512829121202e-14,
+  "max_rel_mse_diff": 2.407183832366351e-14,
+  "wall_seconds": 7.0449392909999915
+}

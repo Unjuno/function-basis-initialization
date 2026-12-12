@@ -1,0 +1,7 @@
+CPU: AMD EPYC 9V74; observed 2596.146 MHz (not locked)
+Python: 3.13.5
+NumPy: 2.3.5
+SciPy: 1.17.0
+BLAS thread env: 1
+Success path: sequential, one process, 16-task shards
+Prior generator seed overlap: none

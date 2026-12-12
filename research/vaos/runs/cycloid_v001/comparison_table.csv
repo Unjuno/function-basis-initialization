@@ -1,0 +1,14 @@
+method,role,paired_final_test_MSE_ratio_median,validation_target_hits_of_64,CPU_training_time_ratio_median,success_seed_blocks_of_16,adjusted_one_sided_success_probability_lower,adjusted_one_sided_success_probability_upper,screening_verdict
+relu,control,1.0,30,1.0,,,,NOT_APPLICABLE
+leaky_relu,control,1.023162333133881,30,1.2391190149340612,,,,NOT_APPLICABLE
+softplus,control,1.2286418380853157,26,3.3724537399660397,,,,NOT_APPLICABLE
+quadratic_smooth,control,1.1357707681777822,27,1.4563014222101227,,,,NOT_APPLICABLE
+hermite_matched,control,1.1421549939906384,27,2.649537650639688,,,,NOT_APPLICABLE
+cycloid_arc,cycloid_candidate,1.340506431560295,27,13.182655201018799,0,0.0,0.2718137047489127,FAIL
+cycloid_ease,cycloid_candidate,1.4080572187190743,24,4.72221566652226,0,0.0,0.2718137047489127,FAIL
+momentum,positive_control,0.3248189632387966,37,1.0636044122007617,14,0.5473511630182814,0.9925274336188575,PASS
+loss_cycloid_half,cycloid_candidate,1.0574306283979693,21,1.0650026300643742,0,0.0,0.2718137047489127,FAIL
+loss_cycloid_exact,cycloid_candidate,2.9811099056947095,13,1.0429157866139882,0,0.0,0.2718137047489127,FAIL
+coordinate_cycloid_half,cycloid_candidate,1.152567548322748,22,1.3367156544216745,0,0.0,0.2718137047489127,FAIL
+lr_cosine,cycloid_candidate,1.0001863815859262,29,1.005261982032544,0,0.0,0.2718137047489127,FAIL
+lr_cycloid_x,cycloid_candidate,2.315895684773035,16,1.001866576477939,0,0.0,0.2718137047489127,FAIL

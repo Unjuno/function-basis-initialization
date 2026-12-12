@@ -1,0 +1,29 @@
+{
+  "toy": {
+    "passed": true,
+    "confirmation_rows": 840,
+    "development_rows": 560,
+    "unique_confirmation_runs": 840,
+    "final_model_loss_checks": 840,
+    "max_final_loss_scaled_difference": 0.0,
+    "max_initial_loss_abs_difference": 0.0,
+    "max_trajectory_loss_scaled_difference": 0.0,
+    "selection_errors": [],
+    "summary_errors": [],
+    "protocol_hash_matches": true,
+    "scope": "CSV/NPZ numerical and aggregation consistency, not external replication."
+  },
+  "network": {
+    "passed": true,
+    "confirmation_rows": 832,
+    "development_rows": 832,
+    "learning_curve_rows": 50752,
+    "unique_confirmation_runs": 832,
+    "selection_errors": [],
+    "summary_errors": [],
+    "hit_step_errors": [],
+    "saved_model_checks": 832,
+    "max_saved_model_test_mse_scaled_difference": 0.0,
+    "scope": "CSV/NPZ numerical and aggregation consistency, not external replication."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "status": "posthoc descriptive timing-repeat sensitivity; no retuning, no new fits, primary test unchanged",
+  "n_independent_seed_blocks": 24,
+  "candidates": {
+    "diag_gn": {
+      "primary_successes": 0,
+      "per_repeat": [
+        {
+          "repeat": 0,
+          "successes": 0,
+          "success_seeds": [],
+          "label_disagreements_vs_primary": 0
+        },
+        {
+          "repeat": 1,
+          "successes": 0,
+          "success_seeds": [],
+          "label_disagreements_vs_primary": 0
+        }
+      ],
+      "successes_in_both_raw_repeats": 0,
+      "case_hit_disagreements": 0,
+      "cases_reaching_target_both_repeats": 57,
+      "median_relative_time_spread_when_both_hit": 0.1566895454366978,
+      "p90_relative_time_spread_when_both_hit": 0.48291904030041377
+    },
+    "full_gn": {
+      "primary_successes": 21,
+      "per_repeat": [
+        {
+          "repeat": 0,
+          "successes": 22,
+          "success_seeds": [
+            5001,
+            5003,
+            5004,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5011,
+            5012,
+            5013,
+            5014,
+            5015,
+            5016,
+            5017,
+            5018,
+            5019,
+            5021,
+            5022,
+            5023,
+            5024
+          ],
+          "label_disagreements_vs_primary": 1
+        },
+        {
+          "repeat": 1,
+          "successes": 21,
+          "success_seeds": [
+            5001,
+            5003,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5011,
+            5012,
+            5013,
+            5014,
+            5015,
+            5016,
+            5017,
+            5019,
+            5020,
+            5021,
+            5022,
+            5023,
+            5024
+          ],
+          "label_disagreements_vs_primary": 2
+        }
+      ],
+      "successes_in_both_raw_repeats": 20,
+      "case_hit_disagreements": 0,
+      "cases_reaching_target_both_repeats": 68,
+      "median_relative_time_spread_when_both_hit": 0.2802442837137187,
+      "p90_relative_time_spread_when_both_hit": 0.8120378655387688
+    },
+    "cached_gn": {
+      "primary_successes": 17,
+      "per_repeat": [
+        {
+          "repeat": 0,
+          "successes": 15,
+          "success_seeds": [
+            5001,
+            5003,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5012,
+            5013,
+            5014,
+            5015,
+            5016,
+            5021,
+            5024
+          ],
+          "label_disagreements_vs_primary": 2
+        },
+        {
+          "repeat": 1,
+          "successes": 18,
+          "success_seeds": [
+            5001,
+            5003,
+            5004,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5012,
+            5013,
+            5014,
+            5015,
+            5016,
+            5017,
+            5021,
+            5023,
+            5024
+          ],
+          "label_disagreements_vs_primary": 1
+        }
+      ],
+      "successes_in_both_raw_repeats": 15,
+      "case_hit_disagreements": 0,
+      "cases_reaching_target_both_repeats": 62,
+      "median_relative_time_spread_when_both_hit": 0.18925763000331802,
+      "p90_relative_time_spread_when_both_hit": 0.5542790722103053
+    },
+    "cached_gn_momentum": {
+      "primary_successes": 18,
+      "per_repeat": [
+        {
+          "repeat": 0,
+          "successes": 20,
+          "success_seeds": [
+            5001,
+            5002,
+            5003,
+            5004,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5012,
+            5013,
+            5014,
+            5015,
+            5016,
+            5017,
+            5019,
+            5021,
+            5023,
+            5024
+          ],
+          "label_disagreements_vs_primary": 2
+        },
+        {
+          "repeat": 1,
+          "successes": 17,
+          "success_seeds": [
+            5001,
+            5002,
+            5003,
+            5004,
+            5005,
+            5006,
+            5007,
+            5008,
+            5009,
+            5010,
+            5012,
+            5013,
+            5014,
+            5016,
+            5017,
+            5021,
+            5024
+          ],
+          "label_disagreements_vs_primary": 1
+        }
+      ],
+      "successes_in_both_raw_repeats": 17,
+      "case_hit_disagreements": 0,
+      "cases_reaching_target_both_repeats": 65,
+      "median_relative_time_spread_when_both_hit": 0.2017285202773639,
+      "p90_relative_time_spread_when_both_hit": 0.7404322537364731
+    }
+  }
+}

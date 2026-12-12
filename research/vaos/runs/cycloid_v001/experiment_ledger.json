@@ -1,0 +1,25 @@
+{
+  "primary_fits": 3064,
+  "primary_confirmation_records": 1672,
+  "network": {
+    "development": 832,
+    "confirmation": 832,
+    "fixed_tasks": 4,
+    "confirmation_seeds": 16,
+    "seed_blocks_for_inference": 16
+  },
+  "toy": {
+    "development": 560,
+    "confirmation": 840,
+    "fixed_tasks": 5,
+    "confirmation_starts_per_task": 24
+  },
+  "additional_fits": {
+    "toy_speed_sensitivity_same_cases": 840,
+    "toy_trajectory_repeats": 35,
+    "network_serial_timing_repeats": 260,
+    "timing_warmups": 13,
+    "independent_short_update_checks": 26
+  },
+  "warning": "Additional fits and numerical checks do not increase independent statistical sample size."
+}

@@ -1,0 +1,877 @@
+{
+  "study": "cycloid-toy-v001",
+  "protocol_sha256": "ac6f5b2e954fda1c96e0367055b65aad4c5b78515dc3febfcbea8da928788eee",
+  "source_sha256": "63976967d8e71b55f04b29c06c596be64838d53457a8c0c2bfb729f94f5d73b7",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "blas": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "dtype": "float64",
+    "batch": "analytic quadratics/Rosenbrock; 129 full-batch data points for ReLU",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "observed_cpu_MHz": 2596.152
+  },
+  "development_runs": 560,
+  "confirmation_runs": 840,
+  "trajectory_reruns": 35,
+  "summaries": [
+    {
+      "task": "quadratic_k1",
+      "method": "gd",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 4.0,
+      "median_relative_final_loss": 0.0,
+      "median_runtime_ms": 4.816457498236559,
+      "min_runtime_ms": 4.389644003822468,
+      "max_runtime_ms": 6.686003995127976,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "momentum09",
+      "selected_lr": 0.1,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 34.0,
+      "median_relative_final_loss": 8.655225466573457e-30,
+      "median_runtime_ms": 5.11350449960446,
+      "min_runtime_ms": 4.7911889996612445,
+      "max_runtime_ms": 8.624695998150855,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "loss_cycloid_r05",
+      "selected_lr": 1.3,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 3.0,
+      "median_relative_final_loss": 0.0,
+      "median_runtime_ms": 5.099523506942205,
+      "min_runtime_ms": 4.842676993575878,
+      "max_runtime_ms": 5.873881003935821,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 24,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "loss_cycloid_r1",
+      "selected_lr": 1.3,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.02498952163350288,
+      "median_runtime_ms": 5.031320499256253,
+      "min_runtime_ms": 4.582674999255687,
+      "max_runtime_ms": 12.125359993660823,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "coordinate_cycloid_r05",
+      "selected_lr": 1.3,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 6.0,
+      "median_relative_final_loss": 7.703719777548945e-34,
+      "median_runtime_ms": 6.253347506572027,
+      "min_runtime_ms": 5.993530998239294,
+      "max_runtime_ms": 9.45970400061924,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 3,
+      "strictly_faster_steps_than_gd_and_success": 3,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "schedule_theta",
+      "selected_lr": 0.3,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 6.0,
+      "median_relative_final_loss": 0.0,
+      "median_runtime_ms": 4.644688495318405,
+      "min_runtime_ms": 4.380800994113088,
+      "max_runtime_ms": 5.780640000011772,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k1",
+      "method": "schedule_x",
+      "selected_lr": 0.3,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 3.0,
+      "median_relative_final_loss": 0.0,
+      "median_runtime_ms": 4.532083999947645,
+      "min_runtime_ms": 4.311807002522983,
+      "max_runtime_ms": 8.173605994670652,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 24,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "gd",
+      "selected_lr": 0.13,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 26.5,
+      "median_relative_final_loss": 1.1888777017740791e-33,
+      "median_runtime_ms": 4.443615493073594,
+      "min_runtime_ms": 4.216062996420078,
+      "max_runtime_ms": 5.011380999349058,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "momentum09",
+      "selected_lr": 0.01,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 60.5,
+      "median_relative_final_loss": 2.642183294853419e-29,
+      "median_runtime_ms": 4.8941640052362345,
+      "min_runtime_ms": 4.764798999531195,
+      "max_runtime_ms": 5.1865150016965345,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "loss_cycloid_r05",
+      "selected_lr": 0.13,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 54.5,
+      "median_relative_final_loss": 1.3599472338570584e-32,
+      "median_runtime_ms": 5.032207001931965,
+      "min_runtime_ms": 4.729435997433029,
+      "max_runtime_ms": 7.890209002653137,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "loss_cycloid_r1",
+      "selected_lr": 0.13,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.0645700310282279,
+      "median_runtime_ms": 5.079973496322054,
+      "min_runtime_ms": 4.657266996218823,
+      "max_runtime_ms": 5.879209013073705,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "coordinate_cycloid_r05",
+      "selected_lr": 0.13,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 63.0,
+      "median_relative_final_loss": 7.401851956727453e-27,
+      "median_runtime_ms": 6.173697001941036,
+      "min_runtime_ms": 5.914891997235827,
+      "max_runtime_ms": 8.600337998359464,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 1,
+      "strictly_faster_steps_than_gd_and_success": 1,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "schedule_theta",
+      "selected_lr": 0.07,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 24.5,
+      "median_relative_final_loss": 8.443089887673967e-33,
+      "median_runtime_ms": 4.711428999144118,
+      "min_runtime_ms": 4.420350989676081,
+      "max_runtime_ms": 5.0416870071785524,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k10",
+      "method": "schedule_x",
+      "selected_lr": 0.07,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 94.0,
+      "median_relative_final_loss": 8.172968087456204e-33,
+      "median_runtime_ms": 4.651338495023083,
+      "min_runtime_ms": 4.390025002066977,
+      "max_runtime_ms": 5.441077999421395,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "gd",
+      "selected_lr": 0.013,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 172.0,
+      "median_relative_final_loss": 1.377281256377314e-09,
+      "median_runtime_ms": 4.705760002252646,
+      "min_runtime_ms": 4.159667005296797,
+      "max_runtime_ms": 7.338598006754182,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 1.0,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "momentum09",
+      "selected_lr": 0.003,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 69.0,
+      "median_relative_final_loss": 1.7911748379952245e-29,
+      "median_runtime_ms": 5.206435496802442,
+      "min_runtime_ms": 4.851511010201648,
+      "max_runtime_ms": 6.005820003338158,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 21,
+      "strictly_faster_steps_than_gd_and_success": 21,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "loss_cycloid_r05",
+      "selected_lr": 0.013,
+      "n": 24,
+      "successes": 21,
+      "diverged": 0,
+      "median_censored_hit_step": 344.0,
+      "median_relative_final_loss": 3.6079357632236913e-06,
+      "median_runtime_ms": 4.870563992881216,
+      "min_runtime_ms": 4.680772995925508,
+      "max_runtime_ms": 5.3213479986879975,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 2619.6117009595737,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "loss_cycloid_r1",
+      "selected_lr": 0.013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.028201626308235327,
+      "median_runtime_ms": 4.9171240025316365,
+      "min_runtime_ms": 4.577066007186659,
+      "max_runtime_ms": 5.484413995873183,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 21284395.65328756,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "coordinate_cycloid_r05",
+      "selected_lr": 0.013,
+      "n": 24,
+      "successes": 20,
+      "diverged": 0,
+      "median_censored_hit_step": 347.5,
+      "median_relative_final_loss": 6.694913382340049e-06,
+      "median_runtime_ms": 6.362512496707495,
+      "min_runtime_ms": 6.047032991773449,
+      "max_runtime_ms": 13.155011009075679,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 3,
+      "strictly_faster_steps_than_gd_and_success": 6,
+      "median_relative_loss_ratio_to_gd": 8152.305941372428,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "schedule_theta",
+      "selected_lr": 0.007,
+      "n": 24,
+      "successes": 21,
+      "diverged": 0,
+      "median_censored_hit_step": 170.5,
+      "median_relative_final_loss": 1.954574652012154e-06,
+      "median_runtime_ms": 4.750858002807945,
+      "min_runtime_ms": 4.392689006635919,
+      "max_runtime_ms": 6.04003100306727,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 12,
+      "median_relative_loss_ratio_to_gd": 1419.1543252061915,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "quadratic_k100",
+      "method": "schedule_x",
+      "selected_lr": 0.007,
+      "n": 24,
+      "successes": 21,
+      "diverged": 0,
+      "median_censored_hit_step": 118.5,
+      "median_relative_final_loss": 1.925227150465344e-06,
+      "median_runtime_ms": 4.863834001298528,
+      "min_runtime_ms": 4.532349994406104,
+      "max_runtime_ms": 6.416497999452986,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 12,
+      "strictly_faster_steps_than_gd_and_success": 16,
+      "median_relative_loss_ratio_to_gd": 1397.8460404362704,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "gd",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.05156620650098502,
+      "median_runtime_ms": 4.068975998961832,
+      "min_runtime_ms": 3.6769600119441748,
+      "max_runtime_ms": 4.987505002645776,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 1.0,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "momentum09",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 23,
+      "diverged": 1,
+      "median_censored_hit_step": 377.5,
+      "median_relative_final_loss": 7.855133260432181e-06,
+      "median_runtime_ms": 4.472559005080257,
+      "min_runtime_ms": 0.11994999658782035,
+      "max_runtime_ms": 5.045633006375283,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 17,
+      "strictly_faster_steps_than_gd_and_success": 23,
+      "median_relative_loss_ratio_to_gd": 0.00021600351676412909,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "loss_cycloid_r05",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.11393441191919079,
+      "median_runtime_ms": 4.36864749644883,
+      "min_runtime_ms": 4.064464999828488,
+      "max_runtime_ms": 4.802447001566179,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 2.7935298353719507,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "loss_cycloid_r1",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.17439358642428643,
+      "median_runtime_ms": 4.608459006703924,
+      "min_runtime_ms": 4.181620999588631,
+      "max_runtime_ms": 5.6734789977781475,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 4.227201628691903,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "coordinate_cycloid_r05",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.09678132975331494,
+      "median_runtime_ms": 5.62456499756081,
+      "min_runtime_ms": 5.345113997464068,
+      "max_runtime_ms": 6.302947003860027,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 2.613521804897287,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "schedule_theta",
+      "selected_lr": 0.0013,
+      "n": 24,
+      "successes": 0,
+      "diverged": 0,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.010991610803747835,
+      "median_runtime_ms": 3.950642996642273,
+      "min_runtime_ms": 3.709679003804922,
+      "max_runtime_ms": 4.753272995003499,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 0.34373880333528634,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "rosenbrock",
+      "method": "schedule_x",
+      "selected_lr": 0.0007,
+      "n": 24,
+      "successes": 0,
+      "diverged": 1,
+      "median_censored_hit_step": 601.0,
+      "median_relative_final_loss": 0.033447332732664176,
+      "median_runtime_ms": 3.9866370061645284,
+      "min_runtime_ms": 0.07419200846925378,
+      "max_runtime_ms": 4.174269997747615,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": 0.7246368758913775,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "gd",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 5.0,
+      "median_relative_final_loss": 5.1169293045757274e-33,
+      "median_runtime_ms": 24.426810996374115,
+      "min_runtime_ms": 22.882309000124224,
+      "max_runtime_ms": 30.64558599726297,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "momentum09",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 3.0,
+      "median_relative_final_loss": 1.6847520906748442e-28,
+      "median_runtime_ms": 24.754730504355393,
+      "min_runtime_ms": 23.16674799658358,
+      "max_runtime_ms": 28.946977006853558,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 24,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "loss_cycloid_r05",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 8.0,
+      "median_relative_final_loss": 1.3900473109539315e-32,
+      "median_runtime_ms": 23.853362501540687,
+      "min_runtime_ms": 22.877561001223512,
+      "max_runtime_ms": 27.332053999998607,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "loss_cycloid_r1",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 175.0,
+      "median_relative_final_loss": 0.05297712191929514,
+      "median_runtime_ms": 25.03436199913267,
+      "min_runtime_ms": 23.139055992942303,
+      "max_runtime_ms": 34.23207601008471,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "coordinate_cycloid_r05",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 14.0,
+      "median_relative_final_loss": 1.5363029228140026e-24,
+      "median_runtime_ms": 27.997096003673505,
+      "min_runtime_ms": 24.194876998080872,
+      "max_runtime_ms": 62.82400799682364,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 0,
+      "strictly_faster_steps_than_gd_and_success": 0,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "schedule_theta",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 2.0,
+      "median_relative_final_loss": 1.063789640973591e-33,
+      "median_runtime_ms": 23.5378400029731,
+      "min_runtime_ms": 22.798726000473835,
+      "max_runtime_ms": 26.83980499568861,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 24,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    },
+    {
+      "task": "two_relu_bias",
+      "method": "schedule_x",
+      "selected_lr": 0.7,
+      "n": 24,
+      "successes": 24,
+      "diverged": 0,
+      "median_censored_hit_step": 1.0,
+      "median_relative_final_loss": 6.679226559856559e-34,
+      "median_runtime_ms": 24.7104469963233,
+      "min_runtime_ms": 22.9674900037935,
+      "max_runtime_ms": 35.43539899692405,
+      "at_least_20pct_fewer_steps_than_gd_and_success": 24,
+      "strictly_faster_steps_than_gd_and_success": 24,
+      "median_relative_loss_ratio_to_gd": null,
+      "final_loss_ratio_display_rule": "Not reported when either paired relative loss falls below 1e-20; roundoff-floor ratios are not interpretable."
+    }
+  ],
+  "selected": {
+    "quadratic_k1": {
+      "gd": {
+        "lr": 0.7,
+        "development_median_relative_loss": 0.0
+      },
+      "momentum09": {
+        "lr": 0.1,
+        "development_median_relative_loss": 8.556906742912489e-30
+      },
+      "loss_cycloid_r05": {
+        "lr": 1.3,
+        "development_median_relative_loss": 0.0
+      },
+      "loss_cycloid_r1": {
+        "lr": 1.3,
+        "development_median_relative_loss": 0.024989521633502838
+      },
+      "coordinate_cycloid_r05": {
+        "lr": 1.3,
+        "development_median_relative_loss": 8.666684749742561e-34
+      },
+      "schedule_theta": {
+        "lr": 0.3,
+        "development_median_relative_loss": 0.0
+      },
+      "schedule_x": {
+        "lr": 0.3,
+        "development_median_relative_loss": 0.0
+      }
+    },
+    "quadratic_k10": {
+      "gd": {
+        "lr": 0.13,
+        "development_median_relative_loss": 2.5841434904136357e-33
+      },
+      "momentum09": {
+        "lr": 0.01,
+        "development_median_relative_loss": 1.2699829629126287e-29
+      },
+      "loss_cycloid_r05": {
+        "lr": 0.13,
+        "development_median_relative_loss": 1.389546414711292e-32
+      },
+      "loss_cycloid_r1": {
+        "lr": 0.13,
+        "development_median_relative_loss": 0.034745825302821116
+      },
+      "coordinate_cycloid_r05": {
+        "lr": 0.13,
+        "development_median_relative_loss": 9.402067483810937e-30
+      },
+      "schedule_theta": {
+        "lr": 0.07,
+        "development_median_relative_loss": 1.0832813674517117e-32
+      },
+      "schedule_x": {
+        "lr": 0.07,
+        "development_median_relative_loss": 9.640208019473818e-33
+      }
+    },
+    "quadratic_k100": {
+      "gd": {
+        "lr": 0.013,
+        "development_median_relative_loss": 1.805923765721573e-09
+      },
+      "momentum09": {
+        "lr": 0.003,
+        "development_median_relative_loss": 1.91436906120676e-29
+      },
+      "loss_cycloid_r05": {
+        "lr": 0.013,
+        "development_median_relative_loss": 4.730308757264192e-06
+      },
+      "loss_cycloid_r1": {
+        "lr": 0.013,
+        "development_median_relative_loss": 0.029774199151340917
+      },
+      "coordinate_cycloid_r05": {
+        "lr": 0.013,
+        "development_median_relative_loss": 6.944659104313035e-08
+      },
+      "schedule_theta": {
+        "lr": 0.007,
+        "development_median_relative_loss": 2.562884523116807e-06
+      },
+      "schedule_x": {
+        "lr": 0.007,
+        "development_median_relative_loss": 2.5244033852926167e-06
+      }
+    },
+    "rosenbrock": {
+      "gd": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 0.08005435790991247
+      },
+      "momentum09": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 1.4735071178274179e-05
+      },
+      "loss_cycloid_r05": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 0.2184833664514096
+      },
+      "loss_cycloid_r1": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 0.33136079188453793
+      },
+      "coordinate_cycloid_r05": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 0.19856023563197944
+      },
+      "schedule_theta": {
+        "lr": 0.0013,
+        "development_median_relative_loss": 0.03795394396935284
+      },
+      "schedule_x": {
+        "lr": 0.0007,
+        "development_median_relative_loss": 0.11206231498738836
+      }
+    },
+    "two_relu_bias": {
+      "gd": {
+        "lr": 0.7,
+        "development_median_relative_loss": 3.948657657451112e-33
+      },
+      "momentum09": {
+        "lr": 0.7,
+        "development_median_relative_loss": 1.3617574925655617e-28
+      },
+      "loss_cycloid_r05": {
+        "lr": 0.7,
+        "development_median_relative_loss": 1.083798412008015e-32
+      },
+      "loss_cycloid_r1": {
+        "lr": 0.7,
+        "development_median_relative_loss": 0.05348466657137672
+      },
+      "coordinate_cycloid_r05": {
+        "lr": 0.7,
+        "development_median_relative_loss": 8.83619005929417e-25
+      },
+      "schedule_theta": {
+        "lr": 0.7,
+        "development_median_relative_loss": 1.3588968965257163e-33
+      },
+      "schedule_x": {
+        "lr": 0.7,
+        "development_median_relative_loss": 6.386263580301646e-34
+      }
+    }
+  },
+  "validation": {
+    "finite_difference_gradient_max_relative_error": 2.0555335902681591e-10,
+    "loss_transform_vs_scalar_lr_max_abs_parameter_difference": 6.661338147750939e-16,
+    "coordinate_initialization_max_abs_difference": 2.220446049250313e-16,
+    "physical": {
+      "X_m": 1.0,
+      "Y_down_m": 1.0,
+      "gravity_m_per_s2": 9.81,
+      "theta_radians": 2.4120111439135252,
+      "radius_m": 0.5729170375317504,
+      "cycloid_time_analytic_s": 0.5828954631547426,
+      "cycloid_time_quadrature_s": 0.5828954631547343,
+      "quadrature_estimated_absolute_error_s": 1.98552800057628e-14,
+      "straight_time_s": 0.638550856814101,
+      "physical_time_reduction_fraction": 0.0871589053016667,
+      "caveat": "Known-endpoint physical constrained-path comparison, not gradient optimization evidence."
+    },
+    "semicycloid_contrast": {
+      "radius_a": 1.0,
+      "X": 3.141592653589793,
+      "Y_down": 2.0,
+      "gravity_g": 9.81,
+      "gravity_cycloid_seconds": 1.0030333403553235,
+      "gravity_straight_seconds": 1.1890429254666885,
+      "gravity_relative_time_reduction": 0.15643639193123138,
+      "overdamped_mobility_k": 1.0,
+      "straight_overdamped_time": 6.934802200544679,
+      "cycloid_overdamped_time_at_exact_endpoint": "infinite",
+      "near_endpoint_quadratures": [
+        {
+          "epsilon": 0.1,
+          "endpoint_theta": 3.041592653589793,
+          "cycloid_overdamped_time": 11.984595899793556,
+          "analytic_overdamped_time": 11.984595899793561,
+          "quadrature_estimated_error": 2.0858414856618932e-13,
+          "same_endpoint_straight_overdamped_time": 6.3328133582394
+        },
+        {
+          "epsilon": 0.01,
+          "endpoint_theta": 3.1315926535897933,
+          "cycloid_overdamped_time": 21.19328613287273,
+          "analytic_overdamped_time": 21.19328613287274,
+          "quadrature_estimated_error": 9.450239821604478e-12,
+          "same_endpoint_straight_overdamped_time": 6.872242674454197
+        },
+        {
+          "epsilon": 0.001,
+          "endpoint_theta": 3.1405926535897932,
+          "cycloid_overdamped_time": 30.403610004835723,
+          "analytic_overdamped_time": 30.40361000483495,
+          "quadrature_estimated_error": 3.25238577658776e-10,
+          "same_endpoint_straight_overdamped_time": 6.928521747891267
+        },
+        {
+          "epsilon": 0.0001,
+          "endpoint_theta": 3.141492653589793,
+          "cycloid_overdamped_time": 39.61395021179176,
+          "analytic_overdamped_time": 39.61395021179784,
+          "quadrature_estimated_error": 5.215181042381722e-13,
+          "same_endpoint_straight_overdamped_time": 6.9341739093499175
+        }
+      ],
+      "units": "For overdamped diagnostic use a in arbitrary length units and mobility k in length/time; a=k=1. Gravity diagnostic uses a=1 m and g=9.81 m/s^2."
+    },
+    "exact_coordinate_stall": {
+      "rho": 1.0,
+      "z0": 0.0,
+      "w0": 0.0,
+      "target_w": 1.0,
+      "steps": 100,
+      "eta": 0.1,
+      "initial_original_loss": 0.5,
+      "final_original_loss": 0.5,
+      "final_original_gradient": -1.0,
+      "final_parameter_gradient": -0.0
+    },
+    "checks_pass": true
+  },
+  "elapsed_current_invocation_seconds": 0.0683877559931716,
+  "sum_training_fit_seconds": 12.589217739048763,
+  "summary_recovered_without_refitting": true,
+  "limitations": [
+    "Only five synthetic objective families and 24 confirmation starts per family.",
+    "LR grid is equal-size but small, so this is a budgeted tuning comparison, not globally optimized optimizer comparison.",
+    "CPU timings include Python and original-objective monitoring overhead; interpret as local implementation costs.",
+    "All 600 updates are run even after first hitting a target; first-hit speed does not imply persistent accuracy.",
+    "Known-optimum and noiseless objectives do not establish deep-network speedup."
+  ]
+}

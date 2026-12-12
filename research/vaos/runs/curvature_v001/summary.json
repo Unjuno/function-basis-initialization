@@ -1,0 +1,330 @@
+{
+  "best_control": {
+    "smooth2": "momentum",
+    "hinge2": "gd_armijo",
+    "interaction8": "momentum",
+    "oscillation2": "adam"
+  },
+  "methods": {
+    "gd": {
+      "role": "control",
+      "cases": 96,
+      "hits_both_repeats": 48,
+      "paired_capped_time_ratio_median": 1.0,
+      "paired_test_mse_ratio_median": 1.5119173321445278,
+      "seed_block_time_ratio_median": 1.5162790402827362,
+      "seed_block_error_ratio_median": 2.4717880037774513,
+      "successful_seed_blocks": 0,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.0,
+      "adjusted_one_sided_upper": 0.16688570980489756,
+      "verdict": "CONTROL",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.08479461400409297,
+          "median_capped_hit_seconds": 0.037507678500332986,
+          "hits_both_repeats": 23,
+          "median_completed_updates": 1545.25
+        },
+        "hinge2": {
+          "median_test_mse": 0.0005313992559419595,
+          "median_capped_hit_seconds": 0.0008353102498404041,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1537.0
+        },
+        "interaction8": {
+          "median_test_mse": 0.20595620882843385,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 1,
+          "median_completed_updates": 1448.25
+        },
+        "oscillation2": {
+          "median_test_mse": 0.8679611031388722,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 855.25
+        }
+      }
+    },
+    "momentum": {
+      "role": "control",
+      "cases": 96,
+      "hits_both_repeats": 54,
+      "paired_capped_time_ratio_median": 1.0,
+      "paired_test_mse_ratio_median": 1.0,
+      "seed_block_time_ratio_median": 1.1176995726119747,
+      "seed_block_error_ratio_median": 0.7002496292254838,
+      "successful_seed_blocks": 1,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.0005239786005266814,
+      "adjusted_one_sided_upper": 0.23793316215598698,
+      "verdict": "CONTROL",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.0037673995113845253,
+          "median_capped_hit_seconds": 0.0072742637498777185,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1511.0
+        },
+        "hinge2": {
+          "median_test_mse": 0.00014289362934339722,
+          "median_capped_hit_seconds": 0.001548779000131617,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1501.75
+        },
+        "interaction8": {
+          "median_test_mse": 0.1711069668472719,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 6,
+          "median_completed_updates": 1463.75
+        },
+        "oscillation2": {
+          "median_test_mse": 0.6712307577564537,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 850.5
+        }
+      }
+    },
+    "adam": {
+      "role": "control",
+      "cases": 96,
+      "hits_both_repeats": 61,
+      "paired_capped_time_ratio_median": 1.0,
+      "paired_test_mse_ratio_median": 0.7154084229353179,
+      "seed_block_time_ratio_median": 0.9761440786220257,
+      "seed_block_error_ratio_median": 0.34192206110598555,
+      "successful_seed_blocks": 8,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.1383580299253138,
+      "adjusted_one_sided_upper": 0.581269296267759,
+      "verdict": "CONTROL",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.0027914701978828654,
+          "median_capped_hit_seconds": 0.00940951074971963,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1386.75
+        },
+        "hinge2": {
+          "median_test_mse": 2.110606425313566e-05,
+          "median_capped_hit_seconds": 0.0014571792503375036,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1469.5
+        },
+        "interaction8": {
+          "median_test_mse": 0.11752487029645721,
+          "median_capped_hit_seconds": 0.08053148900080487,
+          "hits_both_repeats": 13,
+          "median_completed_updates": 1358.5
+        },
+        "oscillation2": {
+          "median_test_mse": 0.5959512541726993,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 759.25
+        }
+      }
+    },
+    "gd_armijo": {
+      "role": "control",
+      "cases": 96,
+      "hits_both_repeats": 50,
+      "paired_capped_time_ratio_median": 1.0,
+      "paired_test_mse_ratio_median": 1.3721740601271146,
+      "seed_block_time_ratio_median": 1.4977015097248536,
+      "seed_block_error_ratio_median": 2.294577986427164,
+      "successful_seed_blocks": 0,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.0,
+      "adjusted_one_sided_upper": 0.16688570980489756,
+      "verdict": "CONTROL",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.05915521237558561,
+          "median_capped_hit_seconds": 0.03244702550000511,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 945.25
+        },
+        "hinge2": {
+          "median_test_mse": 0.000763717268107033,
+          "median_capped_hit_seconds": 0.0008617975004199252,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 1182.0
+        },
+        "interaction8": {
+          "median_test_mse": 0.28985946660230566,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 2,
+          "median_completed_updates": 737.0
+        },
+        "oscillation2": {
+          "median_test_mse": 0.7964739578614376,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 429.75
+        }
+      }
+    },
+    "diag_gn": {
+      "role": "candidate",
+      "cases": 96,
+      "hits_both_repeats": 57,
+      "paired_capped_time_ratio_median": 1.0,
+      "paired_test_mse_ratio_median": 1.2722629097901226,
+      "seed_block_time_ratio_median": 1.4074166934572152,
+      "seed_block_error_ratio_median": 1.193367357449779,
+      "successful_seed_blocks": 0,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.0,
+      "adjusted_one_sided_upper": 0.16688570980489756,
+      "verdict": "FAIL",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.03668357758848939,
+          "median_capped_hit_seconds": 0.021622912250222726,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 564.0
+        },
+        "hinge2": {
+          "median_test_mse": 0.00018520200749819898,
+          "median_capped_hit_seconds": 0.0010966572499455651,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 599.25
+        },
+        "interaction8": {
+          "median_test_mse": 0.13589952951523337,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 9,
+          "median_completed_updates": 601.5
+        },
+        "oscillation2": {
+          "median_test_mse": 0.7824221412511865,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 312.25
+        }
+      }
+    },
+    "full_gn": {
+      "role": "candidate",
+      "cases": 96,
+      "hits_both_repeats": 68,
+      "paired_capped_time_ratio_median": 0.6019291380098009,
+      "paired_test_mse_ratio_median": 0.714207253613542,
+      "seed_block_time_ratio_median": 0.42091453349161345,
+      "seed_block_error_ratio_median": 0.17043779524022168,
+      "successful_seed_blocks": 21,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.6476287756857649,
+      "adjusted_one_sided_upper": 0.9795837536458697,
+      "verdict": "PASS",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.0035994726920404304,
+          "median_capped_hit_seconds": 0.002089969999360619,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 354.0
+        },
+        "hinge2": {
+          "median_test_mse": 1.7318861121182334e-06,
+          "median_capped_hit_seconds": 0.0008789995004008233,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 341.0
+        },
+        "interaction8": {
+          "median_test_mse": 0.08835123503540056,
+          "median_capped_hit_seconds": 0.012601008249475854,
+          "hits_both_repeats": 20,
+          "median_completed_updates": 89.0
+        },
+        "oscillation2": {
+          "median_test_mse": 0.4886211540745437,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 103.0
+        }
+      }
+    },
+    "cached_gn": {
+      "role": "candidate",
+      "cases": 96,
+      "hits_both_repeats": 62,
+      "paired_capped_time_ratio_median": 0.8981191514884854,
+      "paired_test_mse_ratio_median": 0.7865464411747994,
+      "seed_block_time_ratio_median": 0.6371564784792285,
+      "seed_block_error_ratio_median": 0.35604357676691184,
+      "successful_seed_blocks": 17,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.46043615067823895,
+      "adjusted_one_sided_upper": 0.8898310462016745,
+      "verdict": "UNCERTAIN",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.004521606124711855,
+          "median_capped_hit_seconds": 0.004537215249911242,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 772.75
+        },
+        "hinge2": {
+          "median_test_mse": 1.3441371588780171e-05,
+          "median_capped_hit_seconds": 0.0007054222496662987,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 756.75
+        },
+        "interaction8": {
+          "median_test_mse": 0.10626025678644016,
+          "median_capped_hit_seconds": 0.028675231999841344,
+          "hits_both_repeats": 14,
+          "median_completed_updates": 197.0
+        },
+        "oscillation2": {
+          "median_test_mse": 0.4888812471632283,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 230.0
+        }
+      }
+    },
+    "cached_gn_momentum": {
+      "role": "candidate",
+      "cases": 96,
+      "hits_both_repeats": 65,
+      "paired_capped_time_ratio_median": 0.8179697459412214,
+      "paired_test_mse_ratio_median": 0.6228866431105506,
+      "seed_block_time_ratio_median": 0.5704344227015015,
+      "seed_block_error_ratio_median": 0.16604017953784686,
+      "successful_seed_blocks": 18,
+      "n_seed_blocks": 24,
+      "adjusted_one_sided_lower": 0.5038881004517657,
+      "adjusted_one_sided_upper": 0.9161099612598311,
+      "verdict": "PASS",
+      "per_task": {
+        "smooth2": {
+          "median_test_mse": 0.0022304710953713687,
+          "median_capped_hit_seconds": 0.00428904850014078,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 751.25
+        },
+        "hinge2": {
+          "median_test_mse": 1.3898160369947258e-06,
+          "median_capped_hit_seconds": 0.0007322827500502171,
+          "hits_both_repeats": 24,
+          "median_completed_updates": 736.25
+        },
+        "interaction8": {
+          "median_test_mse": 0.1079838681695473,
+          "median_capped_hit_seconds": 0.025103785750616225,
+          "hits_both_repeats": 17,
+          "median_completed_updates": 162.0
+        },
+        "oscillation2": {
+          "median_test_mse": 0.48046421583249677,
+          "median_capped_hit_seconds": 0.15,
+          "hits_both_repeats": 0,
+          "median_completed_updates": 215.25
+        }
+      }
+    }
+  }
+}

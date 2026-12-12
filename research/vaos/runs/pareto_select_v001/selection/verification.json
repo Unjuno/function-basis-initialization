@@ -1,0 +1,9 @@
+{
+  "mse_checks": 3072,
+  "rank_chart_checks": 3072,
+  "stored_choice_consistency_checks": 768,
+  "max_mse_relative_error": 2.3305338788585546e-14,
+  "max_compact_matrix_absolute_error": 6.106226635438361e-16,
+  "pass_": true,
+  "seconds": 3.6088568440000017
+}

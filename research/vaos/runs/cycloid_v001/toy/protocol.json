@@ -1,0 +1,105 @@
+{
+  "version": "cycloid-toy-v001",
+  "frozen_before_results": true,
+  "tasks": [
+    "quadratic_k1",
+    "quadratic_k10",
+    "quadratic_k100",
+    "rosenbrock",
+    "two_relu_bias"
+  ],
+  "methods": [
+    "gd",
+    "momentum09",
+    "loss_cycloid_r05",
+    "loss_cycloid_r1",
+    "coordinate_cycloid_r05",
+    "schedule_theta",
+    "schedule_x"
+  ],
+  "steps": 600,
+  "development_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "confirmation_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+  ],
+  "learning_rate_grid": {
+    "quadratic_k1": [
+      0.1,
+      0.3,
+      0.7,
+      1.3
+    ],
+    "quadratic_k10": [
+      0.01,
+      0.03,
+      0.07,
+      0.13
+    ],
+    "quadratic_k100": [
+      0.001,
+      0.003,
+      0.007,
+      0.013
+    ],
+    "rosenbrock": [
+      0.0001,
+      0.0003,
+      0.0007,
+      0.0013
+    ],
+    "two_relu_bias": [
+      0.03,
+      0.1,
+      0.3,
+      0.7
+    ]
+  },
+  "selection": "minimize median final original_loss / original_initial_loss over four development seeds; tie chooses first lower learning rate",
+  "target_relative_loss": {
+    "quadratics": 0.0001,
+    "rosenbrock": 0.0001,
+    "two_relu_bias": 0.1
+  },
+  "censor": "first hitting step 601 if target not reached in 600 steps; report success rate and censored median, never success-only speed median",
+  "precision": "float64",
+  "blas_threads": 1,
+  "known_optimum": "not used in updates or step sizes; original zero-minimum objectives allow relative-loss scoring",
+  "paired_initialization": true,
+  "coordinate_initialization": "solve z - 0.5 sin z = w0, matching original initial w",
+  "schedule_theta": "1+cos(pi*t/(T-1)); discrete mean exactly 1",
+  "schedule_x": "solve theta - sin(theta) = pi*t/(T-1), use 1+cos(theta); normalize discrete mean to1",
+  "loss_transform": "h(L) = L - rho*s*sin(L/s), s = original initial loss; rho in{0.5,1}; updates use dh/dL=1-rho*cos(L/s)",
+  "momentum": "v=0.9*v+g; w=w-eta*v",
+  "divergence": "nonfinite loss, normw >1e8, or loss >1e16: stop and use infinity final loss",
+  "validation": "independent matching of loss-transform trajectory with scalar variable-learning-rate trajectory; finite difference gradients; physical straight/cycloid travel time integral; coordinate rho1 zero-Jacobian counterexample",
+  "estimand": "algorithm behavior on these five families under a small matched tuning budget; no broad NN generalization inference",
+  "additional_prerun_diagnostic": "Physical (pi,2) semicycloid: gravity travel time versus straight; overdamped height-gradient flow has infinite exact-endpoint time, numerical quadrature at epsilon 1e-1,1e-2,1e-3,1e-4 with matched straight endpoints."
+}

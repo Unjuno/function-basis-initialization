@@ -1,0 +1,90 @@
+{
+  "study": "curvature-direction-toy-v001",
+  "status": "fixed before fitting any development or confirmation case",
+  "dimension": 32,
+  "condition_numbers": [
+    1,
+    100,
+    10000
+  ],
+  "orientations": [
+    "aligned",
+    "rotated"
+  ],
+  "methods": [
+    "gd",
+    "momentum09",
+    "diagonal",
+    "full",
+    "scrambled_eigenvectors"
+  ],
+  "eigenvalue_distribution": "geometric spacing from 1 to specified condition number",
+  "development_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "confirmation_seeds": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120,
+    3121,
+    3122,
+    3123
+  ],
+  "learning_rate_multipliers": [
+    0.25,
+    0.5,
+    1.0,
+    1.8
+  ],
+  "learning_rate_normalization": "eta = multiplier / largest eigenvalue of the preconditioned Hessian; each method gets the same four multiplier candidates. This is an oracle curvature comparison, not a Hessian-free optimizer benchmark.",
+  "max_updates": 600,
+  "target_relative_loss": 1e-06,
+  "stop_rule": "Stop a fit immediately at first original loss / initial loss <= 1e-6; otherwise stop after 600 updates and assign hit_step 601. No sequential hypothesis or seed selection.",
+  "selection": "For each condition/orientation/method, minimize development median censored hit_step; then median final relative loss; then multiplier. Confirmation cases are not used in selection.",
+  "damping": "lambda = 0.001 * trace(H) / 32",
+  "preconditioners": {
+    "gd": "identity",
+    "momentum09": "identity; v=.9*v+g; w-=eta*v",
+    "diagonal": "diag(diag(H)+lambda)",
+    "full": "H+lambda*I",
+    "scrambled_eigenvectors": "U diag(eigenvalues(H)+lambda) U^T; U is an independent random orthogonal frame. Thus full and scrambled have the same eigenvalues and differ in directions."
+  },
+  "solvers": "No explicit matrix inverse. Diagonal elementwise solve, otherwise Cholesky factorization and cho_solve. Generalized eigenvalues for step normalization.",
+  "pairing": "Within condition and seed, aligned/rotated use identical original eigenvalues, starting error and optimum under an orthogonal coordinate rotation. A paired Gaussian random matrix for the negative control is rotated too, preserving its distribution and relative geometry. All methods share initial parameters.",
+  "independent_confirmation_units": 72,
+  "confirmation_coordinate_representations": 144,
+  "timing": "Float64 and BLAS one thread. Each fit total time includes initial loss, damping/preconditioner construction, curvature eigensolve for LR scaling, Cholesky setup, solves, gradient calls and original-loss monitoring. Known analytic H acquisition, benchmark generation and seed draws are excluded and must be disclosed. Stop on reaching target; failures consume full budget.",
+  "order": "Randomized method/orientation/alpha order within each seed-condition block, determined before fits.",
+  "divergence": "nonfinite loss, loss above 1e20, or parameter norm above 1e12 marks divergent failure; record actual consumed cost and censor hit_step601.",
+  "diagnostics": [
+    "central finite difference gradients",
+    "full versus scrambled eigenvalue spectrum",
+    "full preconditioner solve residual",
+    "orthogonal-coordinate invariance of GD, momentum, full and paired scrambled trajectories at a common LR multiplier",
+    "matched orientation of diagonal versus full for aligned H"
+  ],
+  "scope": "Mechanistic oracle test of directional curvature information on positive definite quadratic objectives. Not proof of neural-network speedup or practical Hessian acquisition cost.",
+  "hypothesis": "For rotated condition100 and10000 problems, using correctly oriented full curvature achieves at least20% lower censored update count than diagonal and scrambled curvature in most paired cases; evaluate steps and measured total time separately.",
+  "statistical_policy": "Report each condition/orientation cell n=24 and paired counts. Do not pool aligned/rotated representations as independent draws; repeated methods and tuning runs are not samples."
+}

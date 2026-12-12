@@ -1,0 +1,93 @@
+{
+  "status": "posthoc descriptive sensitivity; all controls checked using existing observations, primary selection and inference unchanged",
+  "comparisons": {
+    "diag_gn": {
+      "gd": {
+        "successful_blocks": 9,
+        "median_time_ratio": 0.8525457585172223,
+        "median_error_ratio": 0.5453924854347227
+      },
+      "momentum": {
+        "successful_blocks": 0,
+        "median_time_ratio": 1.2556562980938728,
+        "median_error_ratio": 1.653734351400451
+      },
+      "adam": {
+        "successful_blocks": 0,
+        "median_time_ratio": 1.3576725180695794,
+        "median_error_ratio": 3.7738585801416313
+      },
+      "gd_armijo": {
+        "successful_blocks": 10,
+        "median_time_ratio": 0.8584643042171406,
+        "median_error_ratio": 0.5481008967251484
+      }
+    },
+    "full_gn": {
+      "gd": {
+        "successful_blocks": 24,
+        "median_time_ratio": 0.2800168579747663,
+        "median_error_ratio": 0.0740403786666175
+      },
+      "momentum": {
+        "successful_blocks": 24,
+        "median_time_ratio": 0.3887198994298962,
+        "median_error_ratio": 0.24521513306260723
+      },
+      "adam": {
+        "successful_blocks": 21,
+        "median_time_ratio": 0.47683057795986694,
+        "median_error_ratio": 0.4953781882892282
+      },
+      "gd_armijo": {
+        "successful_blocks": 24,
+        "median_time_ratio": 0.27833759577799405,
+        "median_error_ratio": 0.07372830541315242
+      }
+    },
+    "cached_gn": {
+      "gd": {
+        "successful_blocks": 24,
+        "median_time_ratio": 0.367615679865204,
+        "median_error_ratio": 0.15108948520683757
+      },
+      "momentum": {
+        "successful_blocks": 18,
+        "median_time_ratio": 0.6345549510586932,
+        "median_error_ratio": 0.49830136895109944
+      },
+      "adam": {
+        "successful_blocks": 9,
+        "median_time_ratio": 0.7226622005290275,
+        "median_error_ratio": 0.9709537115849893
+      },
+      "gd_armijo": {
+        "successful_blocks": 23,
+        "median_time_ratio": 0.3891420747071721,
+        "median_error_ratio": 0.14725643674979322
+      }
+    },
+    "cached_gn_momentum": {
+      "gd": {
+        "successful_blocks": 24,
+        "median_time_ratio": 0.3852694143970381,
+        "median_error_ratio": 0.06684053553070682
+      },
+      "momentum": {
+        "successful_blocks": 20,
+        "median_time_ratio": 0.6015639530184729,
+        "median_error_ratio": 0.24838562328596542
+      },
+      "adam": {
+        "successful_blocks": 16,
+        "median_time_ratio": 0.6255721157436092,
+        "median_error_ratio": 0.5494921126093281
+      },
+      "gd_armijo": {
+        "successful_blocks": 23,
+        "median_time_ratio": 0.40033138829901227,
+        "median_error_ratio": 0.06793693060775455
+      }
+    }
+  }
+}

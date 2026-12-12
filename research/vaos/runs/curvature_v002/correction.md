@@ -1,0 +1,2 @@
+# Protocol correction
+The first run (initial_threads/) was completed and summarized before an environment audit found NumPy OpenBLAS reporting 5 threads, SciPy OpenBLAS 1, despite Python-level environment assignments. The startup environment must set OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, MKL_NUM_THREADS=1 before launching Python. Same code, protocol, methods, seeds and timing repeats; original run retained. The corrected run is the protocol-compliant primary; runs are not independent samples. No selection or parameter adjustment after examining the first run.
