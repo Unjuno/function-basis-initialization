@@ -1,0 +1,145 @@
+{
+  "status": "posthoc mechanism diagnostic, 24 independent initial states, no training",
+  "repeats": 7,
+  "timed": "direction from precomputed h,a,r,g,damping; J build, Gram build, solves included; structured recomputes input Gram each call",
+  "rows": 504,
+  "max_relative_direction_error": 1.8696800779842622e-09,
+  "results": [
+    {
+      "width": 24,
+      "task": "smooth2",
+      "p": 97,
+      "n": 256,
+      "median_ms": {
+        "full": 0.23851,
+        "explicit_dual_rhs": 0.831256,
+        "kernel_exact": 1.272119
+      },
+      "kernel_over_full": 5.53877870904539,
+      "kernel_over_explicit_dual_rhs": 1.6404807500112837,
+      "kernel_over_full_range": [
+        4.503517672215001,
+        5.54415812201051
+      ]
+    },
+    {
+      "width": 24,
+      "task": "interaction8",
+      "p": 241,
+      "n": 256,
+      "median_ms": {
+        "full": 0.99475,
+        "explicit_dual_rhs": 1.174135,
+        "kernel_exact": 1.297078
+      },
+      "kernel_over_full": 1.3695735937533113,
+      "kernel_over_explicit_dual_rhs": 1.1854370132278402,
+      "kernel_over_full_range": [
+        1.1004364453566695,
+        1.4061714061416362
+      ]
+    },
+    {
+      "width": 96,
+      "task": "smooth2",
+      "p": 385,
+      "n": 256,
+      "median_ms": {
+        "full": 1.544746,
+        "explicit_dual_rhs": 1.320672,
+        "kernel_exact": 1.551696
+      },
+      "kernel_over_full": 1.0709010241628034,
+      "kernel_over_explicit_dual_rhs": 1.184029945104647,
+      "kernel_over_full_range": [
+        0.8965257053072964,
+        1.1180599482707758
+      ]
+    },
+    {
+      "width": 96,
+      "task": "interaction8",
+      "p": 961,
+      "n": 256,
+      "median_ms": {
+        "full": 2.800819,
+        "explicit_dual_rhs": 2.498302,
+        "kernel_exact": 1.514201
+      },
+      "kernel_over_full": 0.5425423367590007,
+      "kernel_over_explicit_dual_rhs": 0.5887678044834797,
+      "kernel_over_full_range": [
+        0.4841194786490049,
+        0.5801013533744536
+      ]
+    },
+    {
+      "width": 384,
+      "task": "smooth2",
+      "p": 1537,
+      "n": 256,
+      "median_ms": {
+        "full": 4.111822,
+        "explicit_dual_rhs": 3.548749,
+        "kernel_exact": 2.360875
+      },
+      "kernel_over_full": 0.5939308656843608,
+      "kernel_over_explicit_dual_rhs": 0.6651794759223603,
+      "kernel_over_full_range": [
+        0.5530033762098518,
+        0.6199003193049085
+      ]
+    },
+    {
+      "width": 384,
+      "task": "interaction8",
+      "p": 3841,
+      "n": 256,
+      "median_ms": {
+        "full": 9.590814,
+        "explicit_dual_rhs": 8.694939,
+        "kernel_exact": 2.51247
+      },
+      "kernel_over_full": 0.2668302313345034,
+      "kernel_over_explicit_dual_rhs": 0.2789046528487312,
+      "kernel_over_full_range": [
+        0.2360392450976157,
+        0.26721882000839553
+      ]
+    },
+    {
+      "width": 1536,
+      "task": "smooth2",
+      "p": 6145,
+      "n": 256,
+      "median_ms": {
+        "full": 13.263132,
+        "explicit_dual_rhs": 11.975562,
+        "kernel_exact": 6.758939
+      },
+      "kernel_over_full": 0.533993171240965,
+      "kernel_over_explicit_dual_rhs": 0.5605154897949675,
+      "kernel_over_full_range": [
+        0.48568568667070605,
+        0.538265462907243
+      ]
+    },
+    {
+      "width": 1536,
+      "task": "interaction8",
+      "p": 15361,
+      "n": 256,
+      "median_ms": {
+        "full": 33.020693,
+        "explicit_dual_rhs": 30.147207,
+        "kernel_exact": 6.835404
+      },
+      "kernel_over_full": 0.21374742826383272,
+      "kernel_over_explicit_dual_rhs": 0.22804305385214516,
+      "kernel_over_full_range": [
+        0.1850421876081498,
+        0.2186861005440739
+      ]
+    }
+  ]
+}
