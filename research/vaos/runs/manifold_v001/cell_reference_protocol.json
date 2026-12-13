@@ -1,0 +1,20 @@
+{
+  "status": "local fixed protocol before fits; not external preregistration",
+  "shapes": [[1,1,64,1024],[1,2,64,1024],[1,3,32,1024],[2,1,64,1024],[2,2,32,1024],[2,2,64,1024],[2,3,32,1024],[8,2,32,512],[8,2,64,1024],[1,2,32,256],[2,2,32,256],[8,1,16,256]],
+  "shape_order":"input dimension, hidden depth, width, batch size",
+  "development_seeds":[8601,8602,8603],
+  "confirmation_seeds":[8701,8702,8703,8704,8705,8706,8707,8708,8709,8710,8711,8712,8713,8714,8715,8716],
+  "fixed_repeats":3,
+  "methods":["dense","kernel","cell","route"],
+  "baseline":"per shape choose dense or kernel by development median; freeze. dense solves smaller primal/dual; kernel uses exact layerwise SYRK dual.",
+  "compression":"group packed full hidden masks; identity for group <= d+1, thin QR of augmented X otherwise, no numerical rank truncation; project activations, residual and bias; use constant backward signals. route uses compressed solve if k<=0.6*n and k<=0.8*p, otherwise frozen baseline.",
+  "damping":"mu=0.1*trace(JJ^T)/p+1e-8",
+  "primary":"route vs frozen baseline: 16 independent seed blocks across 12 fixed shapes; geometric mean time ratio <=0.8 and all relative direction errors <=1e-7; one-sided exact CP 95% lower>0.5 PASS, upper<0.5 FAIL else UNCERTAIN. timing includes forward/backward/damping/grouping/solve/direction.",
+  "learning_shapes":[[1,2,64,1024],[1,3,32,1024],[2,2,32,1024]],
+  "learning_tasks":["smooth1","hinge1","smooth2"],
+  "learning_seeds":[8801,8802,8803,8804,8805,8806,8807,8808,8809,8810,8811,8812,8813,8814,8815,8816],
+  "learning_repeats":2,"learning_budget":0.20,"learning_target":0.1,
+  "learning_primary":"separate focused confirmation: seed block across 3 fixed task/shape pairs, median time/test across repeats, hit requires both; geometric mean capped arrival ratio <=0.8, final test ratio<=1, hit count no lower, no bad; one-sided CP 95%, separate endpoint.",
+  "learning_details":"train n, val256,test1024 uniform[-1,1]; normalize from train only; fixed damping; Armijo 1e-4,12 halvings,max200 updates, stop after3 failed searches; validation each update, exclude setup/final test, discard update finishing after budget. No hyperparameter tuning.",
+  "audit":"verify exact direction on every fixed state; verify projected J^T J and J^T r and finite differences on independent small examples; save and re-evaluate learning weights. No new mathematical primitive or external reproduction claim."
+}

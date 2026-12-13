@@ -1,0 +1,107 @@
+{
+  "fixed_confirm_records": 3600,
+  "fixed_development_records": 540,
+  "learning_records": 240,
+  "fixed": {
+    "successes": 10,
+    "n": 12,
+    "one_sided95_lower": 0.5618945648846887,
+    "one_sided95_upper": 0.9695398343408628,
+    "verdict": "PASS",
+    "warm_ratio": {
+      "median": 0.7606631079184987,
+      "min": 0.6976001342552556,
+      "max": 0.8227330835513609
+    },
+    "cold_ratio": {
+      "median": 0.9965253341443135,
+      "min": 0.9264147281432148,
+      "max": 1.1017553561125453
+    },
+    "param_ratio": {
+      "median": 1.1403072075474134,
+      "min": 1.079906821551668,
+      "max": 1.195249584586408
+    },
+    "max_rel_direction": 3.4132451089301923e-13,
+    "max_cert": 2.5855712451880264e-13,
+    "fallbacks": 0,
+    "all_conditions_ratio": {
+      "median": 0.9993591054747668,
+      "min": 0.14074130520347194,
+      "max": 4.791047260571824
+    },
+    "cold_successes": 0
+  },
+  "learning": {
+    "successes": 11,
+    "n": 12,
+    "one_sided95_lower": 0.6613193315659674,
+    "one_sided95_upper": 0.9957346812224394,
+    "verdict": "PASS",
+    "time_ratio": {
+      "median": 0.7075223673099849,
+      "min": 0.5976190648823317,
+      "max": 0.8756125672867919
+    },
+    "test_ratio": {
+      "median": 0.4292060457985284,
+      "min": 0.30392967236662005,
+      "max": 1.0130992185263437
+    },
+    "hits_baseline": 60,
+    "hits_manifold": 60,
+    "bad": 0,
+    "max_cert": 6.528168136740158e-11,
+    "fallbacks": 0,
+    "max_overshoot": 0.0213160389999757
+  },
+  "baseline_choices": {
+    "kernel": 20,
+    "cell": 10
+  },
+  "route_counts": {
+    "affine": {
+      "cell": 0,
+      "kernel": 0,
+      "manifold_cell": 37,
+      "param": 71
+    },
+    "curved": {
+      "cell": 0,
+      "kernel": 108,
+      "manifold_cell": 0,
+      "param": 0
+    },
+    "full": {
+      "cell": 0,
+      "kernel": 36,
+      "manifold_cell": 0,
+      "param": 0
+    },
+    "noisy": {
+      "cell": 11,
+      "kernel": 97,
+      "manifold_cell": 0,
+      "param": 0
+    }
+  },
+  "rank_by_family": {
+    "affine": {
+      "min": 2,
+      "max": 5
+    },
+    "curved": {
+      "min": 9,
+      "max": 129
+    },
+    "full": {
+      "min": 9,
+      "max": 129
+    },
+    "noisy": {
+      "min": 9,
+      "max": 129
+    }
+  }
+}
