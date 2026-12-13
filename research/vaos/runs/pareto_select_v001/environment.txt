@@ -1,0 +1,8 @@
+python=3.13.5
+numpy=2.3.5
+scipy=1.17.0
+platform=Linux-6.18.64-x86_64-with-glibc2.41
+CPU=AMD EPYC 9V74 80-Core Processor (reported); 5 logical visible, cgroup 4 CPUs
+float64; 4 worker processes; 1 BLAS thread (confirmation runs)
+observed MHz=2596.128 (nonfixed)
+train=768; split=384; test=1024/512

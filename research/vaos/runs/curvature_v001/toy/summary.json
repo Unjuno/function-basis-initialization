@@ -1,0 +1,1256 @@
+{
+  "study": "curvature-direction-toy-v001",
+  "protocol_sha256": "a70c8c096ee4db319e2f43583d55e77bdb11565f6c9752134c045c86636d2619",
+  "source_sha256": "dc8a83f2f17fd01a4c94e862269bf0a5505185e9f13e712800fe73cf2f538d7f",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "dtype": "float64",
+    "blas": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ],
+    "dimension": 32,
+    "batch": "analytic scalar quadratic objective; no sampled batch",
+    "known_H_acquisition_cost_included": false,
+    "preconditioner_setup_and_solve_cost_included": true,
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "observed_cpu_MHz": 2299.998
+  },
+  "development_fits": 480,
+  "confirmation_fits": 720,
+  "independent_confirmation_base_problems": 72,
+  "confirmation_coordinate_representations": 144,
+  "diagnostic_trajectory_fits": 30,
+  "selected": {
+    "1": {
+      "aligned": {
+        "gd": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.771200436031759e-33
+        },
+        "momentum09": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.771200436031759e-33
+        },
+        "diagonal": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.771200436031759e-33
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.9129678426367643e-32
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 4.125942230928294e-30
+        }
+      },
+      "rotated": {
+        "gd": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.5543150144899637e-30
+        },
+        "momentum09": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 1.5543150144899637e-30
+        },
+        "diagonal": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 2.8529048110185574e-30
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 2.7931035468272132e-30
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 1.0,
+          "development_median_relative_final_loss": 6.393736835085323e-30
+        }
+      }
+    },
+    "100": {
+      "aligned": {
+        "gd": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 218.0,
+          "development_median_relative_final_loss": 9.893529965382108e-07
+        },
+        "momentum09": {
+          "alpha": 0.5,
+          "development_median_censored_hit_step": 122.5,
+          "development_median_relative_final_loss": 6.913868707209096e-07
+        },
+        "diagonal": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 2.0,
+          "development_median_relative_final_loss": 1.7040619205114043e-09
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 2.0,
+          "development_median_relative_final_loss": 1.7040619205114703e-09
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.0011179730193726684
+        }
+      },
+      "rotated": {
+        "gd": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 218.0,
+          "development_median_relative_final_loss": 9.89352996538216e-07
+        },
+        "momentum09": {
+          "alpha": 0.5,
+          "development_median_censored_hit_step": 122.5,
+          "development_median_relative_final_loss": 6.913868707208925e-07
+        },
+        "diagonal": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 190.5,
+          "development_median_relative_final_loss": 9.819841959520155e-07
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 2.0,
+          "development_median_relative_final_loss": 1.7040619205113753e-09
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.0011179730193726796
+        }
+      }
+    },
+    "10000": {
+      "aligned": {
+        "gd": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.00037158132960307504
+        },
+        "momentum09": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 5.022186962640173e-06
+        },
+        "diagonal": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 4.0,
+          "development_median_relative_final_loss": 2.770420018892256e-07
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 4.0,
+          "development_median_relative_final_loss": 2.770420018892256e-07
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.014102819989931223
+        }
+      },
+      "rotated": {
+        "gd": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.0003715813296030745
+        },
+        "momentum09": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 5.022186962640429e-06
+        },
+        "diagonal": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.0003194121186023066
+        },
+        "full": {
+          "alpha": 1.0,
+          "development_median_censored_hit_step": 4.0,
+          "development_median_relative_final_loss": 2.7704200188953415e-07
+        },
+        "scrambled_eigenvectors": {
+          "alpha": 1.8,
+          "development_median_censored_hit_step": 601.0,
+          "development_median_relative_final_loss": 0.014102819989931332
+        }
+      }
+    }
+  },
+  "summaries": [
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 2.1313989923001474e-33,
+      "median_effective_condition": 1.0,
+      "median_setup_ms": 0.031677500000000004,
+      "median_updates_ms": 0.009910000000000002,
+      "median_total_ms": 0.041517500000000006,
+      "min_total_ms": 0.035206,
+      "max_total_ms": 0.073169,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 2.1313989923001474e-33,
+      "median_effective_condition": 1.0,
+      "median_setup_ms": 0.037777,
+      "median_updates_ms": 0.012318500000000001,
+      "median_total_ms": 0.049870000000000005,
+      "min_total_ms": 0.037494000000000006,
+      "max_total_ms": 0.232007,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 2.1313989923001474e-33,
+      "median_effective_condition": 1.0,
+      "median_setup_ms": 0.05223800000000001,
+      "median_updates_ms": 0.012506500000000002,
+      "median_total_ms": 0.0654335,
+      "min_total_ms": 0.050288000000000006,
+      "max_total_ms": 0.471463,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 1.8646320106416862e-32,
+      "median_effective_condition": 1.0,
+      "median_setup_ms": 0.07209650000000002,
+      "median_updates_ms": 0.023975,
+      "median_total_ms": 0.0979055,
+      "min_total_ms": 0.082625,
+      "max_total_ms": 0.313647,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 4.0817498482815836e-30,
+      "median_effective_condition": 1.0000000000000036,
+      "median_setup_ms": 0.226525,
+      "median_updates_ms": 0.028529500000000003,
+      "median_total_ms": 0.25781100000000007,
+      "min_total_ms": 0.185892,
+      "max_total_ms": 0.570663,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 4.1575294600163466e-30,
+      "median_effective_condition": 1.0000000000000036,
+      "median_setup_ms": 0.0573415,
+      "median_updates_ms": 0.0114635,
+      "median_total_ms": 0.068567,
+      "min_total_ms": 0.052552,
+      "max_total_ms": 0.112263,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 4.1575294600163466e-30,
+      "median_effective_condition": 1.0000000000000036,
+      "median_setup_ms": 0.053353000000000005,
+      "median_updates_ms": 0.012401000000000002,
+      "median_total_ms": 0.06580649999999999,
+      "min_total_ms": 0.053754,
+      "max_total_ms": 0.284973,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 3.6647635861093604e-30,
+      "median_effective_condition": 1.0000000000000033,
+      "median_setup_ms": 0.06980850000000001,
+      "median_updates_ms": 0.012621,
+      "median_total_ms": 0.0831215,
+      "min_total_ms": 0.069035,
+      "max_total_ms": 0.129808,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 2.0423711967203958e-30,
+      "median_effective_condition": 1.0000000000000029,
+      "median_setup_ms": 0.10077,
+      "median_updates_ms": 0.025584000000000003,
+      "median_total_ms": 0.126245,
+      "min_total_ms": 0.09200900000000001,
+      "max_total_ms": 0.325608,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 1.0,
+      "min_censored_hit_step": 1,
+      "max_censored_hit_step": 1,
+      "median_relative_final_loss": 7.495144487741925e-30,
+      "median_effective_condition": 1.000000000000005,
+      "median_setup_ms": 0.23663800000000001,
+      "median_updates_ms": 0.027991000000000002,
+      "median_total_ms": 0.26544350000000005,
+      "min_total_ms": 0.21437000000000003,
+      "max_total_ms": 0.455793,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 194.5,
+      "min_censored_hit_step": 147,
+      "max_censored_hit_step": 251,
+      "median_relative_final_loss": 9.746090939661036e-07,
+      "median_effective_condition": 100.0,
+      "median_setup_ms": 0.054004,
+      "median_updates_ms": 1.3918365000000001,
+      "median_total_ms": 1.4450325000000002,
+      "min_total_ms": 1.033604,
+      "max_total_ms": 1.924662,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 0.5,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 121.0,
+      "min_censored_hit_step": 112,
+      "max_censored_hit_step": 125,
+      "median_relative_final_loss": 7.827576860800067e-07,
+      "median_effective_condition": 100.0,
+      "median_setup_ms": 0.055875,
+      "median_updates_ms": 0.9925590000000001,
+      "median_total_ms": 1.0615855,
+      "min_total_ms": 0.928883,
+      "max_total_ms": 1.450515,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 2.0,
+      "min_censored_hit_step": 2,
+      "max_censored_hit_step": 2,
+      "median_relative_final_loss": 7.214268989204646e-10,
+      "median_effective_condition": 1.0222127806354315,
+      "median_setup_ms": 0.08347500000000001,
+      "median_updates_ms": 0.0221065,
+      "median_total_ms": 0.10838900000000001,
+      "min_total_ms": 0.07506399999999999,
+      "max_total_ms": 0.196586,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 2.0,
+      "min_censored_hit_step": 2,
+      "max_censored_hit_step": 2,
+      "median_relative_final_loss": 7.21426898920479e-10,
+      "median_effective_condition": 1.0222127806354318,
+      "median_setup_ms": 0.1125965,
+      "median_updates_ms": 0.0420925,
+      "median_total_ms": 0.15533050000000004,
+      "min_total_ms": 0.095236,
+      "max_total_ms": 0.458187,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.0007236076236108093,
+      "median_effective_condition": 1158.841584300152,
+      "median_setup_ms": 0.32669450000000005,
+      "median_updates_ms": 8.6912115,
+      "median_total_ms": 9.044705,
+      "min_total_ms": 7.805007,
+      "max_total_ms": 12.866674000000001,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 194.5,
+      "min_censored_hit_step": 147,
+      "max_censored_hit_step": 251,
+      "median_relative_final_loss": 9.746090939661076e-07,
+      "median_effective_condition": 99.99999999999999,
+      "median_setup_ms": 0.087012,
+      "median_updates_ms": 1.3778505,
+      "median_total_ms": 1.471543,
+      "min_total_ms": 1.053736,
+      "max_total_ms": 2.072188,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 0.5,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 121.0,
+      "min_censored_hit_step": 112,
+      "max_censored_hit_step": 125,
+      "median_relative_final_loss": 7.827576860800008e-07,
+      "median_effective_condition": 99.99999999999999,
+      "median_setup_ms": 0.09411800000000001,
+      "median_updates_ms": 0.9888455,
+      "median_total_ms": 1.0712665000000001,
+      "min_total_ms": 0.941633,
+      "max_total_ms": 1.452272,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 184.5,
+      "min_censored_hit_step": 127,
+      "max_censored_hit_step": 220,
+      "median_relative_final_loss": 9.753759570022139e-07,
+      "median_effective_condition": 92.15325754930691,
+      "median_setup_ms": 0.11277250000000001,
+      "median_updates_ms": 1.303797,
+      "median_total_ms": 1.447079,
+      "min_total_ms": 1.0276340000000002,
+      "max_total_ms": 1.824298,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 2.0,
+      "min_censored_hit_step": 2,
+      "max_censored_hit_step": 2,
+      "median_relative_final_loss": 7.214268989208548e-10,
+      "median_effective_condition": 1.0222127806354315,
+      "median_setup_ms": 0.17755400000000002,
+      "median_updates_ms": 0.0454135,
+      "median_total_ms": 0.2296825,
+      "min_total_ms": 0.134916,
+      "max_total_ms": 0.344024,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.0007236076236108027,
+      "median_effective_condition": 1158.8415843001449,
+      "median_setup_ms": 0.369655,
+      "median_updates_ms": 8.6403465,
+      "median_total_ms": 9.0718145,
+      "min_total_ms": 7.72365,
+      "max_total_ms": 9.904654,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.00048614386169876646,
+      "median_effective_condition": 10000.0,
+      "median_setup_ms": 0.06369599999999999,
+      "median_updates_ms": 4.1228110000000004,
+      "median_total_ms": 4.18415,
+      "min_total_ms": 3.6434990000000003,
+      "max_total_ms": 4.916431,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 1,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 552,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 6.147317079272738e-06,
+      "median_effective_condition": 10000.0,
+      "median_setup_ms": 0.0629755,
+      "median_updates_ms": 4.9016945000000005,
+      "median_total_ms": 4.965652500000001,
+      "min_total_ms": 4.440462,
+      "max_total_ms": 5.787344000000001,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 4.0,
+      "min_censored_hit_step": 3,
+      "max_censored_hit_step": 5,
+      "median_relative_final_loss": 4.322703696258083e-07,
+      "median_effective_condition": 2.215423114660372,
+      "median_setup_ms": 0.08222750000000001,
+      "median_updates_ms": 0.037069000000000005,
+      "median_total_ms": 0.12411450000000002,
+      "min_total_ms": 0.079821,
+      "max_total_ms": 0.25966100000000003,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 4.0,
+      "min_censored_hit_step": 3,
+      "max_censored_hit_step": 5,
+      "median_relative_final_loss": 4.322703696258081e-07,
+      "median_effective_condition": 2.215423114660372,
+      "median_setup_ms": 0.12037500000000001,
+      "median_updates_ms": 0.066473,
+      "median_total_ms": 0.195966,
+      "min_total_ms": 0.10704000000000001,
+      "max_total_ms": 1.020897,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.020026663196248826,
+      "median_effective_condition": 2067549.8701000807,
+      "median_setup_ms": 0.343032,
+      "median_updates_ms": 8.5297295,
+      "median_total_ms": 8.9241605,
+      "min_total_ms": 8.088846,
+      "max_total_ms": 10.442564,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "method": "gd",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.0004861438616987694,
+      "median_effective_condition": 9999.999999999905,
+      "median_setup_ms": 0.095679,
+      "median_updates_ms": 4.2583875,
+      "median_total_ms": 4.376695,
+      "min_total_ms": 3.723221,
+      "max_total_ms": 4.747181,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "method": "momentum09",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 1,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 552,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 6.147317079272898e-06,
+      "median_effective_condition": 9999.999999999905,
+      "median_setup_ms": 0.0939855,
+      "median_updates_ms": 4.824873,
+      "median_total_ms": 4.9376185,
+      "min_total_ms": 4.362483,
+      "max_total_ms": 5.796538,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "method": "diagonal",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.0003481632809747793,
+      "median_effective_condition": 8190.312749050821,
+      "median_setup_ms": 0.120042,
+      "median_updates_ms": 4.3445599999999995,
+      "median_total_ms": 4.480474,
+      "min_total_ms": 4.067373,
+      "max_total_ms": 5.450982,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "method": "full",
+      "n": 24,
+      "alpha": 1.0,
+      "successes": 24,
+      "divergences": 0,
+      "median_censored_hit_step": 4.0,
+      "min_censored_hit_step": 3,
+      "max_censored_hit_step": 5,
+      "median_relative_final_loss": 4.322703696257522e-07,
+      "median_effective_condition": 2.215423114660301,
+      "median_setup_ms": 0.15823600000000002,
+      "median_updates_ms": 0.0760215,
+      "median_total_ms": 0.229927,
+      "min_total_ms": 0.16101400000000002,
+      "max_total_ms": 0.41596000000000005,
+      "median_total_time_is_time_to_target": true,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "method": "scrambled_eigenvectors",
+      "n": 24,
+      "alpha": 1.8,
+      "successes": 0,
+      "divergences": 0,
+      "median_censored_hit_step": 601.0,
+      "min_censored_hit_step": 601,
+      "max_censored_hit_step": 601,
+      "median_relative_final_loss": 0.020026663196248688,
+      "median_effective_condition": 2067549.870136246,
+      "median_setup_ms": 0.372443,
+      "median_updates_ms": 8.517575,
+      "median_total_ms": 8.918147500000002,
+      "min_total_ms": 8.031494,
+      "max_total_ms": 15.05678,
+      "median_total_time_is_time_to_target": false,
+      "total_time_caveat": "For failures this is consumed budget time, not a successful time-to-target; interpret jointly with success counts."
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 0,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 2.23668163699751,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 1,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 2.0663233977175497,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 1,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.5967078611074956,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 23,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 0.39902540467240455,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 0,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.8714545862979004,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 2,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.9006999026056,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 0,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.4334233227293878,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 1,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 19,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 0.4672239393914067,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.01028284430346286,
+      "median_paired_consumed_total_time_ratio": 0.11892103628120645,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.01652892561983471,
+      "median_paired_consumed_total_time_ratio": 0.15173046197265172,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 1,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.4653698247496232,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0033277870216306157,
+      "median_paired_consumed_total_time_ratio": 0.01676510832384627,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.01028284430346286,
+      "median_paired_consumed_total_time_ratio": 0.15432960185229436,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.01652892561983471,
+      "median_paired_consumed_total_time_ratio": 0.18809743775233356,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.010846560846560847,
+      "median_paired_consumed_total_time_ratio": 0.15674420998633698,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 100,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0033277870216306157,
+      "median_paired_consumed_total_time_ratio": 0.024297166767180474,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.04566556587735132,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.03898367072041606,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 0,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.0,
+        0.14247359772252563
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 2,
+      "median_paired_censored_step_ratio": 1.0,
+      "median_paired_consumed_total_time_ratio": 1.6901370067369565,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "aligned",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.021783304049251724,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "gd",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.05336728306166395,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "momentum09",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.045616060274749196,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "diagonal",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.04856128500170076,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    },
+    {
+      "condition": 10000,
+      "orientation": "rotated",
+      "candidate": "full",
+      "reference": "scrambled_eigenvectors",
+      "n": 24,
+      "at_least_20pct_fewer_censored_updates_and_success": 24,
+      "descriptive_95pct_exact_interval_for_step_event": [
+        0.8575264022774743,
+        1.0
+      ],
+      "at_least_20pct_less_consumed_total_time_and_success": 24,
+      "median_paired_censored_step_ratio": 0.0066555740432612314,
+      "median_paired_consumed_total_time_ratio": 0.025974815070367245,
+      "warning": "A baseline failure is right censored at600 updates; the reported step ratio uses its assigned601 marker, not its unknown actual hitting time. Time ratios to failures compare consumed budgets."
+    }
+  ],
+  "validation": {
+    "gradient_finite_difference_max_relative_error": 6.950781007104174e-10,
+    "full_vs_scrambled_max_relative_eigenvalue_error": 1.3309366928573288e-15,
+    "cholesky_solve_max_relative_residual": 9.648162129065381e-14,
+    "orthogonal_pair_max_normalized_trajectory_loss_difference": 2.0864516322692515e-14,
+    "aligned_diagonal_vs_full_max_normalized_trajectory_loss_difference": 4.0618356160975134e-19,
+    "rotation_orthogonality_max_spectral_error": 1.5469878568734108e-15,
+    "orthogonal_invariance_comparisons": 12,
+    "diagnostic_trajectory_runs": 30,
+    "explicit_matrix_inverse_calls": 0,
+    "PASS": true
+  },
+  "total_measured_fit_seconds": 2.853439395,
+  "wall_seconds": 2.992705254999237,
+  "limitations": [
+    "Exact analytic Hessian is supplied; acquiring it from a real model is not timed.",
+    "Maximum generalized eigenvalue is also known through an included eigensolve for LR normalization. This is an oracle mechanism experiment.",
+    "Initial-loss-relative target and independent development tuning are used; no optimum is provided to update algorithms.",
+    "For failed methods, consumed wall time is not a time to successful accuracy.",
+    "Aligned and rotated views of a case are dependent; methods and tuning repeats are not additional independent data.",
+    "CPU timings are local implementation observations, not a universal complexity claim; submillisecond runs are sensitive to noise.",
+    "Cellwise confidence intervals are descriptive without a simultaneous multiple-comparison correction."
+  ]
+}

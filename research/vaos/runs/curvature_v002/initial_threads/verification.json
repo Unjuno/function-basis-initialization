@@ -1,0 +1,12 @@
+{
+  "saved_models": 1568,
+  "mse_checks": 4704,
+  "max_abs_mse": 1.1657341758564144e-15,
+  "max_relative_mse_floor_1e_12": 2.668673546831134e-11,
+  "solve_checks": 32,
+  "max_relative_direction_difference": 1.29049642822005e-10,
+  "max_relative_linear_residual": 4.561271325133824e-11,
+  "descent": 32,
+  "fixed20_replay_pairs": 112,
+  "max_weight_replay_difference": 0.0
+}

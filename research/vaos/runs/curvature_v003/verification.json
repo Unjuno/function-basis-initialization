@@ -1,0 +1,17 @@
+{
+  "fits": 1280,
+  "independent_prediction_mse_checks": 3840,
+  "max_abs_mse_difference": 8.881784197001252e-16,
+  "algebra_states": 48,
+  "max_relative_errors": {
+    "jvp": 7.818412400891938e-16,
+    "vjp": 1.3317708308213505e-15,
+    "kernel": 3.767553965717112e-16,
+    "direction": 1.2203115299141225e-08,
+    "direct_residual": 1.6156246286999858e-09,
+    "analytic_residual": 3.301489488725492e-09
+  },
+  "independent_success_count_checks": 15,
+  "frozen_hashes": "PASS",
+  "status": "PASS"
+}

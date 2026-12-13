@@ -1,0 +1,18 @@
+{
+  "status": "supplementary deterministic verification; no training-data adaptation",
+  "theta": 2.0943951023931953,
+  "a": 1.0,
+  "k": 1.0,
+  "g": 9.81,
+  "X": 1.2283696986087564,
+  "Y_down": 1.4999999999999998,
+  "gravity_cycloid_seconds": 0.6686888935702158,
+  "gravity_straight_seconds": 0.7147674967725018,
+  "gravity_time_reduction_fraction": 0.06446656207837065,
+  "overdamped_cycloid_time": 2.7725887222397807,
+  "overdamped_straight_time": 2.5059280776401116,
+  "overdamped_time_increase_fraction": 0.10641193056537745,
+  "overdamped_analytic_time": 2.7725887222397803,
+  "quadrature_estimated_absolute_error": 2.569352788855931e-13,
+  "units": "Gravity: a=1 m, g=9.81 m/s^2, seconds. Overdamped: a=1 length unit, k=1 length/time, time units."
+}

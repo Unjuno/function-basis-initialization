@@ -1,0 +1,104 @@
+{
+  "name": "VAOS Cycloid Interpretations v001",
+  "created_user_date": "2026-12-12 Asia/Tokyo",
+  "purpose": "Separate activation graph, scalar loss transformation, parameter coordinate and optimization time hypotheses.",
+  "preregistration_scope": "Local protocol committed before development and confirmation; not external preregistration.",
+  "tasks": [
+    "smooth2",
+    "hinge2",
+    "interaction8",
+    "oscillation2"
+  ],
+  "network": "one hidden layer width24, linear scalar output, trainable biases, no weight decay or gradient clipping",
+  "dtype": "float64",
+  "train": 256,
+  "validation": 256,
+  "test": 1024,
+  "batch": 256,
+  "steps": 600,
+  "eval_interval": 10,
+  "dev_seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "confirm_seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+  ],
+  "learning_rates": [
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "selection": "Separate per method and task, minimize median capped validation hitting steps over four development seeds; tie-break by median final validation MSE, then lower LR. No confirmation-based tuning.",
+  "activation_methods": [
+    "relu",
+    "leaky_relu",
+    "softplus",
+    "quadratic_smooth",
+    "hermite_matched",
+    "cycloid_arc",
+    "cycloid_ease"
+  ],
+  "activation_constants": {
+    "leaky_slope": 0.05,
+    "softplus_beta": 4.0,
+    "smooth_a": 0.5
+  },
+  "optimizer_methods": [
+    "momentum",
+    "loss_cycloid_half",
+    "loss_cycloid_exact",
+    "coordinate_cycloid_half",
+    "lr_cosine",
+    "lr_cycloid_x"
+  ],
+  "optimizer_constants": {
+    "momentum_beta": 0.9,
+    "loss_scale": "initial training MSE",
+    "coordinate_rho": 0.5
+  },
+  "lr_cosine": "multiplier 1+cos(pi*t/(T-1)), t=0,...,T-1, discrete mean normalized to 1",
+  "lr_cycloid_x": "solve theta-sin(theta)=pi*t/(T-1), theta in [0,pi]; multiplier 1+cos(theta), discrete mean normalized to1",
+  "common_initialization": "Same matrices for all activations; same effective matrices for all ReLU optimizer variants. Initial network functions differ across activations.",
+  "primary_target": "validation normalized MSE <= 0.1 at scheduled evaluations",
+  "secondary_target": "training normalized MSE <= 0.1",
+  "censoring": "first hit or steps+1 if not reached; always report hit rate, cap-proxy not uncensored convergence time",
+  "evidence_unit": "16 independent random seeds for fixed four task types; task populations and real-data generalization not inferred.",
+  "speed_hypothesis": "Candidate vs ReLU has >=20% lower geometric-mean capped validation hitting steps across four tasks for more than half of seed blocks; candidate final test geometric mean MSE must be no worse.",
+  "acceptance": "Screening only; exact Clopper-Pearson one-sided bounds with Bonferroni 0.05/8 for seven cycloid-derived candidates (one slot conservatively reserved). PASS if lower>0.5, FAIL if upper<0.5, otherwise UNCERTAIN. Each successful seed must meet speed and final-test no-harm criteria.",
+  "cycloid_candidates": [
+    "cycloid_arc",
+    "cycloid_ease",
+    "loss_cycloid_half",
+    "loss_cycloid_exact",
+    "coordinate_cycloid_half",
+    "lr_cosine",
+    "lr_cycloid_x"
+  ],
+  "multiplicity_note": "Seven named cycloid candidates; conservative eight-comparison correction reserved before runs. Momentum is an established positive-control, not cycloid discovery.",
+  "wall_time": "Secondary implementation-dependent measurements, single-thread BLAS, separately benchmark per-update cost after parallel experiments to limit contention.",
+  "stopping": "Fixed budget, no significance-based early stopping. Finite-divergence cutoff loss>1e12 or nonfinite counts failure.",
+  "limitations": "Synthetic, small network, fixed smoothing width, finite LR grid; no claim all cycloid variants covered, no original theory of universal acceleration.",
+  "preexecution_amendment": "Before any fit: add cubic Hermite with exactly the same endpoints and endpoint slopes as cycloid arc; use exact Clopper-Pearson rather than approximate Wilson intervals.",
+  "ratio_pseudocount": "Capped hitting-step ratios use +0.5 for both methods to handle a potential step-zero hit; no threshold has been measured yet.",
+  "method_count": 13,
+  "preexecution_amendment_2": "Before any neural fit: correct cosine schedule denominator to T-1 matching the implemented endpoints; prioritize development hitting steps in LR selection because learning speed is the primary objective. Toy study uses its own separately frozen final-loss selection and reports speed-selection sensitivity separately."
+}

@@ -1,0 +1,9 @@
+dictionary {"fixed": {"gram_cond": 1.0, "max_amp": 12.453645220141146}, "coefficient": {"gram_cond": 1.0000000000000002, "max_amp": 97.85300552711223}, "metric": {"gram_cond": 1.0000000000000002, "max_amp": 26.885219439882974}, "stable_metric": {"gram_cond": 1.0000000000000004, "max_amp": 1.0199298869990074}, "stable_fixed": {"gram_cond": 1.0000000000000007, "max_amp": 0.9688441617103001}, "metric_ridge": {"gram_cond": 1.0000000000000002, "max_amp": 22.609370280865797}, "stable_metric_ridge": {"gram_cond": 1.0000000000000007, "max_amp": 1.0335598174358953}}
+dictionary seal 1d8f31679945353b5c0dcd3a1692d8d5faa4f4310a556826388b67f63394c021
+completed 64 seconds 4.94
+completed 128 seconds 9.41
+completed 192 seconds 13.76
+completed 256 seconds 18.35
+completed 320 seconds 22.87
+completed 384 seconds 27.5
+completed 448 seconds 31.98

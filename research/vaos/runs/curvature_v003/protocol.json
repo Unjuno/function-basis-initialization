@@ -1,0 +1,154 @@
+{
+  "name": "VAOS Curvature and Inertia v001",
+  "user_date": "2026-12-12 Asia/Tokyo",
+  "status": "local protocol fixed before new neural learning experiments, not external preregistration",
+  "source_reference_sha256": "5cc2bfd70536367f011a9e2ca92a0cb50fda284650ebe91d1004d7867175a59d",
+  "fixed_task_types": [
+    "smooth2",
+    "hinge2",
+    "interaction8",
+    "oscillation2"
+  ],
+  "architecture": "one hidden layer width24, ReLU fixed, scalar linear output, biases; 97 or241 parameters",
+  "data": "same four target functions as preceding study, fresh independently generated inputs and initializations; train256,val256,test1024; labels normalized using train only",
+  "development_seeds": [
+    301,
+    302,
+    303,
+    304
+  ],
+  "confirmation_seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020,
+    5021,
+    5022,
+    5023,
+    5024
+  ],
+  "confirmation_timing_repeats": 2,
+  "development_timing_repeats": 1,
+  "budget_seconds": 0.15,
+  "max_iterations": 100000,
+  "validation_target_mse": 0.1,
+  "validation_interval_updates": 1,
+  "methods": [
+    "gd",
+    "momentum",
+    "adam",
+    "gd_armijo",
+    "diag_gn",
+    "full_gn",
+    "cached_gn",
+    "cached_gn_momentum"
+  ],
+  "controls": [
+    "gd",
+    "momentum",
+    "adam",
+    "gd_armijo"
+  ],
+  "curvature_candidates": [
+    "diag_gn",
+    "full_gn",
+    "cached_gn",
+    "cached_gn_momentum"
+  ],
+  "configurations": {
+    "gd": [
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "momentum": [
+      0.003,
+      0.01,
+      0.03,
+      0.1
+    ],
+    "adam": [
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "gd_armijo": [
+      0.1,
+      0.3,
+      1.0,
+      3.0
+    ],
+    "diag_gn": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "full_gn": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "cached_gn": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "cached_gn_momentum": [
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ]
+  },
+  "config_meaning": "LR for controls; alpha for curvature damping lambda=alpha*trace(G)/p+1e-8, initial line-search step1",
+  "momentum_beta": 0.9,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_epsilon": 1e-08,
+  "gauss_newton": "G=2/n J^T J for MSE. Diagonal computed directly from squared Jacobian factors; no explicit dense J for diagonal method.",
+  "curvature_refresh": "diag_gn and full_gn every iteration; cached methods at completed-iteration indices0,10,20,... and after failed line search",
+  "linear_solver": "Cholesky factor and solve; never explicit inverse; numerical failure recorded and treated as failure",
+  "line_search": {
+    "c": 0.0001,
+    "shrink": 0.5,
+    "max_candidate_evaluations": 12,
+    "acceptance": "original training MSE satisfies Armijo inequality; no validation/test in acceptance",
+    "failure": "no move, reset momentum, force curvature refresh; stop after3 consecutive failed searches"
+  },
+  "curvature_momentum": "d0=-solve(G+lambdaI,g); candidate d=d0+.9*v where v is previous accepted displacement; if g dot d>=0 reset d=d0; accepted displacement becomes new v",
+  "zero_gradient_stop": "infinity norm of original gradient<=1e-10, equally for all methods; no success inferred without target attainment",
+  "nonfinite_failure": "loss nonfinite or >1e12; record numerical/divergence failure; capped hitting time and worst-case error for inference",
+  "budget_enforcement": "clock includes optimizer state setup, initial train/validation, gradients, J/G construction, factorization, solves, all rejected line-search forwards, and every validation monitor. Dataset generation, shared initialization, final test excluded. Commit a model only if its validation completes within deadline; discard over-budget proposal and retain preceding in-budget state. Record actual wall time and overshoot.",
+  "order": "single process BLAS1; no concurrent benchmark work; deterministic shuffled method/config order within each task,seed,repeat; warm all method branches first",
+  "development_selection": "per method and task minimize median capped hitting time over4devseeds; tie by median final validation MSE, then config. Use same dev criterion to choose best of4controls per task before confirmation.",
+  "confirmation_aggregation": "median of2timing repetitions per method,task,seed. Hit count requires BOTH repetitions to reach target in budget; numerical failure in either repetition disqualifies seed success. No extra statistical n from repeats. Paired4-task geometric ratios within each seed.",
+  "primary_success": "candidate capped-time geometric mean ratio vs fixed taskwise best control<=0.8 AND final-test-error geometric mean ratio<=1 AND candidate validation-hit count across4tasks>=control count; 1e-6sec common pseudocount in time ratios; 1e-15 error floor; numerical failure precludes success",
+  "primary_population": "random initialization/input draws on fixed four target types; not arbitrary functions or real-data population",
+  "primary_inference": "24 seed blocks, exact one-sided Clopper-Pearson, alpha=.05/4. PASS lower>0.5; FAIL upper<0.5; otherwise UNCERTAIN.",
+  "stopping": "fixed budget, no significance-based stopping. Numerical convergence/line-search-failure safeguards above.",
+  "replay": "save effective final parameters and completed-iteration count; deterministic replay disables wall deadline and stops at same completed count. Exact elapsed times and wall-limited final states cannot be presumed reproducible on a different CPU.",
+  "uncertainty": "timing repeat spread and actual budget overshoot reported; no normal k=2 conversion of exact binomial intervals; combined uncertainty not invented without model",
+  "limitations": "small synthetic fully batched CPU benchmark; full GN mechanism control, not novel scalable algorithm; no mini-batch/GPU/deep-network claims",
+  "preexecution_clarification": "Before any neural fit: specify both-repetition hit requirement, all12 line-search attempts, completed-iteration cache refresh, and failure handling. Independent implementation checks use fixed-iteration replay and fake clocks, not confirm data."
+}

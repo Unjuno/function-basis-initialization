@@ -1,0 +1,16 @@
+{
+  "confirmation_records": 1536,
+  "cases": 768,
+  "seed_blocks": 24,
+  "maximum_wall_seconds": 0.21485419500095304,
+  "maximum_overshoot_seconds": 0.06485419500095305,
+  "p95_overshoot_seconds": 0.0006191999997099684,
+  "max_committed_seconds": 0.14999969500058796,
+  "numerical_failures": 0,
+  "line_search_failures": 821,
+  "momentum_resets": 60,
+  "status_counts": {
+    "budget": 1307,
+    "line_search_stall": 229
+  }
+}

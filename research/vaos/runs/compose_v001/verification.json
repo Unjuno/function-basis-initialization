@@ -1,0 +1,8 @@
+{
+  "mse_checks": 98304,
+  "rank_checks": 98304,
+  "rank_fail": 0,
+  "wall_seconds": 31.396412509000015,
+  "max_abs_mse_diff": 2.2737367544323206e-13,
+  "max_rel_mse_diff": 2.5031206145901247e-14
+}

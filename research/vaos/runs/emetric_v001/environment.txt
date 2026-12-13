@@ -1,0 +1,2 @@
+AMD EPYC 9V74 80-Core Processor; observed 2596.128 MHz, not locked
+Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0; float64; BLAS=1 thread; train=768, inner=1024, outer=512.

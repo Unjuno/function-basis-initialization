@@ -1,0 +1,35 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dtype": "float64",
+  "batch": 256,
+  "blas": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "observed_cpu_mhz": "2299.998",
+  "clock_locked": false,
+  "source_sha256": "d65ab90c840e364a1091ebde9cf709dfde48b7cb4d112a4d60e1b77576d4b17c",
+  "protocol_sha256": "8eb232241c55da719846323d6f9874b3a5e91ff6ae997f2215096b237f8dffe7"
+}

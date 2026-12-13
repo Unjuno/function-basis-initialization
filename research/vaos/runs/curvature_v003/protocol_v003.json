@@ -1,0 +1,21 @@
+{
+ "id":"curvature-v003","status":"locally fixed before confirmation; not externally registered",
+ "tasks":["smooth2","hinge2","interaction8","oscillation2"],
+ "methods":["full","kernel_exact","cg_diag","cg_sketch32","dual_cache_pcg"],
+ "primary_candidates":["kernel_exact","cg_diag","cg_sketch32","dual_cache_pcg"],
+ "confirm":{"width":96,"seeds":[7301,7302,7303,7304,7305,7306,7307,7308,7309,7310,7311,7312,7313,7314,7315,7316,7317,7318,7319,7320,7321,7322,7323,7324],"repeats":2,"budget":0.08},
+ "small":{"width":24,"seeds":[7401,7402,7403,7404,7405,7406,7407,7408],"repeats":1,"budget":0.055},
+ "large":{"width":384,"seeds":[7501,7502,7503,7504,7505,7506,7507,7508],"repeats":1,"budget":0.12},
+ "target":0.1,"max_steps":2000,"batch":[256,256,1024],"dtype":"float64",
+ "lambda":"v001 selected alpha * current full GN diagonal mean + 1e-8; shared all arms; no new hyperparameter tuning",
+ "full":"previous direct explicit J primal if p<=n else dual Cholesky/Woodbury; all rows",
+ "kernel_exact":"analytic sample-space kernel using X X^T, a a^T, h h^T; dual direct solve, all rows; input Gram built within each timed fit",
+ "cg_diag":"current exact primal GN matvec via analytic JVP/VJP, current Jacobi preconditioner, zero start",
+ "cg_sketch32":"current exact primal GN matvec; old uniform 32-row sketch SPD Woodbury preconditioner, zero start; refresh at age8, after >12 PCG iterations or failed tolerance or line-search failure",
+ "dual_cache_pcg":"current exact dual GN matvec via analytic JVP/VJP; cached analytic full dual Cholesky as SPD preconditioner; same refresh rule; zero start",
+ "pcg":{"max_iters":24,"relative_tolerance":0.001,"max_age":8,"refresh_iterations":12,"verify_true_residual":true},
+ "line_search":"prior Armijo initial1, max12 evaluations; stop on 3 consecutive failures or gradient infinity norm <=1e-10",
+ "timing":"serial, BLAS libraries verified 1 thread before every stage; shuffled method order within seed/task/repeat; warmup excluded; input Gram, setup, gradient, all solves, PCG residual checks, line search and validation charged; discard updates completing after budget; final test and saving excluded",
+ "primary":"per seed aggregate 4 task ratios geometrically after medians of repeats; hit requires both repeats; capped time +1e-6 s ratio <=.8, test MSE floor1e-15 ratio <=1, no loss in hits, neither numerical failure; CP one-sided alpha=.0125 per candidate (4 comparisons); PASS lower>.5, FAIL upper<.5 otherwise UNCERTAIN. Also report direct kernel as stronger control descriptively. small and large exploratory.",
+ "limitations":"fixed synthetic tasks, CPU timing, fixed inherited damping, approximate CG cap not tuned; no external reproduction; no claim of new mathematical primitive"
+}

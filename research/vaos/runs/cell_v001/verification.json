@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "states": 27,
+  "finite_difference_components": 76896,
+  "projected_rows": 681,
+  "rank_deficient_compressed_cells": 18,
+  "saved_mse_checks": 576,
+  "frozen_source_protocol_hashes": "PASS",
+  "max_errors": {
+    "finite_difference": 2.438233752352119e-10,
+    "projected_j": 3.225979447858103e-16,
+    "normal_matrix": 6.567935920773362e-16,
+    "normal_rhs": 4.64395674533288e-16,
+    "kernel": 1.8389859998143418e-16,
+    "direction": 1.2401057004210498e-13,
+    "residual": 2.853706211704764e-14,
+    "saved_mse_absolute": 0.0
+  }
+}

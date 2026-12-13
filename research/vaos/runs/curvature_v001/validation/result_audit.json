@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "errors": [],
+  "development_records": 512,
+  "confirmation_records": 1536,
+  "distinct_confirmation_records": 1536,
+  "learning_curve_records": 24419,
+  "two_repeat_cases": 768,
+  "statistical_seed_blocks": 24,
+  "all_saved_models_reconstructed": 1536,
+  "maximum_saved_model_mse_scaled_difference": 0.0,
+  "maximum_initialization_difference": 0.0,
+  "deterministic_prefix_replays": [
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "gd",
+      "repeat": 0,
+      "completed_iterations": 1656,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "momentum",
+      "repeat": 0,
+      "completed_iterations": 1332,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "adam",
+      "repeat": 0,
+      "completed_iterations": 1325,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "gd_armijo",
+      "repeat": 0,
+      "completed_iterations": 746,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "diag_gn",
+      "repeat": 0,
+      "completed_iterations": 602,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "full_gn",
+      "repeat": 0,
+      "completed_iterations": 110,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "cached_gn",
+      "repeat": 0,
+      "completed_iterations": 214,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    },
+    {
+      "task": "interaction8",
+      "seed": 5001,
+      "method": "cached_gn_momentum",
+      "repeat": 0,
+      "completed_iterations": 136,
+      "max_parameter_difference": 0.0,
+      "test_mse_difference": 0.0
+    }
+  ],
+  "independently_selected_controls": {
+    "smooth2": "momentum",
+    "hinge2": "gd_armijo",
+    "interaction8": "momentum",
+    "oscillation2": "adam"
+  },
+  "independent_success_counts": {
+    "gd": 0,
+    "momentum": 1,
+    "adam": 8,
+    "gd_armijo": 0,
+    "diag_gn": 0,
+    "full_gn": 21,
+    "cached_gn": 17,
+    "cached_gn_momentum": 18
+  },
+  "independent_exact_bounds": {
+    "gd": {
+      "lower": 0.0,
+      "upper": 0.16688570980489756,
+      "verdict": "CONTROL"
+    },
+    "momentum": {
+      "lower": 0.0005239786005266814,
+      "upper": 0.23793316215598698,
+      "verdict": "CONTROL"
+    },
+    "adam": {
+      "lower": 0.1383580299253138,
+      "upper": 0.581269296267759,
+      "verdict": "CONTROL"
+    },
+    "gd_armijo": {
+      "lower": 0.0,
+      "upper": 0.16688570980489756,
+      "verdict": "CONTROL"
+    },
+    "diag_gn": {
+      "lower": 0.0,
+      "upper": 0.16688570980489756,
+      "verdict": "FAIL"
+    },
+    "full_gn": {
+      "lower": 0.6476287756857649,
+      "upper": 0.9795837536458697,
+      "verdict": "PASS"
+    },
+    "cached_gn": {
+      "lower": 0.46043615067823895,
+      "upper": 0.8898310462016745,
+      "verdict": "UNCERTAIN"
+    },
+    "cached_gn_momentum": {
+      "lower": 0.5038881004517657,
+      "upper": 0.9161099612598311,
+      "verdict": "PASS"
+    }
+  },
+  "maximum_committed_seconds": 0.14999969500058796,
+  "maximum_overshoot_seconds": 0.06485419500095305,
+  "scope": "Same-environment saved-output audit and deterministic prefix replay; wall timings are not reproduced and no external replication is claimed."
+}

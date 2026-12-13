@@ -1,0 +1,13 @@
+{
+  "replayed_models": 240,
+  "replayed_mse": 720,
+  "max_mse_abs_error": 9.974659986866641e-17,
+  "fresh_explicit_states": 90,
+  "max_explicit_direction_relative_error": 1.8527836618027584e-13,
+  "max_explicit_normal_residual": 7.659746225139408e-14,
+  "two_sided_affine_states": 27,
+  "max_reduced_gram_relative_error": 5.846560491881811e-16,
+  "max_reduced_gradient_relative_error": 6.313246077457034e-16,
+  "frozen_hashes": "PASS",
+  "external_reproduction": false
+}

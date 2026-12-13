@@ -1,0 +1,257 @@
+{
+  "n": 512,
+  "unique_fits": 97280,
+  "base_median": [
+    0.007986583493566487,
+    0.010000476437998335,
+    4.501410623019835
+  ],
+  "groups": {
+    "old": {
+      "candidate_count": 64,
+      "success": 207,
+      "rate": 0.404296875,
+      "lower": 0.3502088005436786,
+      "upper": 0.4583849494563214,
+      "decision": "FAIL",
+      "train_success": 78,
+      "oracle_median_mse": [
+        0.007385328731058653,
+        0.009389125094371419,
+        3.2942158153428114
+      ],
+      "train_median_mse": [
+        0.0068755929159044285,
+        0.009141861211820122,
+        4.291541812982157
+      ],
+      "oracle_paired_reduction_median": [
+        0.015343959808425012,
+        0.019972050265236296,
+        0.14425851490504132
+      ],
+      "train_paired_reduction_median": [
+        0.08170402540115601,
+        0.07476293551106067,
+        0.008008010650815467
+      ],
+      "family": {
+        "smooth": {
+          "success": 8,
+          "train_success": 4
+        },
+        "local": {
+          "success": 116,
+          "train_success": 47
+        },
+        "oscillatory": {
+          "success": 36,
+          "train_success": 12
+        },
+        "mixed": {
+          "success": 47,
+          "train_success": 15
+        }
+      }
+    },
+    "new": {
+      "candidate_count": 64,
+      "success": 95,
+      "rate": 0.185546875,
+      "lower": 0.1314588005436786,
+      "upper": 0.2396349494563214,
+      "decision": "FAIL",
+      "train_success": 41,
+      "oracle_median_mse": [
+        0.007045278572822734,
+        0.009171387452078574,
+        4.018203782116853
+      ],
+      "train_median_mse": [
+        0.005475723179312197,
+        0.006909811852726945,
+        10.58972190787863
+      ],
+      "oracle_paired_reduction_median": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "train_paired_reduction_median": [
+        0.232335632735297,
+        0.23008188153807696,
+        -0.4737344492099945
+      ],
+      "family": {
+        "smooth": {
+          "success": 33,
+          "train_success": 19
+        },
+        "local": {
+          "success": 12,
+          "train_success": 1
+        },
+        "oscillatory": {
+          "success": 29,
+          "train_success": 16
+        },
+        "mixed": {
+          "success": 21,
+          "train_success": 5
+        }
+      }
+    },
+    "cross": {
+      "candidate_count": 64,
+      "success": 49,
+      "rate": 0.095703125,
+      "lower": 0.04161505054367858,
+      "upper": 0.1497911994563214,
+      "decision": "FAIL",
+      "train_success": 21,
+      "oracle_median_mse": [
+        0.007683911242940258,
+        0.009729631569582824,
+        4.327675325731736
+      ],
+      "train_median_mse": [
+        0.006395074664269142,
+        0.008903044103199247,
+        8.388056551097867
+      ],
+      "oracle_paired_reduction_median": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "train_paired_reduction_median": [
+        0.035872959836266705,
+        0.017779898664025406,
+        -0.020107765795559285
+      ],
+      "family": {
+        "smooth": {
+          "success": 23,
+          "train_success": 12
+        },
+        "local": {
+          "success": 7,
+          "train_success": 1
+        },
+        "oscillatory": {
+          "success": 6,
+          "train_success": 4
+        },
+        "mixed": {
+          "success": 13,
+          "train_success": 4
+        }
+      }
+    },
+    "union": {
+      "candidate_count": 190,
+      "success": 277,
+      "rate": 0.541015625,
+      "lower": 0.4869275505436786,
+      "upper": 0.5951036994563215,
+      "decision": "UNCERTAIN",
+      "train_success": 64,
+      "oracle_median_mse": [
+        0.0070620995419736245,
+        0.009167425259168478,
+        3.0824646020781055
+      ],
+      "train_median_mse": [
+        0.0050215243332950524,
+        0.006392708855415924,
+        9.79937573263529
+      ],
+      "oracle_paired_reduction_median": [
+        0.039530058762884956,
+        0.038484664467333285,
+        0.24274084076220054
+      ],
+      "train_paired_reduction_median": [
+        0.27907137197627824,
+        0.27690313121167776,
+        -0.36215922305281445
+      ],
+      "family": {
+        "smooth": {
+          "success": 46,
+          "train_success": 17
+        },
+        "local": {
+          "success": 118,
+          "train_success": 20
+        },
+        "oscillatory": {
+          "success": 50,
+          "train_success": 16
+        },
+        "mixed": {
+          "success": 63,
+          "train_success": 11
+        }
+      }
+    }
+  },
+  "paired": {
+    "new_vs_old": {
+      "gain": 59,
+      "loss": 171,
+      "delta": -0.21875,
+      "lower": -0.3269261489126428,
+      "upper": -0.11057385108735716
+    },
+    "cross_vs_new": {
+      "gain": 18,
+      "loss": 64,
+      "delta": -0.08984375,
+      "lower": -0.19801989891264282,
+      "upper": 0.018332398912642836
+    },
+    "cross_vs_old": {
+      "gain": 35,
+      "loss": 193,
+      "delta": -0.30859375,
+      "lower": -0.4167698989126428,
+      "upper": -0.20041760108735718
+    },
+    "union_vs_old": {
+      "gain": 70,
+      "loss": 0,
+      "delta": 0.13671875,
+      "lower": 0.08263067554367859,
+      "upper": 0.1908068244563214
+    },
+    "union_vs_new": {
+      "gain": 182,
+      "loss": 0,
+      "delta": 0.35546875,
+      "lower": 0.3013806755436786,
+      "upper": 0.4095568244563214
+    }
+  },
+  "amp": {
+    "fixed": 12.453641165302416,
+    "metric": 22.35208212265283,
+    "pareto5": 4.999998830602489,
+    "cut20": 0.9943538227703969,
+    "fourier": 270.98234950683957,
+    "saturation": 171.2421585499761,
+    "gaussian": 995.0673029130758
+  },
+  "max_chart_diff": 1.4988010832439613e-15,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "threads": 1,
+    "workers": 4,
+    "dtype": "float64",
+    "train_batch": 768,
+    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz"
+  }
+}

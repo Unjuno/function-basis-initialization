@@ -1,0 +1,98 @@
+{
+  "smooth": {
+    "median_old_best_balanced_projection_mse": 0.02583194119158309,
+    "median_expanded_best_balanced_projection_mse": 0.008204608244571318,
+    "median_paired_reduction": 0.0,
+    "new_basis_best_count": 59,
+    "median_inside_only_exterior_mse": {
+      "fixed": 0.18180186509075946,
+      "metric": 0.2607361235535462,
+      "pareto5": 0.5122577412870554,
+      "cut20": 3.259238250875471,
+      "fourier": 1.4509262813575643,
+      "saturation": 0.6960252581832753,
+      "gaussian": 3.8841600045676765
+    },
+    "median_balanced_fit_mse": {
+      "fixed": 0.029985847002442743,
+      "metric": 0.03120170828891333,
+      "pareto5": 0.12013275602424038,
+      "cut20": 1.638932425355956,
+      "fourier": 0.260166225335727,
+      "saturation": 0.05267043172381545,
+      "gaussian": 0.8656314063810577
+    }
+  },
+  "local": {
+    "median_old_best_balanced_projection_mse": 0.0826476442347426,
+    "median_expanded_best_balanced_projection_mse": 0.04900675804512141,
+    "median_paired_reduction": 0.033721455653796195,
+    "new_basis_best_count": 66,
+    "median_inside_only_exterior_mse": {
+      "fixed": 0.8006106550936904,
+      "metric": 1.157944337416159,
+      "pareto5": 0.7491541300878393,
+      "cut20": 0.8571256489716768,
+      "fourier": 6.49118985583113,
+      "saturation": 3.913458855689692,
+      "gaussian": 16.057386328848505
+    },
+    "median_balanced_fit_mse": {
+      "fixed": 0.11102731141302141,
+      "metric": 0.1100995089432488,
+      "pareto5": 0.1947279100140191,
+      "cut20": 0.4325786860950117,
+      "fourier": 0.12116690917161485,
+      "saturation": 0.2608788019171683,
+      "gaussian": 0.07391397710171395
+    }
+  },
+  "oscillatory": {
+    "median_old_best_balanced_projection_mse": 0.2626055252763929,
+    "median_expanded_best_balanced_projection_mse": 0.11840030780017446,
+    "median_paired_reduction": 0.4622069845685606,
+    "new_basis_best_count": 92,
+    "median_inside_only_exterior_mse": {
+      "fixed": 1.957463158022403,
+      "metric": 1.651758378333876,
+      "pareto5": 1.9281882603466804,
+      "cut20": 1.3787294887724881,
+      "fourier": 1.7968515074301914,
+      "saturation": 3.361066496802847,
+      "gaussian": 3.5854677343809205
+    },
+    "median_balanced_fit_mse": {
+      "fixed": 0.3328786533534752,
+      "metric": 0.2775399859844191,
+      "pareto5": 0.5122492194909767,
+      "cut20": 0.6909796314089256,
+      "fourier": 0.20886914454229286,
+      "saturation": 0.3359830486812198,
+      "gaussian": 0.3720524293625716
+    }
+  },
+  "mixed": {
+    "median_old_best_balanced_projection_mse": 0.1534838361048206,
+    "median_expanded_best_balanced_projection_mse": 0.05681000667288409,
+    "median_paired_reduction": 0.20567313746363863,
+    "new_basis_best_count": 76,
+    "median_inside_only_exterior_mse": {
+      "fixed": 1.2506088255522947,
+      "metric": 1.12336941619325,
+      "pareto5": 1.4410137019377607,
+      "cut20": 1.8498198502746377,
+      "fourier": 1.8732220990006114,
+      "saturation": 2.673787072201417,
+      "gaussian": 4.1196961680371205
+    },
+    "median_balanced_fit_mse": {
+      "fixed": 0.2007645642949524,
+      "metric": 0.15516843090326363,
+      "pareto5": 0.354704097447683,
+      "cut20": 0.9376187223855605,
+      "fourier": 0.2651532372681802,
+      "saturation": 0.26153495723653936,
+      "gaussian": 0.48995596076102205
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "project": "VAOS Curvature and Inertia v001",
+  "user_date": "2026-12-12 Asia/Tokyo",
+  "scope": "SHA256 of distribution files excluding manifest itself and bytecode cache",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6196,
+      "sha256": "9f541e76e95a915625fe6f249c633d74b43be16c11fb7b3ebd13f58902677e84"
+    },
+    {
+      "path": "VAOS_Curvature_v001_report.md",
+      "bytes": 26419,
+      "sha256": "a38a505ce2a122c26b2320a2734d4e285244a38742d4a10812e670149ece448e"
+    },
+    {
+      "path": "build_report.py",
+      "bytes": 27453,
+      "sha256": "5af5a90341a4183862eed71c74ce6aa2d10eee3befc0858fae87e053454c5277"
+    },
+    {
+      "path": "case_results.csv",
+      "bytes": 100224,
+      "sha256": "5f5fdf61cba5f326f16f7ad1626afc783f4fb7e299f85aca0231502e87604a82"
+    },
+    {
+      "path": "comparison.csv",
+      "bytes": 1338,
+      "sha256": "8c32061c23c1c34f3b6d5cfd7198843b898244f15c9d33f3ceb19d16f473e5b8"
+    },
+    {
+      "path": "confirmation.csv",
+      "bytes": 619972,
+      "sha256": "9d71c2cf2867d0eea283cb7f445673bdaba1b158caa982947635944d1efac502"
+    },
+    {
+      "path": "curves.csv",
+      "bytes": 2289577,
+      "sha256": "2d0a7daa2aa5b4dde326ebab7868586e07eabe4b99203168129a126a61c956b7"
+    },
+    {
+      "path": "development.csv",
+      "bytes": 204939,
+      "sha256": "9afccff0a73fb7f8b77e6c10694bcd246e8d928a22bbee8d85656bc9b85f1130"
+    },
+    {
+      "path": "diagnostics.json",
+      "bytes": 426,
+      "sha256": "30c17b3b5ffc53c7b96a9aca485128c28b79e4390f9218978c41caf10687d6ef"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 1229,
+      "sha256": "48248ab14c336769ed7bc92a9f04a48d15ef264101f2c8202f86d090c2cabdd6"
+    },
+    {
+      "path": "figures/learning_time.pdf",
+      "bytes": 44071,
+      "sha256": "1a71237ab8604017793ef2a488ebc50c913142c29abbb7800cc89eb77bc65b42"
+    },
+    {
+      "path": "figures/learning_time.png",
+      "bytes": 276763,
+      "sha256": "891b83359f7d1252d1f56698cfe2919ab9fd9b1509f58338bd9a1ff608e17de3"
+    },
+    {
+      "path": "figures/paired_seed_blocks.pdf",
+      "bytes": 25504,
+      "sha256": "890ad62f7708cd58c2d55732d079dbc6f15cae123240c34e54a93529c4bcb31f"
+    },
+    {
+      "path": "figures/paired_seed_blocks.png",
+      "bytes": 193107,
+      "sha256": "d8ec7efac79630b39ab3d188c407eefdd644f99caed03f1fb80128ce696a8a70"
+    },
+    {
+      "path": "fixed_control_sensitivity.json",
+      "bytes": 2799,
+      "sha256": "caafd33b4f93afe5b73596b2cfc7f2478142f5d9fb3da0f9f4186f45ece6f0c6"
+    },
+    {
+      "path": "make_figures.py",
+      "bytes": 4232,
+      "sha256": "4e4c5699819413be06f2b9eb7bc068c591ebb0926ef5b41436e50f94cdb56f36"
+    },
+    {
+      "path": "network.py",
+      "bytes": 20952,
+      "sha256": "d65ab90c840e364a1091ebde9cf709dfde48b7cb4d112a4d60e1b77576d4b17c"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 6255,
+      "sha256": "8eb232241c55da719846323d6f9874b3a5e91ff6ae997f2215096b237f8dffe7"
+    },
+    {
+      "path": "protocol.sha256",
+      "bytes": 80,
+      "sha256": "b80ebefa593cd07d043597766e3a8f0977342f53dc0d2dd164d71594466eff0c"
+    },
+    {
+      "path": "reference_network_v001.py",
+      "bytes": 15540,
+      "sha256": "5cc2bfd70536367f011a9e2ca92a0cb50fda284650ebe91d1004d7867175a59d"
+    },
+    {
+      "path": "replay_saved.py",
+      "bytes": 1479,
+      "sha256": "85a4362e4443de8a2a287256b5be6ae0143a234224b89d2f36c2ec0b1ef57744"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 67,
+      "sha256": "ff70e8d25e8ae22e41eec5c62320698a93fad904fdc7fa9cb834b66a8e84b45d"
+    },
+    {
+      "path": "saved_models/hinge2.npz",
+      "bytes": 389832,
+      "sha256": "d8e5d2f16e254da91bb8cabee90526815f5699b13b2f7e5ed15cf46140fad80d"
+    },
+    {
+      "path": "saved_models/interaction8.npz",
+      "bytes": 808539,
+      "sha256": "dfc84e7d6dd3c3cf1d798b6f1309ff35b0d385690e9387ae01a5bfba1d2d6c0b"
+    },
+    {
+      "path": "saved_models/oscillation2.npz",
+      "bytes": 391923,
+      "sha256": "9eba1f54178cdfb3eaa7d2a318daf2f6a5e5de81f6466ff94bae7fa02985e194"
+    },
+    {
+      "path": "saved_models/smooth2.npz",
+      "bytes": 390393,
+      "sha256": "1c1c4ddb8bbd873dd668ff6e67d6032f7528bf6d3609ce153d9373b259b20569"
+    },
+    {
+      "path": "seed_blocks.csv",
+      "bytes": 11427,
+      "sha256": "7cdaef38c79d907478a4b05415f7e2ef9b0751d7a5e782831ba34e67d9b05c4f"
+    },
+    {
+      "path": "selection.json",
+      "bytes": 24176,
+      "sha256": "c4e75ee800c12f6cefee2da0c926320fafd9d9d482bd298fda2eab2a453db1b4"
+    },
+    {
+      "path": "selection.sha256",
+      "bytes": 81,
+      "sha256": "2e4702fc386072c38c6c80cfc94e414935fc0182abc29a80b19c51b96d70d1b7"
+    },
+    {
+      "path": "summarize_sensitivity.py",
+      "bytes": 3549,
+      "sha256": "8687d2ccb35317ef1ec67f9944d9e553034719ff9586a7026db66cdb691d1642"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 11546,
+      "sha256": "744fbd8401b5514702034c2d7d1404aad5690b96ca1b44249520f9675a890f15"
+    },
+    {
+      "path": "theory/curvature_review.md",
+      "bytes": 24987,
+      "sha256": "e783361783a9cf8de7b0f901f044819d3a93a9406e19dccf7eaec8a11e3c7ce9"
+    },
+    {
+      "path": "timing_sensitivity.json",
+      "bytes": 1410,
+      "sha256": "b51a9336071c68647e1fb23a1dc414c10f54c9c77acebb6f7f09f2ea644d0976"
+    },
+    {
+      "path": "toy/REPORT.md",
+      "bytes": 13236,
+      "sha256": "93d87c3fb2c1289459f33ff8c12a5e01dfe80d7420aefd85f4780342b5d76bb3"
+    },
+    {
+      "path": "toy/confirmation_inputs.npz",
+      "bytes": 496708,
+      "sha256": "10d707c5943318cd54f77051c972ec4255135b0e0938cb455f7f57108c305b5b"
+    },
+    {
+      "path": "toy/development.csv",
+      "bytes": 121090,
+      "sha256": "1d5c3e7b941a2aa0543cb5b5531b96074232b5caf0d542d7649880983b55955b"
+    },
+    {
+      "path": "toy/per_run.csv",
+      "bytes": 181823,
+      "sha256": "ca826b9c2ed74a590e3ff27b2e08277e618029e637f5fa12ca40308a433f4793"
+    },
+    {
+      "path": "toy/protocol.json",
+      "bytes": 4173,
+      "sha256": "a70c8c096ee4db319e2f43583d55e77bdb11565f6c9752134c045c86636d2619"
+    },
+    {
+      "path": "toy/run_curvature_toy.py",
+      "bytes": 16461,
+      "sha256": "dc8a83f2f17fd01a4c94e862269bf0a5505185e9f13e712800fe73cf2f538d7f"
+    },
+    {
+      "path": "toy/selected_before_confirmation.json",
+      "bytes": 5536,
+      "sha256": "8127d489ed9d51e1a43f3fbedd961681f5466bd74192783099ca5d6932e30a9b"
+    },
+    {
+      "path": "toy/summary.json",
+      "bytes": 50068,
+      "sha256": "d3cfb535943c7fc4bec1ff5d9030ba7f93eeb29f7d2acb132aa707eb68092997"
+    },
+    {
+      "path": "validation/audit_results.py",
+      "bytes": 14615,
+      "sha256": "e5c5f999a854650ef41d9ad16f3c90c2c7bf45bc2300c07390357688f5216187"
+    },
+    {
+      "path": "validation/design_review.md",
+      "bytes": 4581,
+      "sha256": "67d83e99a36af12dcf9e240884187a04a7d710a064de60dbe6a1b1ff62f41fdc"
+    },
+    {
+      "path": "validation/implementation_checks.json",
+      "bytes": 9692,
+      "sha256": "50e6e1bb6877bdeff18c8c835643ffde2e0ed21a04f534958b4af675c293f9c4"
+    },
+    {
+      "path": "validation/independent_reference.py",
+      "bytes": 2943,
+      "sha256": "356868d471e427588ac1aa7f3c3b800e2bf30704955366f343acd0c290621d7c"
+    },
+    {
+      "path": "validation/result_audit.json",
+      "bytes": 3727,
+      "sha256": "3b1fe515778766f4363cd0363333135a5f3e8136359bae0b645f07f8ec3aebc0"
+    },
+    {
+      "path": "validation/timing_repeat_sensitivity.json",
+      "bytes": 4855,
+      "sha256": "d318734a73e925da9efc5c995eafdfeba0d05a2926d047e08f86ea1d33f8d975"
+    },
+    {
+      "path": "validation/validate_network.py",
+      "bytes": 14206,
+      "sha256": "75a6931aece078e340fed4d2c3cc6528b2f1e99cde02f756415fbb31c906bd82"
+    },
+    {
+      "path": "validation/validation_report.md",
+      "bytes": 7291,
+      "sha256": "630fac77af1cb81a06186aea163e8133cfd878e8da7e870eded0ed8813efe79a"
+    },
+    {
+      "path": "verify_manifest.py",
+      "bytes": 817,
+      "sha256": "7d77c40ed9d4d8eb67c3eadf310bb5392085c2d42e5d550990414f204eb58220"
+    }
+  ]
+}

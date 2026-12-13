@@ -1,0 +1,218 @@
+{
+  "arms": {
+    "fixed": {
+      "max_amp": 12.453645220141146,
+      "dense_max_amp": 12.45364015159337,
+      "gram_error": 0.0,
+      "mode_energy": 1.9701328789215,
+      "mean_double_projection_retention": 0.9705562311013064
+    },
+    "metric": {
+      "max_amp": 22.352091019017973,
+      "dense_max_amp": 22.352079898563076,
+      "gram_error": 5.442541265780003e-16,
+      "mode_energy": 1.9705665530993208,
+      "mean_double_projection_retention": 0.9709836591683948
+    },
+    "pareto5": {
+      "max_amp": 4.999999500040446,
+      "dense_max_amp": 4.999998688898303,
+      "gram_error": 7.771561172376096e-16,
+      "mode_energy": 1.9705545029018576,
+      "mean_double_projection_retention": 0.9709707882105728
+    },
+    "cut20": {
+      "max_amp": 0.9943538248453885,
+      "dense_max_amp": 0.9943538222514199,
+      "gram_error": 6.661338147750939e-16,
+      "mode_energy": 1.9451040513959639,
+      "mean_double_projection_retention": 0.945952257801721
+    },
+    "penalty20": {
+      "max_amp": 19.976801739657663,
+      "dense_max_amp": 19.976791905877185,
+      "gram_error": 9.992007221626409e-16,
+      "mode_energy": 1.970566490666922,
+      "mean_double_projection_retention": 0.9709835394541919
+    },
+    "pareto20": {
+      "max_amp": 19.97680173965749,
+      "dense_max_amp": 19.976791905877,
+      "gram_error": 2.220446049250313e-16,
+      "mode_energy": 1.9705664906669227,
+      "mean_double_projection_retention": 0.9709835394541922
+    },
+    "pareto50": {
+      "max_amp": 22.352091019017973,
+      "dense_max_amp": 22.352079898563076,
+      "gram_error": 5.442541265780003e-16,
+      "mode_energy": 1.9705665530993208,
+      "mean_double_projection_retention": 0.9709836591683948
+    }
+  },
+  "optimization": {
+    "5": {
+      "objective": 1.9705545029018576,
+      "cut_objective": 1.9451040513959639,
+      "penalty_objective": 1.9705491553763903,
+      "penalty_lambda": 6.683439175686135e-06,
+      "upper_bound": 1.9705656330607246,
+      "relative_gap_bound": 5.648205104294533e-06,
+      "max_amp": 4.9999995000404445
+    },
+    "20": {
+      "objective": 1.9705664906669227,
+      "cut_objective": 1.9451040513959639,
+      "penalty_objective": 1.970566490666922,
+      "penalty_lambda": 5.308844442309879e-08,
+      "upper_bound": 1.9705665530993224,
+      "relative_gap_bound": 3.168246187691895e-08,
+      "max_amp": 19.97680173965749
+    },
+    "50": {
+      "objective": 1.9705665530993208,
+      "cut_objective": 1.9674828715203496,
+      "penalty_objective": 1.9705665530993208,
+      "penalty_lambda": 0.0,
+      "upper_bound": 1.9705665530993224,
+      "relative_gap_bound": 7.887641409677764e-16,
+      "max_amp": 22.352091019017966
+    }
+  },
+  "optimizer_runs": [
+    {
+      "tau": 5.0,
+      "start": 0,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.9705544552137129,
+      "amp": 5.000004412038323,
+      "accepted": false,
+      "eq_res": 6.140283237421329e-08
+    },
+    {
+      "tau": 5.0,
+      "start": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 410,
+      "objective": 1.9705545029018576,
+      "amp": 4.9999995000404445,
+      "accepted": true,
+      "eq_res": 1.0969003483296547e-13
+    },
+    {
+      "tau": 5.0,
+      "start": 2,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.9705544576552592,
+      "amp": 5.000009810781046,
+      "accepted": false,
+      "eq_res": 6.558640563980589e-08
+    },
+    {
+      "tau": 5.0,
+      "start": 3,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.9705543128530354,
+      "amp": 5.0000044681662,
+      "accepted": false,
+      "eq_res": 3.004751780721904e-08
+    },
+    {
+      "tau": 20.0,
+      "start": 0,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 209,
+      "objective": 1.970566489672336,
+      "amp": 19.999998001271003,
+      "accepted": true,
+      "eq_res": 5.0748294455615905e-12
+    },
+    {
+      "tau": 20.0,
+      "start": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 1,
+      "objective": 1.9705664906669227,
+      "amp": 19.97680173965749,
+      "accepted": true,
+      "eq_res": 1.5543122344752192e-15
+    },
+    {
+      "tau": 20.0,
+      "start": 2,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.9705664792977928,
+      "amp": 20.00000033723569,
+      "accepted": false,
+      "eq_res": 7.722141148747141e-09
+    },
+    {
+      "tau": 20.0,
+      "start": 3,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.9705650360477927,
+      "amp": 15.340896534225216,
+      "accepted": true,
+      "eq_res": 4.104673211990928e-06
+    },
+    {
+      "tau": 50.0,
+      "start": 0,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 99,
+      "objective": 1.9705665521353675,
+      "amp": 22.364323316973596,
+      "accepted": true,
+      "eq_res": 3.112621271839089e-12
+    },
+    {
+      "tau": 50.0,
+      "start": 1,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 1,
+      "objective": 1.9705665530993206,
+      "amp": 22.35209101901779,
+      "accepted": true,
+      "eq_res": 6.683226202194355e-16
+    },
+    {
+      "tau": 50.0,
+      "start": 2,
+      "status": 0,
+      "message": "Optimization terminated successfully",
+      "iterations": 182,
+      "objective": 1.9705665460338002,
+      "amp": 22.321060972316666,
+      "accepted": true,
+      "eq_res": 4.814371123984529e-12
+    },
+    {
+      "tau": 50.0,
+      "start": 3,
+      "status": 9,
+      "message": "Iteration limit reached",
+      "iterations": 500,
+      "objective": 1.970566552354346,
+      "amp": 22.35994667326174,
+      "accepted": true,
+      "eq_res": 1.3684897659516082e-10
+    }
+  ],
+  "unconstrained_objective": 1.9705665530993208,
+  "seconds": 1.764657947000046
+}

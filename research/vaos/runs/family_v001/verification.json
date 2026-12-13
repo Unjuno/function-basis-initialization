@@ -1,0 +1,11 @@
+{
+  "mse_checks": 291840,
+  "rank_checks": 291840,
+  "max_abs_mse_diff": 5.4569682106375694e-12,
+  "max_relative_mse_diff": 2.9283855826250414e-15,
+  "max_scaled_third_singular_value": 2.434554710995665e-16,
+  "max_chart_diff": 1.4988010832439613e-15,
+  "status": "PASS",
+  "old_archive_identity": true,
+  "known_prior_seeds_disjoint": true
+}

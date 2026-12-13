@@ -1,0 +1,6 @@
+{
+  "tasks": 16,
+  "candidate_comparisons": 112,
+  "mse_max_abs": 1.1368683772161603e-12,
+  "prediction_max_abs": 2.5290880500961066e-13
+}

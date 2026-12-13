@@ -1,0 +1,1731 @@
+{
+  "relu": {
+    "runs": 64,
+    "median_test_mse": 0.15996126225202278,
+    "paired_test_mse_ratio_median": 1.0,
+    "validation_hits": 30,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.0,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.07853485026787856,
+        "validation_hits": 14,
+        "median_capped_steps": 375.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.001159517719437995,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.2843262597888577,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.84833885965519,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "leaky_relu": {
+    "runs": 64,
+    "median_test_mse": 0.15493473937560112,
+    "paired_test_mse_ratio_median": 1.023162333133881,
+    "validation_hits": 30,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.0196557603116063,
+        "test_mse_geomean_ratio": 1.2201500200756468,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.0162390740668592,
+        "test_mse_geomean_ratio": 1.2049990579657588,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.0082176176254027,
+        "test_mse_geomean_ratio": 1.0278692149576212,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0109186485641417,
+        "test_mse_geomean_ratio": 1.1514184202042772,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0191535582156488,
+        "test_mse_geomean_ratio": 0.9783037995680282,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0089614689563156,
+        "test_mse_geomean_ratio": 1.1599832395531238,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 0.991485518226064,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0084969402244102,
+        "test_mse_geomean_ratio": 1.1125515848832093,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.004679584974859,
+        "test_mse_geomean_ratio": 1.257876663587937,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.0119638498587782,
+        "test_mse_geomean_ratio": 1.1121214939644695,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.014371498887829,
+        "test_mse_geomean_ratio": 1.2018049781585924,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.0139698637557681,
+        "test_mse_geomean_ratio": 0.9499717228239426,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.101182200139867,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.0066803981192005,
+        "test_mse_geomean_ratio": 1.1992160831092527,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0162390740668592,
+        "test_mse_geomean_ratio": 1.1668424480631323,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.0060352769668046,
+        "test_mse_geomean_ratio": 0.9204282554191571,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.08014271409119283,
+        "validation_hits": 14,
+        "median_capped_steps": 405.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.0013033563165568132,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.4945690920498901,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.8331864835785545,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "softplus": {
+    "runs": 64,
+    "median_test_mse": 0.12717278961148104,
+    "paired_test_mse_ratio_median": 1.2286418380853157,
+    "validation_hits": 26,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.0886997680249708,
+        "test_mse_geomean_ratio": 1.2761100902773643,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.106528437702359,
+        "test_mse_geomean_ratio": 1.870431167107797,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.4060116828070994,
+        "test_mse_geomean_ratio": 2.3310908241303627,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0749424385289916,
+        "test_mse_geomean_ratio": 1.5841103685558284,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.1113782435525432,
+        "test_mse_geomean_ratio": 2.089568327402546,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.3251509488307183,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.8544532087264776,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0902893155702014,
+        "test_mse_geomean_ratio": 1.388081023002771,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.013847319264721,
+        "test_mse_geomean_ratio": 1.5663206204799571,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.0857644597560723,
+        "test_mse_geomean_ratio": 1.8787433168564218,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.3627643671936607,
+        "test_mse_geomean_ratio": 1.8501240781660537,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.3111140820983775,
+        "test_mse_geomean_ratio": 1.2394098979603054,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.3058859076814648,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.1040589882977845,
+        "test_mse_geomean_ratio": 1.2342696168546652,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0940374028292046,
+        "test_mse_geomean_ratio": 1.9009079240200089,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.0857644597560723,
+        "test_mse_geomean_ratio": 1.3721331506679286,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.10442797683220453,
+        "validation_hits": 8,
+        "median_capped_steps": 590.5
+      },
+      "hinge2": {
+        "median_test_mse": 0.004854994738415098,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.3785611294592628,
+        "validation_hits": 2,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.9302178461316299,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "quadratic_smooth": {
+    "runs": 64,
+    "median_test_mse": 0.18475967663006998,
+    "paired_test_mse_ratio_median": 1.1357707681777822,
+    "validation_hits": 27,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 1.3862599912421736,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.053745987703081,
+        "test_mse_geomean_ratio": 1.582832657566108,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.1526839019593695,
+        "test_mse_geomean_ratio": 1.9336833574795673,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0417119548710827,
+        "test_mse_geomean_ratio": 1.5437310115162008,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0600703382659762,
+        "test_mse_geomean_ratio": 1.3893710354994715,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.443482390846641,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.5716803674734696,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0405015820532013,
+        "test_mse_geomean_ratio": 1.327200085613137,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.3172887161557465,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.034693251609762,
+        "test_mse_geomean_ratio": 1.5541616905810784,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.1119260486633284,
+        "test_mse_geomean_ratio": 1.418746966935602,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.05274038452901,
+        "test_mse_geomean_ratio": 1.0905830633250762,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.4049306666576404,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.0500902974865236,
+        "test_mse_geomean_ratio": 1.3202180798816288,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.053745987703081,
+        "test_mse_geomean_ratio": 1.7540448574708274,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.034693251609762,
+        "test_mse_geomean_ratio": 1.414598404154306,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.08982875549130553,
+        "validation_hits": 11,
+        "median_capped_steps": 500.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.0032726539481865487,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.3862660233855648,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.9189223845376886,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "hermite_matched": {
+    "runs": 64,
+    "median_test_mse": 0.16232004285283647,
+    "paired_test_mse_ratio_median": 1.1421549939906384,
+    "validation_hits": 27,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 1.48419200866055,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.0676874563326288,
+        "test_mse_geomean_ratio": 1.8085067512313344,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.3689227655464493,
+        "test_mse_geomean_ratio": 1.9426046327516455,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0513943333639397,
+        "test_mse_geomean_ratio": 1.5129427338895813,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0709331330219922,
+        "test_mse_geomean_ratio": 1.3616906254236563,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.537581439709402,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.809126887807865,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0554551493824633,
+        "test_mse_geomean_ratio": 1.4060313485150104,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.4148363502502188,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.0508064504989807,
+        "test_mse_geomean_ratio": 1.7288950872484063,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.1065464712038497,
+        "test_mse_geomean_ratio": 1.5164614988790983,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.2586147984263412,
+        "test_mse_geomean_ratio": 1.1641008740478098,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.2632275550654455,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.0671520301599486,
+        "test_mse_geomean_ratio": 1.4189283098270402,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0607854304174478,
+        "test_mse_geomean_ratio": 1.9138582739322973,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.0401478066975158,
+        "test_mse_geomean_ratio": 1.4468071219292038,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.0942747492594808,
+        "validation_hits": 11,
+        "median_capped_steps": 505.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.00414944864734592,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.3824741799852588,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.9245375883390086,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "cycloid_arc": {
+    "runs": 64,
+    "median_test_mse": 0.21446364705739113,
+    "paired_test_mse_ratio_median": 1.340506431560295,
+    "validation_hits": 27,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 1.7678523759269613,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.0811032459132606,
+        "test_mse_geomean_ratio": 1.8987459343545536,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.3875349577237672,
+        "test_mse_geomean_ratio": 1.8784855852054445,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0654347491434186,
+        "test_mse_geomean_ratio": 1.7642364980423468,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0814750839084664,
+        "test_mse_geomean_ratio": 1.5632865279500296,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.8448614261875012,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.5322678814368025,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0626996043723063,
+        "test_mse_geomean_ratio": 1.8424384909960387,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 2.1682518798157573,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.0662107493587638,
+        "test_mse_geomean_ratio": 1.934523467778156,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.3080091981682571,
+        "test_mse_geomean_ratio": 1.754307682532196,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.2723571710879862,
+        "test_mse_geomean_ratio": 1.1893325746883643,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.6613806946862475,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.078087392709622,
+        "test_mse_geomean_ratio": 1.776750206578363,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0676874563326288,
+        "test_mse_geomean_ratio": 2.1100645300464325,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.0401478066975158,
+        "test_mse_geomean_ratio": 1.355262103910495,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.09691713979229898,
+        "validation_hits": 11,
+        "median_capped_steps": 525.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.005025233172848647,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.492886937157875,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.925973036912307,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "cycloid_ease": {
+    "runs": 64,
+    "median_test_mse": 0.28317371359309185,
+    "paired_test_mse_ratio_median": 1.4080572187190743,
+    "validation_hits": 24,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.0196557603116063,
+        "test_mse_geomean_ratio": 1.481978590879459,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 0.9915746494753672,
+        "test_mse_geomean_ratio": 1.6434328016525326,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.053745987703081,
+        "test_mse_geomean_ratio": 1.4123929094731507,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0749424385289916,
+        "test_mse_geomean_ratio": 1.4927084934502468,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.1212959218881489,
+        "test_mse_geomean_ratio": 1.5744852167593504,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 2.197604152029357,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.7853854801027524,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 0.9114693307988361,
+        "test_mse_geomean_ratio": 1.584126276057894,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.51262805168653,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 0.954335300909592,
+        "test_mse_geomean_ratio": 1.6914243207657365,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 0.977205993718109,
+        "test_mse_geomean_ratio": 1.5078174517514527,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.1445556204171605,
+        "test_mse_geomean_ratio": 1.3473794571523285,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.6262557989817323,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 0.8354534340417261,
+        "test_mse_geomean_ratio": 1.4780869714787215,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.1126185324777254,
+        "test_mse_geomean_ratio": 1.5108830725176885,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.1002227415575456,
+        "test_mse_geomean_ratio": 1.6868539488803218,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.2917095650551781,
+        "validation_hits": 8,
+        "median_capped_steps": 530.5
+      },
+      "hinge2": {
+        "median_test_mse": 0.001953134571458546,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.277720358066844,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.883628730784835,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "momentum": {
+    "runs": 64,
+    "median_test_mse": 0.06228510976619253,
+    "paired_test_mse_ratio_median": 0.3248189632387966,
+    "validation_hits": 37,
+    "median_capped_validation_steps": 145.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 14,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.5473511630182814,
+    "adjusted_one_sided_upper": 0.9925274336188575,
+    "screening_verdict": "PASS",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 0.5223110579573578,
+        "test_mse_geomean_ratio": 0.1404419021292002,
+        "success": true
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 0.7568378894337439,
+        "test_mse_geomean_ratio": 0.17791758825929438,
+        "success": true
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.7610923248222545,
+        "test_mse_geomean_ratio": 2.3280693108825083,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 0.6289608022396486,
+        "test_mse_geomean_ratio": 0.4774543063644154,
+        "success": true
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 0.7464338377869193,
+        "test_mse_geomean_ratio": 0.2506318937943802,
+        "success": true
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 0.6106002509609497,
+        "test_mse_geomean_ratio": 0.11092297522905525,
+        "success": true
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 0.5046632727070124,
+        "test_mse_geomean_ratio": 0.6955038925346053,
+        "success": true
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 0.7655289179775672,
+        "test_mse_geomean_ratio": 0.7747192852758853,
+        "success": true
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 0.5637925661589203,
+        "test_mse_geomean_ratio": 0.12660926430037392,
+        "success": true
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 0.8700808533686258,
+        "test_mse_geomean_ratio": 0.334158700724168,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 0.6492464215393421,
+        "test_mse_geomean_ratio": 0.16150302714462528,
+        "success": true
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 0.7619175523888071,
+        "test_mse_geomean_ratio": 0.09584162448152676,
+        "success": true
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 0.6228066439693545,
+        "test_mse_geomean_ratio": 0.10967302305688219,
+        "success": true
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 0.6076112292485676,
+        "test_mse_geomean_ratio": 0.1221297533815446,
+        "success": true
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 0.7568378894337439,
+        "test_mse_geomean_ratio": 0.1864155134852166,
+        "success": true
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 0.45858616341390335,
+        "test_mse_geomean_ratio": 0.17192562154052413,
+        "success": true
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.005149146250197248,
+        "validation_hits": 16,
+        "median_capped_steps": 65.0
+      },
+      "hinge2": {
+        "median_test_mse": 2.928319210104326e-05,
+        "validation_hits": 15,
+        "median_capped_steps": 20.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.12659106569391912,
+        "validation_hits": 6,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.7000561486332093,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "loss_cycloid_half": {
+    "runs": 64,
+    "median_test_mse": 0.5017738690188827,
+    "paired_test_mse_ratio_median": 1.0574306283979693,
+    "validation_hits": 21,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 1.5637798128663831,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.189454377125449,
+        "test_mse_geomean_ratio": 2.0002282526557242,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 2.727953720311157,
+        "test_mse_geomean_ratio": 8.790879881956977,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 0.9093772152116835,
+        "test_mse_geomean_ratio": 1.5011121312224749,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.0866324790167574,
+        "test_mse_geomean_ratio": 0.8430418806623531,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.5873578463690077,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.5781305069632812,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.3248260782810553,
+        "test_mse_geomean_ratio": 2.5083864636218736,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.6881849025765372,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 0.9325821760656284,
+        "test_mse_geomean_ratio": 1.0591824389836997,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.1528681172213855,
+        "test_mse_geomean_ratio": 1.2940863632827624,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.1445556204171605,
+        "test_mse_geomean_ratio": 1.654962449142489,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 0.8918252358539761,
+        "test_mse_geomean_ratio": 0.9352349025885018,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 0.8402105370133057,
+        "test_mse_geomean_ratio": 0.9647923394822057,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.189454377125449,
+        "test_mse_geomean_ratio": 1.5184637251005106,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 0.9249810356042834,
+        "test_mse_geomean_ratio": 0.9036147294537822,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.3667806505759633,
+        "validation_hits": 6,
+        "median_capped_steps": 601.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.0007081779885966682,
+        "validation_hits": 15,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.5837862651344725,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.8608343213492657,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "loss_cycloid_exact": {
+    "runs": 64,
+    "median_test_mse": 0.5188176455393223,
+    "paired_test_mse_ratio_median": 2.9811099056947095,
+    "validation_hits": 13,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.6716192918086918,
+        "test_mse_geomean_ratio": 2.905254199888345,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 2.4864461519022054,
+        "test_mse_geomean_ratio": 5.380920725755608,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 3.2723471651242177,
+        "test_mse_geomean_ratio": 7.909043584299637,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 2.0856108524297556,
+        "test_mse_geomean_ratio": 5.025773867318403,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 2.901100840090402,
+        "test_mse_geomean_ratio": 4.503016765159871,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 2.3841723853154146,
+        "test_mse_geomean_ratio": 6.513197105301193,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 2.7511329800075983,
+        "test_mse_geomean_ratio": 5.271763722122121,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 2.790693632196771,
+        "test_mse_geomean_ratio": 5.977239148954203,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.8585780577723543,
+        "test_mse_geomean_ratio": 4.681618021792758,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 2.240281509339486,
+        "test_mse_geomean_ratio": 5.381396170209489,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 2.3142666658562923,
+        "test_mse_geomean_ratio": 4.205034328988329,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 2.330552438137396,
+        "test_mse_geomean_ratio": 3.106232898335618,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.48089927246087,
+        "test_mse_geomean_ratio": 3.990715173140175,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 2.627134438283504,
+        "test_mse_geomean_ratio": 4.658000698945829,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 2.704168069987799,
+        "test_mse_geomean_ratio": 6.4666928402793955,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.300534142434632,
+        "test_mse_geomean_ratio": 3.5861323886026804,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.33110935693208904,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.07216616321352529,
+        "validation_hits": 13,
+        "median_capped_steps": 240.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.6511566924060994,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.8656840037315126,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "coordinate_cycloid_half": {
+    "runs": 64,
+    "median_test_mse": 0.25095529979764614,
+    "paired_test_mse_ratio_median": 1.152567548322748,
+    "validation_hits": 22,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 0.9718423331609491,
+        "test_mse_geomean_ratio": 0.8861124427830133,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 0.9255311271212894,
+        "test_mse_geomean_ratio": 1.333306080310397,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.0392281125594613,
+        "test_mse_geomean_ratio": 1.480623932373259,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 0.7769483865346714,
+        "test_mse_geomean_ratio": 1.2836118471747069,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.1212959218881489,
+        "test_mse_geomean_ratio": 1.2046663066449304,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.379784470750917,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.187521752102397,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0148018101942242,
+        "test_mse_geomean_ratio": 1.0468363524619093,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.4196880858417849,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.1002227415575456,
+        "test_mse_geomean_ratio": 1.3203243434549563,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.1528681172213855,
+        "test_mse_geomean_ratio": 1.1870753960021128,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.1445556204171605,
+        "test_mse_geomean_ratio": 1.0414371585665112,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.1720680882592571,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 1.4172665935660043,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.481785825142656,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 0.9938534273468419,
+        "test_mse_geomean_ratio": 1.1295061338877233,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.1366304584339399,
+        "validation_hits": 6,
+        "median_capped_steps": 601.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.0009254283271260047,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.602663092728583,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.8522053745952238,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "lr_cosine": {
+    "runs": 64,
+    "median_test_mse": 0.15331058509652787,
+    "paired_test_mse_ratio_median": 1.0001863815859262,
+    "validation_hits": 29,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.061018258710662,
+        "test_mse_geomean_ratio": 1.0503287740555143,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 0.8923035604838937,
+        "test_mse_geomean_ratio": 1.1618951426865194,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 0.9037898821944035,
+        "test_mse_geomean_ratio": 1.1197928398202397,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 0.7446924966862413,
+        "test_mse_geomean_ratio": 1.0730753708162362,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 0.8822244042788842,
+        "test_mse_geomean_ratio": 0.9422110874293016,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 1.2444660585054752,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 0.9753567433037528,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 0.729358560266512,
+        "test_mse_geomean_ratio": 1.061763267840471,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 1.240944615467867,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 0.8748840113776879,
+        "test_mse_geomean_ratio": 1.0478986835737512,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 0.8867143686282956,
+        "test_mse_geomean_ratio": 1.1711098914936264,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 0.8803209136915348,
+        "test_mse_geomean_ratio": 0.9630741349795817,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 0.8543741513842685,
+        "test_mse_geomean_ratio": 1.066495496525364,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 0.7255885163379288,
+        "test_mse_geomean_ratio": 1.1396406228117895,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 0.9037898821944035,
+        "test_mse_geomean_ratio": 1.1101209155038296,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 0.883839978884509,
+        "test_mse_geomean_ratio": 0.8604721073927597,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.08023249736988411,
+        "validation_hits": 13,
+        "median_capped_steps": 235.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.0012003458854022058,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.49298570192566454,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.8217378368788738,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  },
+  "lr_cycloid_x": {
+    "runs": 64,
+    "median_test_mse": 0.25815117108226615,
+    "paired_test_mse_ratio_median": 2.315895684773035,
+    "validation_hits": 16,
+    "median_capped_validation_steps": 601.0,
+    "diverged_runs": 0,
+    "success_seed_blocks": 0,
+    "n_seed_blocks": 16,
+    "adjusted_one_sided_lower": 0.0,
+    "adjusted_one_sided_upper": 0.2718137047489127,
+    "screening_verdict": "FAIL",
+    "seed_blocks": [
+      {
+        "seed": 2001,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 2.1103562017869244,
+        "success": false
+      },
+      {
+        "seed": 2002,
+        "capped_step_geomean_ratio": 1.189454377125449,
+        "test_mse_geomean_ratio": 2.2238206108579357,
+        "success": false
+      },
+      {
+        "seed": 2003,
+        "capped_step_geomean_ratio": 1.189454377125449,
+        "test_mse_geomean_ratio": 1.9215429589366475,
+        "success": false
+      },
+      {
+        "seed": 2004,
+        "capped_step_geomean_ratio": 1.0749424385289916,
+        "test_mse_geomean_ratio": 2.6740345637958454,
+        "success": false
+      },
+      {
+        "seed": 2005,
+        "capped_step_geomean_ratio": 1.1212959218881489,
+        "test_mse_geomean_ratio": 1.6170816882061374,
+        "success": false
+      },
+      {
+        "seed": 2006,
+        "capped_step_geomean_ratio": 1.0223970249960446,
+        "test_mse_geomean_ratio": 2.2296913119422874,
+        "success": false
+      },
+      {
+        "seed": 2007,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 2.1920293627420158,
+        "success": false
+      },
+      {
+        "seed": 2008,
+        "capped_step_geomean_ratio": 1.0148018101942242,
+        "test_mse_geomean_ratio": 2.359544864136744,
+        "success": false
+      },
+      {
+        "seed": 2009,
+        "capped_step_geomean_ratio": 1.03189987741095,
+        "test_mse_geomean_ratio": 2.381057015925662,
+        "success": false
+      },
+      {
+        "seed": 2010,
+        "capped_step_geomean_ratio": 1.1002227415575456,
+        "test_mse_geomean_ratio": 2.5234029803830857,
+        "success": false
+      },
+      {
+        "seed": 2011,
+        "capped_step_geomean_ratio": 1.1528681172213855,
+        "test_mse_geomean_ratio": 2.2304572349762313,
+        "success": false
+      },
+      {
+        "seed": 2012,
+        "capped_step_geomean_ratio": 1.1445556204171605,
+        "test_mse_geomean_ratio": 1.5582456685043329,
+        "success": false
+      },
+      {
+        "seed": 2013,
+        "capped_step_geomean_ratio": 1.0,
+        "test_mse_geomean_ratio": 1.6649527832617712,
+        "success": false
+      },
+      {
+        "seed": 2014,
+        "capped_step_geomean_ratio": 1.1287866250557979,
+        "test_mse_geomean_ratio": 2.303988441594822,
+        "success": false
+      },
+      {
+        "seed": 2015,
+        "capped_step_geomean_ratio": 1.189454377125449,
+        "test_mse_geomean_ratio": 2.843908462380703,
+        "success": false
+      },
+      {
+        "seed": 2016,
+        "capped_step_geomean_ratio": 1.1002227415575456,
+        "test_mse_geomean_ratio": 1.6024966498440625,
+        "success": false
+      }
+    ],
+    "per_task": {
+      "smooth2": {
+        "median_test_mse": 0.20958113203939116,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "hinge2": {
+        "median_test_mse": 0.005672493285635943,
+        "validation_hits": 16,
+        "median_capped_steps": 10.0
+      },
+      "interaction8": {
+        "median_test_mse": 0.5164875830116473,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      },
+      "oscillation2": {
+        "median_test_mse": 0.9137113157279277,
+        "validation_hits": 0,
+        "median_capped_steps": 601.0
+      }
+    }
+  }
+}

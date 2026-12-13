@@ -1,0 +1,29 @@
+{
+  "arc": {
+    "n_points": 300,
+    "max_derivative_abs_error": 1.4742107534715387e-10,
+    "derivative_min": 0.0,
+    "derivative_max": 1.0
+  },
+  "ease": {
+    "n_points": 300,
+    "max_derivative_abs_error": 1.0698453234425642e-10,
+    "derivative_min": 0.0,
+    "derivative_max": 1.0
+  },
+  "cubic": {
+    "n_points": 300,
+    "max_derivative_abs_error": 1.2435741325589333e-10,
+    "derivative_min": 0.0,
+    "derivative_max": 1.0
+  },
+  "loss_transform_gradient_max_abs_error": 7.33707761213509e-10,
+  "exact_coordinate_counterexample": {
+    "z": 0.0,
+    "w": 0.0,
+    "loss": 0.5,
+    "original_gradient": -1.0,
+    "latent_gradient": -0.0
+  },
+  "pass": true
+}
