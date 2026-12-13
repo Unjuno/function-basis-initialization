@@ -1,0 +1,1 @@
+Recovered timing records only from the earlier E-Kernel v001 study. Original training records, source and saved weights were not available in the current container. Do not treat this directory as a complete reproduction.
